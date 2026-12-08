@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Francisco walking access explorer</title>
+<style>
+:root { color-scheme: light; font: 15px system-ui, sans-serif; color: #172a33; background: #f4f7f7 }
+* { box-sizing: border-box }
+body { margin: 0 }
+main { max-width: 1180px; margin: 0 auto; padding: 32px 26px }
+h1 { font-size: clamp(1.8rem, 4vw, 2.65rem); letter-spacing: -.045em; line-height: 1.12; margin: 0 0 8px }
+h2 { margin: 0; font-size: 1.2rem }
+p { margin: 8px 0 }
+.intro, .muted, footer { color: #46616a }
+.controls { margin: 24px 0 14px; display: grid; grid-template-columns: 1fr .75fr 1.2fr 1.45fr; gap: 12px }
+label { display: grid; gap: 5px; font-weight: 620 }
+select { appearance: auto; width: 100%; padding: 9px 7px; background: white; border: 1px solid #a5bac0; border-radius: 6px; color: inherit; font: inherit; font-weight: 400 }
+select:focus-visible, button:focus-visible, .point:focus-visible { outline: 2px solid #006a67; outline-offset: 2px }
+.panel { background: white; border: 1px solid #ccdadd; border-radius: 12px; overflow: hidden }
+.content { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(250px, 1fr); gap: 14px; align-items: start }
+#map { display: block; width: 100%; height: auto; background: #dcecf0 }
+.boundary { stroke: #a4b5b5; stroke-width: .65; fill: #f3f5ef }
+.study { fill: #e2efdf; stroke: #6d9690 }
+.highlight { fill: #d6eae2; stroke: #2d6d65; stroke-width: 1.5 }
+.point { stroke: #fff; stroke-width: 1; cursor: pointer }
+.point:hover, .point:focus, .point.selected { stroke: #142d35; stroke-width: 2 }
+.legend { display: flex; flex-wrap: wrap; align-items: center; column-gap: 13px; row-gap: 6px; padding: 12px 15px; font-size: .84rem }
+.legend span { display: flex; gap: 5px; align-items: center; white-space: nowrap }
+.swatch { border-radius: 100%; height: .7rem; width: .7rem; border: 1px solid #52686a }
+.sidebar { padding: 16px }
+.sidebar select { margin-bottom: 15px }
+dl { display: grid; grid-template-columns: 1fr max-content; gap: 0 10px; margin: 12px 0 2px }
+dt, dd { padding: 9px 0; border-top: 1px solid #e1e9e9 }
+dd { margin: 0; font-weight: 680; font-variant-numeric: tabular-nums }
+#origin-detail { margin-top: 16px; padding-top: 13px; border-top: 1px solid #d4dfdf }
+footer { font-size: .84rem; margin-top: 14px; line-height: 1.45 }
+a { color: #005e59 }
+@media (max-width: 720px) {
+  main { padding: 20px 14px }
+  .controls { grid-template-columns: 1fr 1fr }
+  .content { grid-template-columns: 1fr }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>San Francisco walking access</h1>
+<p class="intro">Explore destinations within a 15-minute walk of sampled residential locations.</p>
+<div class="controls">
+  <label>Day<select id="day"></select></label>
+  <label>Departure<select id="time"></select></label>
+  <label>Destination category<select id="category"></select></label>
+  <label>Map colors<select id="measure"></select></label>
+</div>
+<div class="content">
+  <section class="panel" aria-label="Map of sampled residential starting points">
+    <svg id="map" viewBox="0 0 690 460" aria-label="San Francisco neighborhood outlines and residential starting points">
+      <g id="boundaries"></g><g id="points"></g>
+    </svg>
+    <div id="legend" class="legend"></div>
+  </section>
+  <section class="panel sidebar">
+    <label>Neighborhood<select id="neighborhood"></select></label>
+    <h2>Neighborhood medians</h2>
+    <p class="muted" id="coverage"></p>
+    <dl id="medians" aria-live="polite"></dl>
+    <div id="origin-detail" aria-live="polite">
+      <h2>Starting point</h2>
+      <p class="muted">Select a dot to see its counts.</p>
+    </div>
+  </section>
+</div>
+<footer>Each dot represents one sampled starting point. Medians use routed points only. The unknown-hours scenario includes recorded-open destinations and assumes every reachable destination with unknown hours was open. The 400 m measure uses straight-line distance to mapped destinations and is independent of the selected departure time. Sources include San Francisco Planning and <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</footer>
+</main>
+<script id="map-data" type="application/json">{{map_data}}</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("map-data").textContent);
+const byId = id => document.getElementById(id);
+const day = byId("day");
+const time = byId("time");
+const category = byId("category");
+const measure = byId("measure");
+const neighborhood = byId("neighborhood");
+const labels = data.labels;
+const colors = ["#edf3e9", "#a8d5c3", "#5daea0", "#287f79", "#174c61", "#231c4d"];
+const unresolved = "#858f96";
+const number = new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 });
+const ns = "http://www.w3.org/2000/svg";
+let selectedPoint = null;
+
+function options(select, entries, selected) {
+  select.replaceChildren(...entries.map(([value, label]) => new Option(label, value)));
+  select.value = String(selected);
+}
+options(day, [...new Set(data.slots.map(slot => slot[0]))].map(value => [value, value]), "Wednesday");
+options(category, data.categories.map((label, index) => [index, label]), 0);
+options(measure, labels.map((label, index) => [index, label]), 0);
+options(neighborhood, Object.keys(data.neighborhoods).map(value => [value, value]), "Bayview Hunters Point");
+function updateTimes() {
+  const selected = time.value || "12:00";
+  options(time, data.slots.filter(slot => slot[0] === day.value).map(slot => [slot[1], slot[1]]), selected);
+  if (time.selectedIndex < 0) time.selectedIndex = 0;
+}
+updateTimes();
+
+function project(lon, lat) {
+  return [67 + (lon + 122.519) * 3185, 18 + (37.812 - lat) * 4030];
+}
+function svg(tag, attributes) {
+  const node = document.createElementNS(ns, tag);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  return node;
+}
+const outlines = new Map();
+for (const feature of data.shapes.features) {
+  const name = feature.properties.nhood;
+  const geometry = feature.geometry;
+  const polygons = geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates;
+  const d = polygons.flatMap(polygon => polygon.map(ring =>
+    "M" + ring.map(([lon, lat]) => project(lon, lat).map(v => v.toFixed(1)).join(",")).join("L") + "Z"
+  )).join(" ");
+  const path = svg("path", { d, class: "boundary", "fill-rule": "evenodd" });
+  if (Object.hasOwn(data.neighborhoods, name)) {
+    path.classList.add("study");
+    outlines.set(name, path);
+    const title = svg("title", {});
+    title.textContent = name;
+    path.append(title);
+  }
+  byId("boundaries").append(path);
+}
+
+const markers = data.points.map(([name, lon, lat], index) => {
+  const [cx, cy] = project(lon, lat);
+  const dot = svg("circle", { cx, cy, r: 3.5, class: "point", role: "button",
+    tabindex: -1, "aria-pressed": "false" });
+  const tooltip = svg("title", {});
+  dot.append(tooltip);
+  const select = () => {
+    neighborhood.value = name;
+    selectedPoint = index;
+    render();
+  };
+  dot.addEventListener("click", select);
+  dot.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      select();
+    }
+  });
+  byId("points").append(dot);
+  return { dot, tooltip };
+});
+
+function countRows(values) {
+  return labels.flatMap((label, index) => {
+    const term = document.createElement("dt");
+    const value = document.createElement("dd");
+    term.textContent = label;
+    value.textContent = number.format(values[index]);
+    return [term, value];
+  });
+}
+function pointCounts(series, nearby, categoryIndex, slot) {
+  if (!series) return null;
+  const [reachable, recorded, possible] = series[categoryIndex];
+  return [recorded[slot], possible[slot], reachable, nearby[categoryIndex]];
+}
+function render() {
+  const name = neighborhood.value;
+  const area = data.neighborhoods[name];
+  const categoryIndex = Number(category.value);
+  const metric = Number(measure.value);
+  const slot = data.slots.findIndex(([d, t]) => d === day.value && t === time.value);
+  const thresholds = metric === 3
+    ? [0, 1, 4, 12, 30, 60]
+    : categoryIndex === 0 ? [0, 1, 5, 20, 60, 120] : [0, 1, 3, 8, 20, 50];
+  const colorFor = value => colors[thresholds.reduce((index, threshold, i) => value >= threshold ? i : index, 0)];
+  for (const [nhood, path] of outlines) path.classList.toggle("highlight", nhood === name);
+  const legend = byId("legend");
+  legend.replaceChildren();
+  const entries = thresholds.map((value, i) => [
+    colors[i], i === 0 ? "0" : i === thresholds.length - 1 ? value + "+" : value + "–" + (thresholds[i + 1] - 1),
+  ]);
+  for (const [color, label] of [...entries, [unresolved, "Unrouted"]]) {
+    const item = document.createElement("span");
+    const swatch = document.createElement("i");
+    swatch.className = "swatch";
+    swatch.style.backgroundColor = color;
+    item.append(swatch, label);
+    legend.append(item);
+  }
+  markers.forEach(({ dot, tooltip }, index) => {
+    const [nhood, , , series, nearby] = data.points[index];
+    const values = pointCounts(series, nearby, categoryIndex, slot);
+    dot.setAttribute("fill", values ? colorFor(values[metric]) : unresolved);
+    dot.setAttribute("r", index === selectedPoint ? 6 : nhood === name ? 4.1 : 3.4);
+    dot.setAttribute("tabindex", nhood === name ? 0 : -1);
+    dot.setAttribute("aria-pressed", String(index === selectedPoint));
+    dot.classList.toggle("selected", index === selectedPoint);
+    tooltip.textContent = values ? nhood + " · " + labels[metric] + " · " + values[metric] : nhood + " · Unrouted";
+    dot.setAttribute("aria-label", tooltip.textContent);
+  });
+  byId("coverage").textContent = area.band + " income group · " + area.routed + " of " + area.total + " points routed";
+  byId("medians").replaceChildren(...countRows([...area.medians[categoryIndex][slot], area.nearby[categoryIndex]]));
+  const detail = byId("origin-detail");
+  const heading = detail.querySelector("h2");
+  const values = selectedPoint === null ? null : pointCounts(data.points[selectedPoint][3], data.points[selectedPoint][4], categoryIndex, slot);
+  if (values) {
+    const list = document.createElement("dl");
+    list.append(...countRows(values));
+    detail.replaceChildren(heading, list);
+  } else {
+    const notice = document.createElement("p");
+    notice.className = "muted";
+    notice.textContent = selectedPoint === null ? "Select a dot to see its counts." : "This point did not connect to the routing network.";
+    detail.replaceChildren(heading, notice);
+  }
+}
+day.addEventListener("change", () => { updateTimes(); render(); });
+for (const control of [time, category, measure]) control.addEventListener("change", render);
+neighborhood.addEventListener("change", () => { selectedPoint = null; render(); });
+render();
+</script>
+</body>
+</html>

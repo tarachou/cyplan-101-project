@@ -253,3 +253,37 @@ Destination categories can overlap. A multi-category destination may contribute 
 Unknown schedules and unresolved connections remain documented separately. Sensitivity scenarios illustrate selected assumptions; they do not remove the underlying uncertainty.
 
 The source snapshots have different dates, and the evaluated schedules are not observations of actual openings on the reference dates.
+
+## Presentation walking-access explorer
+
+Run `python walking_access_report.py` from the project with the existing
+dependencies installed. Open
+[`outputs/maps/walking_access_explorer.html`](outputs/maps/walking_access_explorer.html)
+in a browser. The map runs locally without map tiles or a network connection.
+It shows the sampled starting points with filters for day, departure time,
+destination category, and the opening-hours assumption.
+
+The report reads the saved presentation-run outputs in
+`data/processed/presentation_walking/` (from revision `dfcd57f` of the final
+walking analysis). The snapshot contains the 446 residential locations and the
+time-and-category counts for the 443 that could be routed. It uses the
+presentation's 15-minute, 4.8 km/h walking scenario. The report summarizes the saved routes without downloading or rerouting them.
+
+The [summary table](outputs/tables/walking_access_hours_comparison.csv) gives
+neighborhood medians and the share of routed origins with at least one
+destination under each definition. The
+[noon chart](outputs/figures/walking_access_hours_comparison.png) compares
+recorded-open counts, a scenario where reachable destinations with unknown
+hours are open, and all reachable mapped destinations regardless of hours.
+All three medians are computed from origin-level counts. The all-hours
+comparison still depends on the completeness of the mapped destination inventory.
+
+The explorer also offers **Mapped within 400 m**, a local destination count
+computed from the presentation's OpenStreetMap inventory. This uses straight-line
+distance in a projected CRS and includes locations with missing hours. The
+[nearby-supply chart](outputs/figures/walking_access_nearby_supply.png) compares
+that measure with all-hours network reachability within each neighborhood.
+The [origin-level table](outputs/tables/walking_access_nearby_supply.csv) contains
+the paired counts by category. The 400 m radius is an exploratory choice.
+Both measures share the same mapped inventory, and walking areas overlap, so
+the reported rank correlations describe the sample without testing a causal effect.

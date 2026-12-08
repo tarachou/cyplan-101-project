@@ -1,0 +1,2216 @@
+origin_id,nhood,income_band,category,mapped_within_400m,recorded_open,open_if_unknown_hours_open,reachable_destinations
+bayview_hunters_point_2209_16705,Bayview Hunters Point,Lower,All destinations,24,5,56,56
+bayview_hunters_point_2209_16706,Bayview Hunters Point,Lower,All destinations,5,5,50,50
+bayview_hunters_point_2209_16707,Bayview Hunters Point,Lower,All destinations,4,9,26,30
+bayview_hunters_point_2210_16702,Bayview Hunters Point,Lower,All destinations,32,7,62,62
+bayview_hunters_point_2210_16703,Bayview Hunters Point,Lower,All destinations,44,9,64,64
+bayview_hunters_point_2210_16704,Bayview Hunters Point,Lower,All destinations,44,9,68,68
+bayview_hunters_point_2210_16705,Bayview Hunters Point,Lower,All destinations,15,10,66,66
+bayview_hunters_point_2210_16706,Bayview Hunters Point,Lower,All destinations,4,6,50,50
+bayview_hunters_point_2210_16707,Bayview Hunters Point,Lower,All destinations,4,9,25,26
+bayview_hunters_point_2210_16708,Bayview Hunters Point,Lower,All destinations,4,9,28,29
+bayview_hunters_point_2210_16711,Bayview Hunters Point,Lower,All destinations,8,9,26,27
+bayview_hunters_point_2210_16713,Bayview Hunters Point,Lower,All destinations,3,4,17,19
+bayview_hunters_point_2211_16695,Bayview Hunters Point,Lower,All destinations,3,3,8,8
+bayview_hunters_point_2211_16696,Bayview Hunters Point,Lower,All destinations,2,3,10,10
+bayview_hunters_point_2211_16699,Bayview Hunters Point,Lower,All destinations,3,6,34,34
+bayview_hunters_point_2211_16700,Bayview Hunters Point,Lower,All destinations,5,6,50,50
+bayview_hunters_point_2211_16701,Bayview Hunters Point,Lower,All destinations,5,9,65,65
+bayview_hunters_point_2211_16702,Bayview Hunters Point,Lower,All destinations,7,10,50,50
+bayview_hunters_point_2211_16703,Bayview Hunters Point,Lower,All destinations,32,12,70,70
+bayview_hunters_point_2211_16704,Bayview Hunters Point,Lower,All destinations,2,13,79,79
+bayview_hunters_point_2211_16705,Bayview Hunters Point,Lower,All destinations,3,10,69,69
+bayview_hunters_point_2211_16706,Bayview Hunters Point,Lower,All destinations,1,10,69,70
+bayview_hunters_point_2211_16707,Bayview Hunters Point,Lower,All destinations,2,10,50,51
+bayview_hunters_point_2211_16708,Bayview Hunters Point,Lower,All destinations,3,9,33,34
+bayview_hunters_point_2211_16711,Bayview Hunters Point,Lower,All destinations,6,8,21,22
+bayview_hunters_point_2211_16713,Bayview Hunters Point,Lower,All destinations,3,3,5,5
+bayview_hunters_point_2212_16695,Bayview Hunters Point,Lower,All destinations,1,3,6,6
+bayview_hunters_point_2212_16696,Bayview Hunters Point,Lower,All destinations,1,3,6,6
+bayview_hunters_point_2212_16697,Bayview Hunters Point,Lower,All destinations,1,1,7,7
+bayview_hunters_point_2212_16698,Bayview Hunters Point,Lower,All destinations,1,3,11,11
+bayview_hunters_point_2212_16699,Bayview Hunters Point,Lower,All destinations,3,5,23,23
+bayview_hunters_point_2212_16700,Bayview Hunters Point,Lower,All destinations,4,6,36,36
+bayview_hunters_point_2212_16702,Bayview Hunters Point,Lower,All destinations,5,8,58,58
+bayview_hunters_point_2212_16703,Bayview Hunters Point,Lower,All destinations,5,11,55,55
+bayview_hunters_point_2212_16704,Bayview Hunters Point,Lower,All destinations,2,12,81,81
+bayview_hunters_point_2212_16705,Bayview Hunters Point,Lower,All destinations,1,13,70,70
+bayview_hunters_point_2212_16706,Bayview Hunters Point,Lower,All destinations,1,6,36,36
+bayview_hunters_point_2212_16707,Bayview Hunters Point,Lower,All destinations,1,11,51,52
+bayview_hunters_point_2212_16708,Bayview Hunters Point,Lower,All destinations,2,10,49,50
+bayview_hunters_point_2212_16713,Bayview Hunters Point,Lower,All destinations,5,10,24,27
+bayview_hunters_point_2213_16698,Bayview Hunters Point,Lower,All destinations,2,3,12,12
+bayview_hunters_point_2213_16699,Bayview Hunters Point,Lower,All destinations,5,5,20,20
+bayview_hunters_point_2213_16700,Bayview Hunters Point,Lower,All destinations,7,8,31,31
+bayview_hunters_point_2213_16701,Bayview Hunters Point,Lower,All destinations,9,10,36,36
+bayview_hunters_point_2213_16702,Bayview Hunters Point,Lower,All destinations,12,10,41,41
+bayview_hunters_point_2213_16703,Bayview Hunters Point,Lower,All destinations,15,10,53,53
+bayview_hunters_point_2213_16704,Bayview Hunters Point,Lower,All destinations,16,10,55,55
+bayview_hunters_point_2213_16705,Bayview Hunters Point,Lower,All destinations,17,10,51,51
+bayview_hunters_point_2213_16706,Bayview Hunters Point,Lower,All destinations,14,8,47,48
+bayview_hunters_point_2213_16707,Bayview Hunters Point,Lower,All destinations,12,6,46,47
+bayview_hunters_point_2214_16698,Bayview Hunters Point,Lower,All destinations,0,3,7,7
+bayview_hunters_point_2214_16699,Bayview Hunters Point,Lower,All destinations,2,3,12,12
+bayview_hunters_point_2214_16700,Bayview Hunters Point,Lower,All destinations,3,6,20,20
+bayview_hunters_point_2214_16702,Bayview Hunters Point,Lower,All destinations,12,10,43,43
+bayview_hunters_point_2214_16703,Bayview Hunters Point,Lower,All destinations,16,10,46,46
+bayview_hunters_point_2214_16704,Bayview Hunters Point,Lower,All destinations,20,10,45,45
+bayview_hunters_point_2214_16705,Bayview Hunters Point,Lower,All destinations,25,10,54,54
+bayview_hunters_point_2214_16706,Bayview Hunters Point,Lower,All destinations,20,8,49,49
+bayview_hunters_point_2214_16707,Bayview Hunters Point,Lower,All destinations,15,5,43,43
+bayview_hunters_point_2214_16708,Bayview Hunters Point,Lower,All destinations,14,6,41,41
+bayview_hunters_point_2214_16713,Bayview Hunters Point,Lower,All destinations,3,14,34,39
+bayview_hunters_point_2214_16714,Bayview Hunters Point,Lower,All destinations,3,21,42,47
+bayview_hunters_point_2215_16697,Bayview Hunters Point,Lower,All destinations,0,0,4,4
+bayview_hunters_point_2215_16698,Bayview Hunters Point,Lower,All destinations,0,0,4,4
+bayview_hunters_point_2215_16699,Bayview Hunters Point,Lower,All destinations,1,3,11,11
+bayview_hunters_point_2215_16700,Bayview Hunters Point,Lower,All destinations,3,5,16,16
+bayview_hunters_point_2215_16702,Bayview Hunters Point,Lower,All destinations,7,10,40,40
+bayview_hunters_point_2215_16703,Bayview Hunters Point,Lower,All destinations,9,9,43,43
+bayview_hunters_point_2215_16704,Bayview Hunters Point,Lower,All destinations,14,10,43,43
+bayview_hunters_point_2215_16705,Bayview Hunters Point,Lower,All destinations,21,10,52,52
+bayview_hunters_point_2215_16706,Bayview Hunters Point,Lower,All destinations,17,6,48,48
+bayview_hunters_point_2215_16707,Bayview Hunters Point,Lower,All destinations,15,6,44,44
+bayview_hunters_point_2215_16708,Bayview Hunters Point,Lower,All destinations,16,6,41,41
+bayview_hunters_point_2215_16709,Bayview Hunters Point,Lower,All destinations,13,4,38,38
+bayview_hunters_point_2216_16698,Bayview Hunters Point,Lower,All destinations,0,0,4,4
+bayview_hunters_point_2216_16702,Bayview Hunters Point,Lower,All destinations,2,7,32,32
+bayview_hunters_point_2216_16703,Bayview Hunters Point,Lower,All destinations,2,7,37,37
+bayview_hunters_point_2216_16704,Bayview Hunters Point,Lower,All destinations,2,7,40,40
+bayview_hunters_point_2216_16705,Bayview Hunters Point,Lower,All destinations,1,7,43,43
+bayview_hunters_point_2216_16706,Bayview Hunters Point,Lower,All destinations,1,6,44,44
+bayview_hunters_point_2216_16707,Bayview Hunters Point,Lower,All destinations,4,6,43,43
+bayview_hunters_point_2216_16708,Bayview Hunters Point,Lower,All destinations,13,4,38,38
+bayview_hunters_point_2217_16702,Bayview Hunters Point,Lower,All destinations,1,5,19,19
+bayview_hunters_point_2217_16703,Bayview Hunters Point,Lower,All destinations,2,5,23,23
+bayview_hunters_point_2217_16704,Bayview Hunters Point,Lower,All destinations,2,4,29,30
+bayview_hunters_point_2217_16705,Bayview Hunters Point,Lower,All destinations,1,4,32,33
+bayview_hunters_point_2217_16706,Bayview Hunters Point,Lower,All destinations,2,4,32,33
+bayview_hunters_point_2217_16707,Bayview Hunters Point,Lower,All destinations,1,4,27,28
+bayview_hunters_point_2218_16703,Bayview Hunters Point,Lower,All destinations,0,0,3,3
+bayview_hunters_point_2218_16704,Bayview Hunters Point,Lower,All destinations,3,2,10,11
+bayview_hunters_point_2218_16705,Bayview Hunters Point,Lower,All destinations,1,3,7,8
+bayview_hunters_point_2218_16706,Bayview Hunters Point,Lower,All destinations,2,3,11,12
+bayview_hunters_point_2218_16707,Bayview Hunters Point,Lower,All destinations,2,5,19,20
+bayview_hunters_point_2219_16703,Bayview Hunters Point,Lower,All destinations,2,1,3,4
+bayview_hunters_point_2219_16704,Bayview Hunters Point,Lower,All destinations,2,2,4,5
+bayview_hunters_point_2219_16705,Bayview Hunters Point,Lower,All destinations,2,3,5,6
+bayview_hunters_point_2220_16703,Bayview Hunters Point,Lower,All destinations,0,1,3,4
+bayview_hunters_point_2220_16704,Bayview Hunters Point,Lower,All destinations,2,2,5,6
+bayview_hunters_point_2220_16706,Bayview Hunters Point,Lower,All destinations,2,3,4,5
+bayview_hunters_point_2221_16702,Bayview Hunters Point,Lower,All destinations,0,1,2,3
+bayview_hunters_point_2221_16703,Bayview Hunters Point,Lower,All destinations,0,1,2,3
+bayview_hunters_point_2221_16704,Bayview Hunters Point,Lower,All destinations,1,1,2,3
+haight_ashbury_2192_16719,Haight Ashbury,Higher,All destinations,39,120,195,207
+haight_ashbury_2192_16720,Haight Ashbury,Higher,All destinations,86,118,187,197
+haight_ashbury_2192_16721,Haight Ashbury,Higher,All destinations,77,120,187,197
+haight_ashbury_2192_16722,Haight Ashbury,Higher,All destinations,64,117,188,202
+haight_ashbury_2193_16718,Haight Ashbury,Higher,All destinations,26,83,130,137
+haight_ashbury_2193_16719,Haight Ashbury,Higher,All destinations,38,115,185,195
+haight_ashbury_2193_16720,Haight Ashbury,Higher,All destinations,118,117,186,195
+haight_ashbury_2193_16721,Haight Ashbury,Higher,All destinations,118,114,184,197
+haight_ashbury_2193_16722,Haight Ashbury,Higher,All destinations,110,119,195,209
+haight_ashbury_2194_16718,Haight Ashbury,Higher,All destinations,16,95,155,164
+haight_ashbury_2194_16719,Haight Ashbury,Higher,All destinations,28,113,182,191
+haight_ashbury_2194_16720,Haight Ashbury,Higher,All destinations,130,112,182,194
+haight_ashbury_2194_16721,Haight Ashbury,Higher,All destinations,137,119,195,209
+haight_ashbury_2194_16722,Haight Ashbury,Higher,All destinations,124,133,233,250
+haight_ashbury_2195_16718,Haight Ashbury,Higher,All destinations,2,67,113,120
+haight_ashbury_2195_16719,Haight Ashbury,Higher,All destinations,6,105,172,181
+haight_ashbury_2195_16720,Haight Ashbury,Higher,All destinations,61,126,217,233
+haight_ashbury_2195_16721,Haight Ashbury,Higher,All destinations,86,132,237,255
+haight_ashbury_2195_16722,Haight Ashbury,Higher,All destinations,86,135,245,263
+haight_ashbury_2196_16719,Haight Ashbury,Higher,All destinations,2,127,259,276
+haight_ashbury_2196_16720,Haight Ashbury,Higher,All destinations,3,122,226,240
+haight_ashbury_2196_16721,Haight Ashbury,Higher,All destinations,51,144,266,288
+haight_ashbury_2196_16722,Haight Ashbury,Higher,All destinations,38,132,278,303
+haight_ashbury_2197_16721,Haight Ashbury,Higher,All destinations,28,142,345,376
+haight_ashbury_2197_16722,Haight Ashbury,Higher,All destinations,50,121,278,303
+haight_ashbury_2198_16721,Haight Ashbury,Higher,All destinations,32,135,376,411
+haight_ashbury_2198_16722,Haight Ashbury,Higher,All destinations,59,128,327,358
+haight_ashbury_2198_16723,Haight Ashbury,Higher,All destinations,79,100,245,271
+haight_ashbury_2199_16721,Haight Ashbury,Higher,All destinations,67,115,321,352
+haight_ashbury_2199_16722,Haight Ashbury,Higher,All destinations,83,116,305,341
+haight_ashbury_2199_16723,Haight Ashbury,Higher,All destinations,99,127,308,352
+haight_ashbury_2200_16721,Haight Ashbury,Higher,All destinations,83,111,287,326
+haight_ashbury_2200_16722,Haight Ashbury,Higher,All destinations,67,125,314,356
+japantown_2196_16727,Japantown,Lower,All destinations,43,65,186,203
+japantown_2196_16728,Japantown,Lower,All destinations,50,94,252,270
+japantown_2197_16727,Japantown,Lower,All destinations,45,110,289,314
+japantown_2197_16728,Japantown,Lower,All destinations,50,96,258,282
+japantown_2198_16728,Japantown,Lower,All destinations,84,107,286,310
+japantown_2199_16728,Japantown,Lower,All destinations,171,112,293,318
+japantown_2200_16728,Japantown,Lower,All destinations,169,126,344,374
+japantown_2200_16729,Japantown,Lower,All destinations,160,140,373,408
+japantown_2201_16728,Japantown,Lower,All destinations,121,183,471,518
+japantown_2201_16729,Japantown,Lower,All destinations,102,169,437,479
+japantown_2202_16728,Japantown,Lower,All destinations,66,207,521,575
+japantown_2202_16729,Japantown,Lower,All destinations,68,201,531,585
+mission_2202_16712,Mission,Middle,All destinations,37,158,400,435
+mission_2202_16713,Mission,Middle,All destinations,47,181,450,490
+mission_2202_16714,Mission,Middle,All destinations,50,202,448,491
+mission_2202_16715,Mission,Middle,All destinations,52,198,415,465
+mission_2202_16716,Mission,Middle,All destinations,61,203,463,518
+mission_2202_16717,Mission,Middle,All destinations,70,210,502,561
+mission_2202_16718,Mission,Middle,All destinations,103,188,459,515
+mission_2202_16719,Mission,Middle,All destinations,105,188,456,514
+mission_2202_16720,Mission,Middle,All destinations,94,176,425,489
+mission_2202_16721,Mission,Middle,All destinations,53,207,479,553
+mission_2202_16722,Mission,Middle,All destinations,52,192,462,537
+mission_2203_16712,Mission,Middle,All destinations,59,173,437,480
+mission_2203_16713,Mission,Middle,All destinations,102,205,488,532
+mission_2203_16714,Mission,Middle,All destinations,144,220,509,560
+mission_2203_16715,Mission,Middle,All destinations,138,235,490,549
+mission_2203_16716,Mission,Middle,All destinations,165,234,483,543
+mission_2203_16717,Mission,Middle,All destinations,176,231,489,551
+mission_2203_16718,Mission,Middle,All destinations,210,201,457,514
+mission_2203_16719,Mission,Middle,All destinations,151,203,473,539
+mission_2203_16720,Mission,Middle,All destinations,134,184,430,495
+mission_2203_16721,Mission,Middle,All destinations,62,229,517,600
+mission_2203_16722,Mission,Middle,All destinations,66,197,468,541
+mission_2203_16723,Mission,Middle,All destinations,74,196,460,532
+mission_2204_16712,Mission,Middle,All destinations,103,172,431,473
+mission_2204_16713,Mission,Middle,All destinations,162,211,511,559
+mission_2204_16714,Mission,Middle,All destinations,208,229,518,576
+mission_2204_16715,Mission,Middle,All destinations,198,244,532,590
+mission_2204_16716,Mission,Middle,All destinations,192,245,515,579
+mission_2204_16717,Mission,Middle,All destinations,185,243,521,587
+mission_2204_16718,Mission,Middle,All destinations,215,216,488,548
+mission_2204_16719,Mission,Middle,All destinations,163,214,487,548
+mission_2204_16720,Mission,Middle,All destinations,121,173,420,484
+mission_2204_16721,Mission,Middle,All destinations,65,211,504,573
+mission_2204_16722,Mission,Middle,All destinations,70,141,342,391
+mission_2204_16723,Mission,Middle,All destinations,98,199,472,540
+mission_2205_16712,Mission,Middle,All destinations,79,157,384,420
+mission_2205_16713,Mission,Middle,All destinations,170,179,445,491
+mission_2205_16714,Mission,Middle,All destinations,187,206,466,521
+mission_2205_16715,Mission,Middle,All destinations,165,235,511,569
+mission_2205_16716,Mission,Middle,All destinations,105,240,530,588
+mission_2205_16717,Mission,Middle,All destinations,114,227,537,599
+mission_2205_16718,Mission,Middle,All destinations,115,192,454,506
+mission_2205_16719,Mission,Middle,All destinations,89,180,421,476
+mission_2205_16720,Mission,Middle,All destinations,65,157,391,442
+mission_2205_16721,Mission,Middle,All destinations,45,174,405,462
+mission_2205_16722,Mission,Middle,All destinations,59,160,367,419
+mission_2205_16723,Mission,Middle,All destinations,70,183,418,474
+mission_2206_16712,Mission,Middle,All destinations,29,125,299,332
+mission_2206_16713,Mission,Middle,All destinations,107,145,344,386
+mission_2206_16714,Mission,Middle,All destinations,85,171,397,444
+mission_2206_16715,Mission,Middle,All destinations,76,211,459,512
+mission_2206_16716,Mission,Middle,All destinations,38,194,451,499
+mission_2206_16717,Mission,Middle,All destinations,58,200,487,533
+mission_2206_16718,Mission,Middle,All destinations,45,160,377,420
+mission_2206_16719,Mission,Middle,All destinations,46,154,382,430
+mission_2206_16721,Mission,Middle,All destinations,44,156,352,390
+mission_2206_16722,Mission,Middle,All destinations,53,144,324,363
+mission_2207_16712,Mission,Middle,All destinations,16,103,242,271
+mission_2207_16713,Mission,Middle,All destinations,78,118,267,299
+mission_2207_16714,Mission,Middle,All destinations,85,138,316,353
+mission_2207_16715,Mission,Middle,All destinations,71,151,361,403
+mission_2207_16716,Mission,Middle,All destinations,39,146,373,410
+mission_2207_16717,Mission,Middle,All destinations,43,129,315,349
+mission_2207_16718,Mission,Middle,All destinations,42,153,355,394
+mission_2207_16719,Mission,Middle,All destinations,49,131,327,363
+mission_2208_16712,Mission,Middle,All destinations,8,58,161,176
+mission_2208_16713,Mission,Middle,All destinations,52,90,203,227
+mission_2208_16714,Mission,Middle,All destinations,62,95,235,261
+mission_2208_16715,Mission,Middle,All destinations,51,76,240,261
+mission_2208_16716,Mission,Middle,All destinations,27,62,195,216
+mission_2208_16717,Mission,Middle,All destinations,35,81,206,225
+mission_2208_16718,Mission,Middle,All destinations,35,96,213,234
+mission_2208_16719,Mission,Middle,All destinations,34,103,222,236
+mission_2208_16720,Mission,Middle,All destinations,32,103,209,224
+mission_2209_16712,Mission,Middle,All destinations,10,38,120,132
+mission_2209_16713,Mission,Middle,All destinations,30,38,122,133
+mission_2209_16714,Mission,Middle,All destinations,36,39,130,143
+mission_2209_16715,Mission,Middle,All destinations,47,59,181,200
+mission_2209_16716,Mission,Middle,All destinations,7,38,97,111
+mission_2209_16718,Mission,Middle,All destinations,20,97,195,208
+mission_2209_16719,Mission,Middle,All destinations,36,109,213,224
+mission_2210_16713,Mission,Middle,All destinations,12,27,89,100
+mission_2210_16714,Mission,Middle,All destinations,17,34,109,121
+mission_bay_2210_16719,Mission Bay,Higher,All destinations,38,95,183,189
+mission_bay_2210_16720,Mission Bay,Higher,All destinations,59,105,200,205
+mission_bay_2210_16721,Mission Bay,Higher,All destinations,65,113,213,223
+mission_bay_2210_16722,Mission Bay,Higher,All destinations,58,110,199,204
+mission_bay_2211_16719,Mission Bay,Higher,All destinations,44,89,171,175
+mission_bay_2211_16720,Mission Bay,Higher,All destinations,51,104,194,200
+mission_bay_2211_16722,Mission Bay,Higher,All destinations,18,62,124,128
+mission_bay_2211_16723,Mission Bay,Higher,All destinations,23,109,222,236
+mission_bay_2211_16724,Mission Bay,Higher,All destinations,24,110,223,238
+mission_bay_2212_16720,Mission Bay,Higher,All destinations,29,97,189,192
+mission_bay_2212_16722,Mission Bay,Higher,All destinations,4,83,160,166
+mission_bay_2212_16723,Mission Bay,Higher,All destinations,4,52,111,120
+mission_bay_2213_16719,Mission Bay,Higher,All destinations,38,90,169,173
+mission_bay_2213_16722,Mission Bay,Higher,All destinations,36,72,142,146
+mission_bay_2213_16723,Mission Bay,Higher,All destinations,20,53,104,113
+mission_bay_2213_16724,Mission Bay,Higher,All destinations,42,72,139,150
+mission_bay_2213_16725,Mission Bay,Higher,All destinations,60,81,165,177
+mission_bay_2214_16721,Mission Bay,Higher,All destinations,43,55,111,114
+mission_bay_2214_16722,Mission Bay,Higher,All destinations,35,57,121,130
+mission_bay_2214_16723,Mission Bay,Higher,All destinations,37,58,119,128
+mission_bay_2214_16724,Mission Bay,Higher,All destinations,34,67,133,144
+mission_bay_2214_16725,Mission Bay,Higher,All destinations,60,73,149,161
+mission_bay_2214_16726,Mission Bay,Higher,All destinations,57,67,136,149
+mission_bay_2215_16722,Mission Bay,Higher,All destinations,39,49,104,110
+mission_bay_2215_16723,Mission Bay,Higher,All destinations,35,51,109,116
+mission_bay_2215_16724,Mission Bay,Higher,All destinations,32,67,132,143
+mission_bay_2215_16726,Mission Bay,Higher,All destinations,28,54,113,124
+sunset_parkside_2172_16717,Sunset/Parkside,Middle,All destinations,22,9,39,44
+sunset_parkside_2172_16718,Sunset/Parkside,Middle,All destinations,12,8,37,39
+sunset_parkside_2173_16708,Sunset/Parkside,Middle,All destinations,10,9,28,32
+sunset_parkside_2173_16709,Sunset/Parkside,Middle,All destinations,8,9,23,27
+sunset_parkside_2173_16710,Sunset/Parkside,Middle,All destinations,8,7,13,16
+sunset_parkside_2173_16711,Sunset/Parkside,Middle,All destinations,0,5,7,10
+sunset_parkside_2173_16712,Sunset/Parkside,Middle,All destinations,0,11,23,26
+sunset_parkside_2173_16713,Sunset/Parkside,Middle,All destinations,16,9,23,24
+sunset_parkside_2173_16714,Sunset/Parkside,Middle,All destinations,16,12,39,41
+sunset_parkside_2173_16715,Sunset/Parkside,Middle,All destinations,3,13,49,50
+sunset_parkside_2173_16716,Sunset/Parkside,Middle,All destinations,18,15,55,60
+sunset_parkside_2173_16717,Sunset/Parkside,Middle,All destinations,28,14,54,59
+sunset_parkside_2173_16718,Sunset/Parkside,Middle,All destinations,24,9,40,45
+sunset_parkside_2174_16706,Sunset/Parkside,Middle,All destinations,7,7,20,24
+sunset_parkside_2174_16707,Sunset/Parkside,Middle,All destinations,11,9,30,34
+sunset_parkside_2174_16708,Sunset/Parkside,Middle,All destinations,10,9,27,31
+sunset_parkside_2174_16709,Sunset/Parkside,Middle,All destinations,10,10,26,30
+sunset_parkside_2174_16710,Sunset/Parkside,Middle,All destinations,10,15,41,45
+sunset_parkside_2174_16711,Sunset/Parkside,Middle,All destinations,0,13,37,40
+sunset_parkside_2174_16712,Sunset/Parkside,Middle,All destinations,12,14,32,37
+sunset_parkside_2174_16713,Sunset/Parkside,Middle,All destinations,17,16,47,51
+sunset_parkside_2174_16714,Sunset/Parkside,Middle,All destinations,20,15,51,53
+sunset_parkside_2174_16715,Sunset/Parkside,Middle,All destinations,21,17,57,63
+sunset_parkside_2174_16716,Sunset/Parkside,Middle,All destinations,25,15,55,61
+sunset_parkside_2174_16717,Sunset/Parkside,Middle,All destinations,29,15,56,61
+sunset_parkside_2174_16718,Sunset/Parkside,Middle,All destinations,28,11,52,57
+sunset_parkside_2174_16719,Sunset/Parkside,Middle,All destinations,14,9,41,46
+sunset_parkside_2175_16706,Sunset/Parkside,Middle,All destinations,12,10,32,36
+sunset_parkside_2175_16707,Sunset/Parkside,Middle,All destinations,7,9,29,33
+sunset_parkside_2175_16708,Sunset/Parkside,Middle,All destinations,24,9,25,29
+sunset_parkside_2175_16709,Sunset/Parkside,Middle,All destinations,21,10,30,34
+sunset_parkside_2175_16710,Sunset/Parkside,Middle,All destinations,7,11,37,40
+sunset_parkside_2175_16711,Sunset/Parkside,Middle,All destinations,1,17,46,51
+sunset_parkside_2175_16712,Sunset/Parkside,Middle,All destinations,2,16,43,48
+sunset_parkside_2175_16713,Sunset/Parkside,Middle,All destinations,19,10,34,36
+sunset_parkside_2175_16714,Sunset/Parkside,Middle,All destinations,23,15,55,61
+sunset_parkside_2175_16715,Sunset/Parkside,Middle,All destinations,5,17,57,63
+sunset_parkside_2175_16716,Sunset/Parkside,Middle,All destinations,15,17,59,65
+sunset_parkside_2175_16717,Sunset/Parkside,Middle,All destinations,28,15,63,70
+sunset_parkside_2175_16718,Sunset/Parkside,Middle,All destinations,20,9,40,45
+sunset_parkside_2175_16719,Sunset/Parkside,Middle,All destinations,5,9,39,44
+sunset_parkside_2176_16705,Sunset/Parkside,Middle,All destinations,5,8,36,37
+sunset_parkside_2176_16706,Sunset/Parkside,Middle,All destinations,10,7,30,31
+sunset_parkside_2176_16707,Sunset/Parkside,Middle,All destinations,6,9,27,31
+sunset_parkside_2176_16708,Sunset/Parkside,Middle,All destinations,18,9,32,36
+sunset_parkside_2176_16709,Sunset/Parkside,Middle,All destinations,13,9,34,39
+sunset_parkside_2176_16710,Sunset/Parkside,Middle,All destinations,11,8,30,34
+sunset_parkside_2176_16711,Sunset/Parkside,Middle,All destinations,2,16,43,47
+sunset_parkside_2176_16712,Sunset/Parkside,Middle,All destinations,2,11,38,40
+sunset_parkside_2176_16713,Sunset/Parkside,Middle,All destinations,6,13,45,49
+sunset_parkside_2176_16714,Sunset/Parkside,Middle,All destinations,7,13,49,55
+sunset_parkside_2176_16715,Sunset/Parkside,Middle,All destinations,8,15,62,68
+sunset_parkside_2176_16716,Sunset/Parkside,Middle,All destinations,9,18,65,72
+sunset_parkside_2176_16717,Sunset/Parkside,Middle,All destinations,12,12,54,61
+sunset_parkside_2176_16718,Sunset/Parkside,Middle,All destinations,10,12,51,58
+sunset_parkside_2176_16719,Sunset/Parkside,Middle,All destinations,10,6,39,44
+sunset_parkside_2177_16703,Sunset/Parkside,Middle,All destinations,0,4,13,13
+sunset_parkside_2177_16704,Sunset/Parkside,Middle,All destinations,1,4,15,16
+sunset_parkside_2177_16705,Sunset/Parkside,Middle,All destinations,1,6,21,22
+sunset_parkside_2177_16706,Sunset/Parkside,Middle,All destinations,2,3,9,10
+sunset_parkside_2177_16707,Sunset/Parkside,Middle,All destinations,4,12,38,41
+sunset_parkside_2177_16708,Sunset/Parkside,Middle,All destinations,13,11,37,42
+sunset_parkside_2177_16709,Sunset/Parkside,Middle,All destinations,11,15,50,54
+sunset_parkside_2177_16710,Sunset/Parkside,Middle,All destinations,11,8,33,37
+sunset_parkside_2177_16711,Sunset/Parkside,Middle,All destinations,0,7,27,30
+sunset_parkside_2177_16713,Sunset/Parkside,Middle,All destinations,6,12,41,43
+sunset_parkside_2177_16714,Sunset/Parkside,Middle,All destinations,4,13,48,52
+sunset_parkside_2177_16715,Sunset/Parkside,Middle,All destinations,4,14,53,59
+sunset_parkside_2177_16716,Sunset/Parkside,Middle,All destinations,5,10,60,67
+sunset_parkside_2177_16717,Sunset/Parkside,Middle,All destinations,7,12,55,62
+sunset_parkside_2177_16718,Sunset/Parkside,Middle,All destinations,9,8,48,54
+sunset_parkside_2177_16719,Sunset/Parkside,Middle,All destinations,4,6,30,35
+sunset_parkside_2178_16703,Sunset/Parkside,Middle,All destinations,1,4,13,13
+sunset_parkside_2178_16704,Sunset/Parkside,Middle,All destinations,11,4,14,14
+sunset_parkside_2178_16705,Sunset/Parkside,Middle,All destinations,12,4,16,17
+sunset_parkside_2178_16706,Sunset/Parkside,Middle,All destinations,3,7,32,33
+sunset_parkside_2178_16707,Sunset/Parkside,Middle,All destinations,3,9,39,41
+sunset_parkside_2178_16708,Sunset/Parkside,Middle,All destinations,4,14,54,57
+sunset_parkside_2178_16709,Sunset/Parkside,Middle,All destinations,4,18,59,65
+sunset_parkside_2178_16710,Sunset/Parkside,Middle,All destinations,3,9,43,45
+sunset_parkside_2178_16711,Sunset/Parkside,Middle,All destinations,0,7,41,43
+sunset_parkside_2178_16712,Sunset/Parkside,Middle,All destinations,0,5,26,27
+sunset_parkside_2178_16713,Sunset/Parkside,Middle,All destinations,11,7,27,28
+sunset_parkside_2178_16714,Sunset/Parkside,Middle,All destinations,19,15,63,65
+sunset_parkside_2178_16715,Sunset/Parkside,Middle,All destinations,8,7,42,46
+sunset_parkside_2178_16716,Sunset/Parkside,Middle,All destinations,3,10,46,52
+sunset_parkside_2178_16717,Sunset/Parkside,Middle,All destinations,11,10,69,74
+sunset_parkside_2178_16718,Sunset/Parkside,Middle,All destinations,8,5,33,38
+sunset_parkside_2178_16719,Sunset/Parkside,Middle,All destinations,1,3,23,28
+sunset_parkside_2179_16703,Sunset/Parkside,Middle,All destinations,5,4,13,13
+sunset_parkside_2179_16704,Sunset/Parkside,Middle,All destinations,12,4,13,13
+sunset_parkside_2179_16705,Sunset/Parkside,Middle,All destinations,12,4,16,17
+sunset_parkside_2179_16706,Sunset/Parkside,Middle,All destinations,13,5,19,19
+sunset_parkside_2179_16707,Sunset/Parkside,Middle,All destinations,1,12,44,45
+sunset_parkside_2179_16708,Sunset/Parkside,Middle,All destinations,7,14,54,57
+sunset_parkside_2179_16709,Sunset/Parkside,Middle,All destinations,8,13,65,68
+sunset_parkside_2179_16710,Sunset/Parkside,Middle,All destinations,7,15,62,65
+sunset_parkside_2179_16711,Sunset/Parkside,Middle,All destinations,0,9,41,42
+sunset_parkside_2179_16712,Sunset/Parkside,Middle,All destinations,0,13,44,46
+sunset_parkside_2179_16713,Sunset/Parkside,Middle,All destinations,15,9,45,46
+sunset_parkside_2179_16714,Sunset/Parkside,Middle,All destinations,15,11,68,71
+sunset_parkside_2179_16715,Sunset/Parkside,Middle,All destinations,15,9,54,56
+sunset_parkside_2179_16716,Sunset/Parkside,Middle,All destinations,11,8,47,50
+sunset_parkside_2179_16717,Sunset/Parkside,Middle,All destinations,15,27,89,94
+sunset_parkside_2179_16718,Sunset/Parkside,Middle,All destinations,15,42,116,122
+sunset_parkside_2179_16719,Sunset/Parkside,Middle,All destinations,3,29,80,85
+sunset_parkside_2180_16703,Sunset/Parkside,Middle,All destinations,3,8,20,20
+sunset_parkside_2180_16704,Sunset/Parkside,Middle,All destinations,11,5,16,16
+sunset_parkside_2180_16705,Sunset/Parkside,Middle,All destinations,12,4,13,13
+sunset_parkside_2180_16706,Sunset/Parkside,Middle,All destinations,11,4,15,15
+sunset_parkside_2180_16707,Sunset/Parkside,Middle,All destinations,1,15,53,56
+sunset_parkside_2180_16708,Sunset/Parkside,Middle,All destinations,24,13,64,67
+sunset_parkside_2180_16709,Sunset/Parkside,Middle,All destinations,27,14,78,81
+sunset_parkside_2180_16710,Sunset/Parkside,Middle,All destinations,22,12,63,66
+sunset_parkside_2180_16711,Sunset/Parkside,Middle,All destinations,0,17,62,65
+sunset_parkside_2180_16712,Sunset/Parkside,Middle,All destinations,0,14,64,66
+sunset_parkside_2180_16713,Sunset/Parkside,Middle,All destinations,17,12,65,69
+sunset_parkside_2180_16714,Sunset/Parkside,Middle,All destinations,19,11,79,83
+sunset_parkside_2180_16715,Sunset/Parkside,Middle,All destinations,16,12,82,85
+sunset_parkside_2180_16716,Sunset/Parkside,Middle,All destinations,15,29,100,102
+sunset_parkside_2180_16717,Sunset/Parkside,Middle,All destinations,18,43,124,129
+sunset_parkside_2180_16718,Sunset/Parkside,Middle,All destinations,25,45,117,124
+sunset_parkside_2180_16719,Sunset/Parkside,Middle,All destinations,6,40,104,109
+sunset_parkside_2181_16704,Sunset/Parkside,Middle,All destinations,0,8,27,27
+sunset_parkside_2181_16705,Sunset/Parkside,Middle,All destinations,6,5,24,24
+sunset_parkside_2181_16706,Sunset/Parkside,Middle,All destinations,1,4,15,15
+sunset_parkside_2181_16707,Sunset/Parkside,Middle,All destinations,0,8,30,31
+sunset_parkside_2181_16708,Sunset/Parkside,Middle,All destinations,31,12,65,68
+sunset_parkside_2181_16709,Sunset/Parkside,Middle,All destinations,36,14,76,79
+sunset_parkside_2181_16710,Sunset/Parkside,Middle,All destinations,33,12,73,77
+sunset_parkside_2181_16711,Sunset/Parkside,Middle,All destinations,1,15,80,84
+sunset_parkside_2181_16712,Sunset/Parkside,Middle,All destinations,1,19,87,92
+sunset_parkside_2181_16713,Sunset/Parkside,Middle,All destinations,14,8,65,67
+sunset_parkside_2181_16714,Sunset/Parkside,Middle,All destinations,19,11,74,76
+sunset_parkside_2181_16715,Sunset/Parkside,Middle,All destinations,16,21,109,112
+sunset_parkside_2181_16716,Sunset/Parkside,Middle,All destinations,7,40,141,145
+sunset_parkside_2181_16717,Sunset/Parkside,Middle,All destinations,33,47,134,139
+sunset_parkside_2181_16718,Sunset/Parkside,Middle,All destinations,60,47,128,134
+sunset_parkside_2181_16719,Sunset/Parkside,Middle,All destinations,41,45,118,123
+sunset_parkside_2182_16704,Sunset/Parkside,Middle,All destinations,0,21,82,82
+sunset_parkside_2182_16705,Sunset/Parkside,Middle,All destinations,0,18,59,59
+sunset_parkside_2182_16706,Sunset/Parkside,Middle,All destinations,0,8,38,38
+sunset_parkside_2182_16707,Sunset/Parkside,Middle,All destinations,2,12,61,64
+sunset_parkside_2182_16708,Sunset/Parkside,Middle,All destinations,33,14,76,79
+sunset_parkside_2182_16709,Sunset/Parkside,Middle,All destinations,41,14,83,87
+sunset_parkside_2182_16710,Sunset/Parkside,Middle,All destinations,38,17,90,94
+sunset_parkside_2182_16711,Sunset/Parkside,Middle,All destinations,2,15,98,102
+sunset_parkside_2182_16712,Sunset/Parkside,Middle,All destinations,2,17,101,106
+sunset_parkside_2182_16713,Sunset/Parkside,Middle,All destinations,29,12,81,86
+sunset_parkside_2182_16714,Sunset/Parkside,Middle,All destinations,35,18,95,97
+sunset_parkside_2182_16715,Sunset/Parkside,Middle,All destinations,25,39,138,142
+sunset_parkside_2182_16716,Sunset/Parkside,Middle,All destinations,2,49,157,164
+sunset_parkside_2182_16717,Sunset/Parkside,Middle,All destinations,64,52,165,173
+sunset_parkside_2182_16718,Sunset/Parkside,Middle,All destinations,84,52,144,150
+sunset_parkside_2182_16719,Sunset/Parkside,Middle,All destinations,80,47,122,128
+sunset_parkside_2183_16704,Sunset/Parkside,Middle,All destinations,17,20,81,81
+sunset_parkside_2183_16705,Sunset/Parkside,Middle,All destinations,0,23,97,97
+sunset_parkside_2183_16706,Sunset/Parkside,Middle,All destinations,0,21,88,88
+sunset_parkside_2183_16707,Sunset/Parkside,Middle,All destinations,2,13,83,85
+sunset_parkside_2183_16708,Sunset/Parkside,Middle,All destinations,31,14,78,82
+sunset_parkside_2183_16709,Sunset/Parkside,Middle,All destinations,42,14,85,89
+sunset_parkside_2183_16710,Sunset/Parkside,Middle,All destinations,39,16,102,107
+sunset_parkside_2183_16711,Sunset/Parkside,Middle,All destinations,5,19,114,120
+sunset_parkside_2183_16712,Sunset/Parkside,Middle,All destinations,4,11,93,98
+sunset_parkside_2183_16713,Sunset/Parkside,Middle,All destinations,39,8,71,74
+sunset_parkside_2183_16714,Sunset/Parkside,Middle,All destinations,41,25,90,94
+sunset_parkside_2183_16715,Sunset/Parkside,Middle,All destinations,39,47,145,152
+sunset_parkside_2183_16716,Sunset/Parkside,Middle,All destinations,2,51,157,164
+sunset_parkside_2183_16717,Sunset/Parkside,Middle,All destinations,68,56,169,177
+sunset_parkside_2183_16718,Sunset/Parkside,Middle,All destinations,96,63,179,189
+sunset_parkside_2183_16719,Sunset/Parkside,Middle,All destinations,88,56,131,137
+sunset_parkside_2184_16704,Sunset/Parkside,Middle,All destinations,68,19,86,86
+sunset_parkside_2184_16705,Sunset/Parkside,Middle,All destinations,21,25,112,114
+sunset_parkside_2184_16707,Sunset/Parkside,Middle,All destinations,2,25,146,152
+sunset_parkside_2184_16708,Sunset/Parkside,Middle,All destinations,32,31,168,174
+sunset_parkside_2184_16709,Sunset/Parkside,Middle,All destinations,37,25,112,116
+sunset_parkside_2184_16710,Sunset/Parkside,Middle,All destinations,35,16,100,106
+sunset_parkside_2184_16711,Sunset/Parkside,Middle,All destinations,4,12,99,104
+sunset_parkside_2184_16712,Sunset/Parkside,Middle,All destinations,3,10,86,89
+sunset_parkside_2184_16713,Sunset/Parkside,Middle,All destinations,30,7,72,75
+sunset_parkside_2184_16714,Sunset/Parkside,Middle,All destinations,32,9,61,65
+sunset_parkside_2184_16715,Sunset/Parkside,Middle,All destinations,29,37,105,112
+sunset_parkside_2184_16716,Sunset/Parkside,Middle,All destinations,2,52,150,157
+sunset_parkside_2184_16717,Sunset/Parkside,Middle,All destinations,36,66,185,195
+sunset_parkside_2184_16718,Sunset/Parkside,Middle,All destinations,84,92,219,236
+sunset_parkside_2184_16719,Sunset/Parkside,Middle,All destinations,80,86,171,184
+bayview_hunters_point_2209_16705,Bayview Hunters Point,Lower,Grocery/convenience,4,2,13,13
+bayview_hunters_point_2209_16706,Bayview Hunters Point,Lower,Grocery/convenience,2,2,10,10
+bayview_hunters_point_2209_16707,Bayview Hunters Point,Lower,Grocery/convenience,0,1,4,4
+bayview_hunters_point_2210_16702,Bayview Hunters Point,Lower,Grocery/convenience,6,3,12,12
+bayview_hunters_point_2210_16703,Bayview Hunters Point,Lower,Grocery/convenience,7,2,13,13
+bayview_hunters_point_2210_16704,Bayview Hunters Point,Lower,Grocery/convenience,8,2,13,13
+bayview_hunters_point_2210_16705,Bayview Hunters Point,Lower,Grocery/convenience,3,2,12,12
+bayview_hunters_point_2210_16706,Bayview Hunters Point,Lower,Grocery/convenience,2,2,10,10
+bayview_hunters_point_2210_16707,Bayview Hunters Point,Lower,Grocery/convenience,0,1,4,4
+bayview_hunters_point_2210_16708,Bayview Hunters Point,Lower,Grocery/convenience,1,1,5,5
+bayview_hunters_point_2210_16711,Bayview Hunters Point,Lower,Grocery/convenience,1,1,4,4
+bayview_hunters_point_2210_16713,Bayview Hunters Point,Lower,Grocery/convenience,1,1,4,4
+bayview_hunters_point_2211_16695,Bayview Hunters Point,Lower,Grocery/convenience,1,1,3,3
+bayview_hunters_point_2211_16696,Bayview Hunters Point,Lower,Grocery/convenience,1,1,4,4
+bayview_hunters_point_2211_16699,Bayview Hunters Point,Lower,Grocery/convenience,0,2,6,6
+bayview_hunters_point_2211_16700,Bayview Hunters Point,Lower,Grocery/convenience,1,2,9,9
+bayview_hunters_point_2211_16701,Bayview Hunters Point,Lower,Grocery/convenience,2,3,13,13
+bayview_hunters_point_2211_16702,Bayview Hunters Point,Lower,Grocery/convenience,2,1,6,6
+bayview_hunters_point_2211_16703,Bayview Hunters Point,Lower,Grocery/convenience,5,2,13,13
+bayview_hunters_point_2211_16704,Bayview Hunters Point,Lower,Grocery/convenience,2,3,15,15
+bayview_hunters_point_2211_16705,Bayview Hunters Point,Lower,Grocery/convenience,3,2,12,12
+bayview_hunters_point_2211_16706,Bayview Hunters Point,Lower,Grocery/convenience,1,2,13,13
+bayview_hunters_point_2211_16707,Bayview Hunters Point,Lower,Grocery/convenience,1,2,9,9
+bayview_hunters_point_2211_16708,Bayview Hunters Point,Lower,Grocery/convenience,1,1,5,5
+bayview_hunters_point_2211_16711,Bayview Hunters Point,Lower,Grocery/convenience,1,1,3,3
+bayview_hunters_point_2211_16713,Bayview Hunters Point,Lower,Grocery/convenience,0,1,1,1
+bayview_hunters_point_2212_16695,Bayview Hunters Point,Lower,Grocery/convenience,0,1,2,2
+bayview_hunters_point_2212_16696,Bayview Hunters Point,Lower,Grocery/convenience,0,1,2,2
+bayview_hunters_point_2212_16697,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2212_16698,Bayview Hunters Point,Lower,Grocery/convenience,0,2,5,5
+bayview_hunters_point_2212_16699,Bayview Hunters Point,Lower,Grocery/convenience,0,2,6,6
+bayview_hunters_point_2212_16700,Bayview Hunters Point,Lower,Grocery/convenience,1,2,7,7
+bayview_hunters_point_2212_16702,Bayview Hunters Point,Lower,Grocery/convenience,2,1,10,10
+bayview_hunters_point_2212_16703,Bayview Hunters Point,Lower,Grocery/convenience,1,2,9,9
+bayview_hunters_point_2212_16704,Bayview Hunters Point,Lower,Grocery/convenience,1,2,14,14
+bayview_hunters_point_2212_16705,Bayview Hunters Point,Lower,Grocery/convenience,1,2,10,10
+bayview_hunters_point_2212_16706,Bayview Hunters Point,Lower,Grocery/convenience,1,1,8,8
+bayview_hunters_point_2212_16707,Bayview Hunters Point,Lower,Grocery/convenience,1,1,9,9
+bayview_hunters_point_2212_16708,Bayview Hunters Point,Lower,Grocery/convenience,1,1,8,8
+bayview_hunters_point_2212_16713,Bayview Hunters Point,Lower,Grocery/convenience,1,2,6,7
+bayview_hunters_point_2213_16698,Bayview Hunters Point,Lower,Grocery/convenience,0,2,4,4
+bayview_hunters_point_2213_16699,Bayview Hunters Point,Lower,Grocery/convenience,2,2,5,5
+bayview_hunters_point_2213_16700,Bayview Hunters Point,Lower,Grocery/convenience,3,2,6,6
+bayview_hunters_point_2213_16701,Bayview Hunters Point,Lower,Grocery/convenience,2,3,8,8
+bayview_hunters_point_2213_16702,Bayview Hunters Point,Lower,Grocery/convenience,1,3,7,7
+bayview_hunters_point_2213_16703,Bayview Hunters Point,Lower,Grocery/convenience,1,3,11,11
+bayview_hunters_point_2213_16704,Bayview Hunters Point,Lower,Grocery/convenience,1,2,10,10
+bayview_hunters_point_2213_16705,Bayview Hunters Point,Lower,Grocery/convenience,2,2,10,10
+bayview_hunters_point_2213_16706,Bayview Hunters Point,Lower,Grocery/convenience,3,1,7,7
+bayview_hunters_point_2213_16707,Bayview Hunters Point,Lower,Grocery/convenience,3,0,5,5
+bayview_hunters_point_2214_16698,Bayview Hunters Point,Lower,Grocery/convenience,0,2,3,3
+bayview_hunters_point_2214_16699,Bayview Hunters Point,Lower,Grocery/convenience,2,2,3,3
+bayview_hunters_point_2214_16700,Bayview Hunters Point,Lower,Grocery/convenience,2,2,4,4
+bayview_hunters_point_2214_16702,Bayview Hunters Point,Lower,Grocery/convenience,1,3,8,8
+bayview_hunters_point_2214_16703,Bayview Hunters Point,Lower,Grocery/convenience,1,3,8,8
+bayview_hunters_point_2214_16704,Bayview Hunters Point,Lower,Grocery/convenience,2,2,7,7
+bayview_hunters_point_2214_16705,Bayview Hunters Point,Lower,Grocery/convenience,3,2,8,8
+bayview_hunters_point_2214_16706,Bayview Hunters Point,Lower,Grocery/convenience,3,1,7,7
+bayview_hunters_point_2214_16707,Bayview Hunters Point,Lower,Grocery/convenience,2,0,5,5
+bayview_hunters_point_2214_16708,Bayview Hunters Point,Lower,Grocery/convenience,2,0,5,5
+bayview_hunters_point_2214_16713,Bayview Hunters Point,Lower,Grocery/convenience,1,2,6,6
+bayview_hunters_point_2214_16714,Bayview Hunters Point,Lower,Grocery/convenience,1,2,6,6
+bayview_hunters_point_2215_16697,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2215_16698,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2215_16699,Bayview Hunters Point,Lower,Grocery/convenience,1,2,3,3
+bayview_hunters_point_2215_16700,Bayview Hunters Point,Lower,Grocery/convenience,2,2,3,3
+bayview_hunters_point_2215_16702,Bayview Hunters Point,Lower,Grocery/convenience,1,3,7,7
+bayview_hunters_point_2215_16703,Bayview Hunters Point,Lower,Grocery/convenience,2,2,8,8
+bayview_hunters_point_2215_16704,Bayview Hunters Point,Lower,Grocery/convenience,2,2,7,7
+bayview_hunters_point_2215_16705,Bayview Hunters Point,Lower,Grocery/convenience,2,2,8,8
+bayview_hunters_point_2215_16706,Bayview Hunters Point,Lower,Grocery/convenience,3,0,6,6
+bayview_hunters_point_2215_16707,Bayview Hunters Point,Lower,Grocery/convenience,2,0,4,4
+bayview_hunters_point_2215_16708,Bayview Hunters Point,Lower,Grocery/convenience,1,0,4,4
+bayview_hunters_point_2215_16709,Bayview Hunters Point,Lower,Grocery/convenience,0,0,3,3
+bayview_hunters_point_2216_16698,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2216_16702,Bayview Hunters Point,Lower,Grocery/convenience,1,0,4,4
+bayview_hunters_point_2216_16703,Bayview Hunters Point,Lower,Grocery/convenience,1,0,4,4
+bayview_hunters_point_2216_16704,Bayview Hunters Point,Lower,Grocery/convenience,1,0,5,5
+bayview_hunters_point_2216_16705,Bayview Hunters Point,Lower,Grocery/convenience,0,0,5,5
+bayview_hunters_point_2216_16706,Bayview Hunters Point,Lower,Grocery/convenience,1,0,5,5
+bayview_hunters_point_2216_16707,Bayview Hunters Point,Lower,Grocery/convenience,1,0,4,4
+bayview_hunters_point_2216_16708,Bayview Hunters Point,Lower,Grocery/convenience,0,0,3,3
+bayview_hunters_point_2217_16702,Bayview Hunters Point,Lower,Grocery/convenience,0,0,2,2
+bayview_hunters_point_2217_16703,Bayview Hunters Point,Lower,Grocery/convenience,1,0,3,3
+bayview_hunters_point_2217_16704,Bayview Hunters Point,Lower,Grocery/convenience,1,0,5,5
+bayview_hunters_point_2217_16705,Bayview Hunters Point,Lower,Grocery/convenience,0,0,4,4
+bayview_hunters_point_2217_16706,Bayview Hunters Point,Lower,Grocery/convenience,0,0,3,3
+bayview_hunters_point_2217_16707,Bayview Hunters Point,Lower,Grocery/convenience,0,0,2,2
+bayview_hunters_point_2218_16703,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2218_16704,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2218_16705,Bayview Hunters Point,Lower,Grocery/convenience,0,0,2,2
+bayview_hunters_point_2218_16706,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2218_16707,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2219_16703,Bayview Hunters Point,Lower,Grocery/convenience,0,0,1,1
+bayview_hunters_point_2219_16704,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2219_16705,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2220_16703,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2220_16704,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2220_16706,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2221_16702,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2221_16703,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+bayview_hunters_point_2221_16704,Bayview Hunters Point,Lower,Grocery/convenience,0,0,0,0
+haight_ashbury_2192_16719,Haight Ashbury,Higher,Grocery/convenience,3,7,12,12
+haight_ashbury_2192_16720,Haight Ashbury,Higher,Grocery/convenience,4,8,14,14
+haight_ashbury_2192_16721,Haight Ashbury,Higher,Grocery/convenience,3,9,13,13
+haight_ashbury_2192_16722,Haight Ashbury,Higher,Grocery/convenience,3,9,14,14
+haight_ashbury_2193_16718,Haight Ashbury,Higher,Grocery/convenience,3,7,10,10
+haight_ashbury_2193_16719,Haight Ashbury,Higher,Grocery/convenience,3,7,14,14
+haight_ashbury_2193_16720,Haight Ashbury,Higher,Grocery/convenience,6,8,13,13
+haight_ashbury_2193_16721,Haight Ashbury,Higher,Grocery/convenience,5,8,14,14
+haight_ashbury_2193_16722,Haight Ashbury,Higher,Grocery/convenience,6,10,18,18
+haight_ashbury_2194_16718,Haight Ashbury,Higher,Grocery/convenience,2,6,11,11
+haight_ashbury_2194_16719,Haight Ashbury,Higher,Grocery/convenience,3,7,13,13
+haight_ashbury_2194_16720,Haight Ashbury,Higher,Grocery/convenience,5,8,15,15
+haight_ashbury_2194_16721,Haight Ashbury,Higher,Grocery/convenience,5,8,16,16
+haight_ashbury_2194_16722,Haight Ashbury,Higher,Grocery/convenience,7,10,20,20
+haight_ashbury_2195_16718,Haight Ashbury,Higher,Grocery/convenience,1,3,9,9
+haight_ashbury_2195_16719,Haight Ashbury,Higher,Grocery/convenience,2,7,15,15
+haight_ashbury_2195_16720,Haight Ashbury,Higher,Grocery/convenience,2,10,21,21
+haight_ashbury_2195_16721,Haight Ashbury,Higher,Grocery/convenience,4,10,22,22
+haight_ashbury_2195_16722,Haight Ashbury,Higher,Grocery/convenience,6,10,20,20
+haight_ashbury_2196_16719,Haight Ashbury,Higher,Grocery/convenience,1,10,22,22
+haight_ashbury_2196_16720,Haight Ashbury,Higher,Grocery/convenience,1,10,21,21
+haight_ashbury_2196_16721,Haight Ashbury,Higher,Grocery/convenience,1,11,24,24
+haight_ashbury_2196_16722,Haight Ashbury,Higher,Grocery/convenience,4,10,27,27
+haight_ashbury_2197_16721,Haight Ashbury,Higher,Grocery/convenience,4,11,33,33
+haight_ashbury_2197_16722,Haight Ashbury,Higher,Grocery/convenience,6,9,29,29
+haight_ashbury_2198_16721,Haight Ashbury,Higher,Grocery/convenience,4,12,33,33
+haight_ashbury_2198_16722,Haight Ashbury,Higher,Grocery/convenience,7,10,35,35
+haight_ashbury_2198_16723,Haight Ashbury,Higher,Grocery/convenience,8,8,31,31
+haight_ashbury_2199_16721,Haight Ashbury,Higher,Grocery/convenience,7,9,28,28
+haight_ashbury_2199_16722,Haight Ashbury,Higher,Grocery/convenience,7,11,33,33
+haight_ashbury_2199_16723,Haight Ashbury,Higher,Grocery/convenience,10,13,38,38
+haight_ashbury_2200_16721,Haight Ashbury,Higher,Grocery/convenience,8,10,30,30
+haight_ashbury_2200_16722,Haight Ashbury,Higher,Grocery/convenience,7,11,34,34
+japantown_2196_16727,Japantown,Lower,Grocery/convenience,4,7,19,19
+japantown_2196_16728,Japantown,Lower,Grocery/convenience,3,8,23,23
+japantown_2197_16727,Japantown,Lower,Grocery/convenience,5,8,23,23
+japantown_2197_16728,Japantown,Lower,Grocery/convenience,4,6,20,20
+japantown_2198_16728,Japantown,Lower,Grocery/convenience,5,6,23,23
+japantown_2199_16728,Japantown,Lower,Grocery/convenience,10,5,21,21
+japantown_2200_16728,Japantown,Lower,Grocery/convenience,7,8,29,29
+japantown_2200_16729,Japantown,Lower,Grocery/convenience,7,8,29,29
+japantown_2201_16728,Japantown,Lower,Grocery/convenience,5,10,35,35
+japantown_2201_16729,Japantown,Lower,Grocery/convenience,2,9,30,30
+japantown_2202_16728,Japantown,Lower,Grocery/convenience,3,11,44,44
+japantown_2202_16729,Japantown,Lower,Grocery/convenience,2,11,41,41
+mission_2202_16712,Mission,Middle,Grocery/convenience,3,23,43,43
+mission_2202_16713,Mission,Middle,Grocery/convenience,5,24,43,44
+mission_2202_16714,Mission,Middle,Grocery/convenience,4,27,45,46
+mission_2202_16715,Mission,Middle,Grocery/convenience,4,25,43,44
+mission_2202_16716,Mission,Middle,Grocery/convenience,9,22,39,40
+mission_2202_16717,Mission,Middle,Grocery/convenience,8,15,36,37
+mission_2202_16718,Mission,Middle,Grocery/convenience,8,17,41,42
+mission_2202_16719,Mission,Middle,Grocery/convenience,8,16,43,43
+mission_2202_16720,Mission,Middle,Grocery/convenience,9,17,47,47
+mission_2202_16721,Mission,Middle,Grocery/convenience,6,16,46,46
+mission_2202_16722,Mission,Middle,Grocery/convenience,5,16,41,41
+mission_2203_16712,Mission,Middle,Grocery/convenience,8,25,48,49
+mission_2203_16713,Mission,Middle,Grocery/convenience,7,27,50,51
+mission_2203_16714,Mission,Middle,Grocery/convenience,14,28,55,56
+mission_2203_16715,Mission,Middle,Grocery/convenience,12,27,52,53
+mission_2203_16716,Mission,Middle,Grocery/convenience,12,24,49,50
+mission_2203_16717,Mission,Middle,Grocery/convenience,16,22,47,48
+mission_2203_16718,Mission,Middle,Grocery/convenience,19,17,38,39
+mission_2203_16719,Mission,Middle,Grocery/convenience,14,17,45,46
+mission_2203_16720,Mission,Middle,Grocery/convenience,10,17,42,42
+mission_2203_16721,Mission,Middle,Grocery/convenience,6,17,46,46
+mission_2203_16722,Mission,Middle,Grocery/convenience,6,16,42,42
+mission_2203_16723,Mission,Middle,Grocery/convenience,7,17,41,41
+mission_2204_16712,Mission,Middle,Grocery/convenience,13,22,48,49
+mission_2204_16713,Mission,Middle,Grocery/convenience,19,29,58,59
+mission_2204_16714,Mission,Middle,Grocery/convenience,19,29,60,61
+mission_2204_16715,Mission,Middle,Grocery/convenience,17,28,60,61
+mission_2204_16716,Mission,Middle,Grocery/convenience,13,25,53,54
+mission_2204_16717,Mission,Middle,Grocery/convenience,15,25,52,53
+mission_2204_16718,Mission,Middle,Grocery/convenience,18,20,46,47
+mission_2204_16719,Mission,Middle,Grocery/convenience,15,17,42,43
+mission_2204_16720,Mission,Middle,Grocery/convenience,12,15,38,38
+mission_2204_16721,Mission,Middle,Grocery/convenience,6,13,40,40
+mission_2204_16722,Mission,Middle,Grocery/convenience,6,11,28,28
+mission_2204_16723,Mission,Middle,Grocery/convenience,5,16,42,42
+mission_2205_16712,Mission,Middle,Grocery/convenience,11,21,47,47
+mission_2205_16713,Mission,Middle,Grocery/convenience,23,22,54,55
+mission_2205_16714,Mission,Middle,Grocery/convenience,21,27,58,59
+mission_2205_16715,Mission,Middle,Grocery/convenience,16,27,62,63
+mission_2205_16716,Mission,Middle,Grocery/convenience,7,27,60,61
+mission_2205_16717,Mission,Middle,Grocery/convenience,9,22,53,54
+mission_2205_16718,Mission,Middle,Grocery/convenience,12,17,42,43
+mission_2205_16719,Mission,Middle,Grocery/convenience,12,14,38,38
+mission_2205_16720,Mission,Middle,Grocery/convenience,8,10,33,33
+mission_2205_16721,Mission,Middle,Grocery/convenience,4,12,35,36
+mission_2205_16722,Mission,Middle,Grocery/convenience,3,13,31,32
+mission_2205_16723,Mission,Middle,Grocery/convenience,4,12,34,34
+mission_2206_16712,Mission,Middle,Grocery/convenience,9,21,47,47
+mission_2206_16713,Mission,Middle,Grocery/convenience,16,20,47,47
+mission_2206_16714,Mission,Middle,Grocery/convenience,13,21,51,52
+mission_2206_16715,Mission,Middle,Grocery/convenience,11,27,59,60
+mission_2206_16716,Mission,Middle,Grocery/convenience,4,20,48,49
+mission_2206_16717,Mission,Middle,Grocery/convenience,2,21,53,54
+mission_2206_16718,Mission,Middle,Grocery/convenience,2,14,35,35
+mission_2206_16719,Mission,Middle,Grocery/convenience,5,11,34,34
+mission_2206_16721,Mission,Middle,Grocery/convenience,3,12,27,28
+mission_2206_16722,Mission,Middle,Grocery/convenience,2,12,24,25
+mission_2207_16712,Mission,Middle,Grocery/convenience,7,16,40,40
+mission_2207_16713,Mission,Middle,Grocery/convenience,16,18,45,45
+mission_2207_16714,Mission,Middle,Grocery/convenience,16,19,46,46
+mission_2207_16715,Mission,Middle,Grocery/convenience,12,18,46,47
+mission_2207_16716,Mission,Middle,Grocery/convenience,6,16,43,44
+mission_2207_16717,Mission,Middle,Grocery/convenience,1,9,33,33
+mission_2207_16718,Mission,Middle,Grocery/convenience,2,14,37,37
+mission_2207_16719,Mission,Middle,Grocery/convenience,3,9,26,27
+mission_2208_16712,Mission,Middle,Grocery/convenience,2,9,30,30
+mission_2208_16713,Mission,Middle,Grocery/convenience,12,11,34,34
+mission_2208_16714,Mission,Middle,Grocery/convenience,13,14,39,39
+mission_2208_16715,Mission,Middle,Grocery/convenience,11,12,37,37
+mission_2208_16716,Mission,Middle,Grocery/convenience,2,7,27,28
+mission_2208_16717,Mission,Middle,Grocery/convenience,1,8,25,25
+mission_2208_16718,Mission,Middle,Grocery/convenience,2,8,21,21
+mission_2208_16719,Mission,Middle,Grocery/convenience,2,8,14,15
+mission_2208_16720,Mission,Middle,Grocery/convenience,2,9,11,12
+mission_2209_16712,Mission,Middle,Grocery/convenience,3,7,27,27
+mission_2209_16713,Mission,Middle,Grocery/convenience,7,7,26,26
+mission_2209_16714,Mission,Middle,Grocery/convenience,6,6,26,26
+mission_2209_16715,Mission,Middle,Grocery/convenience,10,11,33,33
+mission_2209_16716,Mission,Middle,Grocery/convenience,2,9,23,24
+mission_2209_16718,Mission,Middle,Grocery/convenience,2,9,15,16
+mission_2209_16719,Mission,Middle,Grocery/convenience,2,7,11,13
+mission_2210_16713,Mission,Middle,Grocery/convenience,3,5,22,22
+mission_2210_16714,Mission,Middle,Grocery/convenience,4,5,22,23
+mission_bay_2210_16719,Mission Bay,Higher,Grocery/convenience,1,9,11,13
+mission_bay_2210_16720,Mission Bay,Higher,Grocery/convenience,2,9,11,13
+mission_bay_2210_16721,Mission Bay,Higher,Grocery/convenience,1,8,10,11
+mission_bay_2210_16722,Mission Bay,Higher,Grocery/convenience,1,6,6,7
+mission_bay_2211_16719,Mission Bay,Higher,Grocery/convenience,2,7,9,10
+mission_bay_2211_16720,Mission Bay,Higher,Grocery/convenience,1,9,10,12
+mission_bay_2211_16722,Mission Bay,Higher,Grocery/convenience,0,3,3,3
+mission_bay_2211_16723,Mission Bay,Higher,Grocery/convenience,0,6,16,17
+mission_bay_2211_16724,Mission Bay,Higher,Grocery/convenience,0,6,17,18
+mission_bay_2212_16720,Mission Bay,Higher,Grocery/convenience,0,6,7,8
+mission_bay_2212_16722,Mission Bay,Higher,Grocery/convenience,0,3,3,3
+mission_bay_2212_16723,Mission Bay,Higher,Grocery/convenience,0,2,3,3
+mission_bay_2213_16719,Mission Bay,Higher,Grocery/convenience,1,6,8,9
+mission_bay_2213_16722,Mission Bay,Higher,Grocery/convenience,1,3,3,3
+mission_bay_2213_16723,Mission Bay,Higher,Grocery/convenience,2,3,5,5
+mission_bay_2213_16724,Mission Bay,Higher,Grocery/convenience,2,3,6,6
+mission_bay_2213_16725,Mission Bay,Higher,Grocery/convenience,2,3,8,8
+mission_bay_2214_16721,Mission Bay,Higher,Grocery/convenience,0,3,3,3
+mission_bay_2214_16722,Mission Bay,Higher,Grocery/convenience,1,2,2,2
+mission_bay_2214_16723,Mission Bay,Higher,Grocery/convenience,1,2,3,3
+mission_bay_2214_16724,Mission Bay,Higher,Grocery/convenience,2,3,6,6
+mission_bay_2214_16725,Mission Bay,Higher,Grocery/convenience,2,3,7,7
+mission_bay_2214_16726,Mission Bay,Higher,Grocery/convenience,1,3,7,7
+mission_bay_2215_16722,Mission Bay,Higher,Grocery/convenience,1,2,2,2
+mission_bay_2215_16723,Mission Bay,Higher,Grocery/convenience,1,2,2,2
+mission_bay_2215_16724,Mission Bay,Higher,Grocery/convenience,1,2,5,5
+mission_bay_2215_16726,Mission Bay,Higher,Grocery/convenience,0,4,7,7
+sunset_parkside_2172_16717,Sunset/Parkside,Middle,Grocery/convenience,4,1,6,6
+sunset_parkside_2172_16718,Sunset/Parkside,Middle,Grocery/convenience,2,2,6,6
+sunset_parkside_2173_16708,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2173_16709,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2173_16710,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2173_16711,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2173_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,2,2
+sunset_parkside_2173_16713,Sunset/Parkside,Middle,Grocery/convenience,1,1,3,3
+sunset_parkside_2173_16714,Sunset/Parkside,Middle,Grocery/convenience,1,1,6,6
+sunset_parkside_2173_16715,Sunset/Parkside,Middle,Grocery/convenience,1,2,8,8
+sunset_parkside_2173_16716,Sunset/Parkside,Middle,Grocery/convenience,4,2,9,9
+sunset_parkside_2173_16717,Sunset/Parkside,Middle,Grocery/convenience,5,1,8,8
+sunset_parkside_2173_16718,Sunset/Parkside,Middle,Grocery/convenience,4,1,7,7
+sunset_parkside_2174_16706,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2174_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2174_16708,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2174_16709,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2174_16710,Sunset/Parkside,Middle,Grocery/convenience,1,1,4,4
+sunset_parkside_2174_16711,Sunset/Parkside,Middle,Grocery/convenience,0,1,4,4
+sunset_parkside_2174_16712,Sunset/Parkside,Middle,Grocery/convenience,1,1,4,4
+sunset_parkside_2174_16713,Sunset/Parkside,Middle,Grocery/convenience,2,2,7,7
+sunset_parkside_2174_16714,Sunset/Parkside,Middle,Grocery/convenience,3,2,7,7
+sunset_parkside_2174_16715,Sunset/Parkside,Middle,Grocery/convenience,3,2,8,8
+sunset_parkside_2174_16716,Sunset/Parkside,Middle,Grocery/convenience,5,2,9,9
+sunset_parkside_2174_16717,Sunset/Parkside,Middle,Grocery/convenience,4,2,9,9
+sunset_parkside_2174_16718,Sunset/Parkside,Middle,Grocery/convenience,3,1,7,7
+sunset_parkside_2174_16719,Sunset/Parkside,Middle,Grocery/convenience,3,1,7,7
+sunset_parkside_2175_16706,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2175_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2175_16708,Sunset/Parkside,Middle,Grocery/convenience,2,0,3,3
+sunset_parkside_2175_16709,Sunset/Parkside,Middle,Grocery/convenience,2,1,4,4
+sunset_parkside_2175_16710,Sunset/Parkside,Middle,Grocery/convenience,1,1,4,4
+sunset_parkside_2175_16711,Sunset/Parkside,Middle,Grocery/convenience,0,1,5,5
+sunset_parkside_2175_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,5,5
+sunset_parkside_2175_16713,Sunset/Parkside,Middle,Grocery/convenience,2,2,7,7
+sunset_parkside_2175_16714,Sunset/Parkside,Middle,Grocery/convenience,3,2,10,10
+sunset_parkside_2175_16715,Sunset/Parkside,Middle,Grocery/convenience,2,2,8,8
+sunset_parkside_2175_16716,Sunset/Parkside,Middle,Grocery/convenience,3,2,8,8
+sunset_parkside_2175_16717,Sunset/Parkside,Middle,Grocery/convenience,4,2,8,8
+sunset_parkside_2175_16718,Sunset/Parkside,Middle,Grocery/convenience,2,1,7,7
+sunset_parkside_2175_16719,Sunset/Parkside,Middle,Grocery/convenience,0,1,7,7
+sunset_parkside_2176_16705,Sunset/Parkside,Middle,Grocery/convenience,0,0,4,4
+sunset_parkside_2176_16706,Sunset/Parkside,Middle,Grocery/convenience,1,0,4,4
+sunset_parkside_2176_16707,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2176_16708,Sunset/Parkside,Middle,Grocery/convenience,3,0,3,3
+sunset_parkside_2176_16709,Sunset/Parkside,Middle,Grocery/convenience,2,0,3,3
+sunset_parkside_2176_16710,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2176_16711,Sunset/Parkside,Middle,Grocery/convenience,0,1,4,4
+sunset_parkside_2176_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,5,5
+sunset_parkside_2176_16713,Sunset/Parkside,Middle,Grocery/convenience,0,1,8,8
+sunset_parkside_2176_16714,Sunset/Parkside,Middle,Grocery/convenience,2,1,8,8
+sunset_parkside_2176_16715,Sunset/Parkside,Middle,Grocery/convenience,1,2,12,12
+sunset_parkside_2176_16716,Sunset/Parkside,Middle,Grocery/convenience,2,2,8,8
+sunset_parkside_2176_16717,Sunset/Parkside,Middle,Grocery/convenience,1,1,6,6
+sunset_parkside_2176_16718,Sunset/Parkside,Middle,Grocery/convenience,1,1,7,7
+sunset_parkside_2176_16719,Sunset/Parkside,Middle,Grocery/convenience,1,1,6,6
+sunset_parkside_2177_16703,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2177_16704,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2177_16705,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2177_16706,Sunset/Parkside,Middle,Grocery/convenience,1,0,1,1
+sunset_parkside_2177_16707,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2177_16708,Sunset/Parkside,Middle,Grocery/convenience,2,0,3,3
+sunset_parkside_2177_16709,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2177_16710,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2177_16711,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2177_16713,Sunset/Parkside,Middle,Grocery/convenience,0,2,8,8
+sunset_parkside_2177_16714,Sunset/Parkside,Middle,Grocery/convenience,0,2,9,9
+sunset_parkside_2177_16715,Sunset/Parkside,Middle,Grocery/convenience,0,2,8,8
+sunset_parkside_2177_16716,Sunset/Parkside,Middle,Grocery/convenience,1,1,9,9
+sunset_parkside_2177_16717,Sunset/Parkside,Middle,Grocery/convenience,1,1,6,6
+sunset_parkside_2177_16718,Sunset/Parkside,Middle,Grocery/convenience,1,1,5,5
+sunset_parkside_2177_16719,Sunset/Parkside,Middle,Grocery/convenience,0,1,3,3
+sunset_parkside_2178_16703,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2178_16704,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2178_16705,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2178_16706,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2178_16707,Sunset/Parkside,Middle,Grocery/convenience,1,0,3,3
+sunset_parkside_2178_16708,Sunset/Parkside,Middle,Grocery/convenience,0,0,4,4
+sunset_parkside_2178_16709,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2178_16710,Sunset/Parkside,Middle,Grocery/convenience,0,0,4,4
+sunset_parkside_2178_16711,Sunset/Parkside,Middle,Grocery/convenience,0,0,5,5
+sunset_parkside_2178_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,5,5
+sunset_parkside_2178_16713,Sunset/Parkside,Middle,Grocery/convenience,4,1,5,5
+sunset_parkside_2178_16714,Sunset/Parkside,Middle,Grocery/convenience,5,2,8,8
+sunset_parkside_2178_16715,Sunset/Parkside,Middle,Grocery/convenience,3,1,6,6
+sunset_parkside_2178_16716,Sunset/Parkside,Middle,Grocery/convenience,0,1,7,7
+sunset_parkside_2178_16717,Sunset/Parkside,Middle,Grocery/convenience,0,1,10,10
+sunset_parkside_2178_16718,Sunset/Parkside,Middle,Grocery/convenience,0,1,4,4
+sunset_parkside_2178_16719,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2179_16703,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2179_16704,Sunset/Parkside,Middle,Grocery/convenience,1,0,1,1
+sunset_parkside_2179_16705,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2179_16706,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2179_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2179_16708,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2179_16709,Sunset/Parkside,Middle,Grocery/convenience,0,0,4,4
+sunset_parkside_2179_16710,Sunset/Parkside,Middle,Grocery/convenience,0,0,5,5
+sunset_parkside_2179_16711,Sunset/Parkside,Middle,Grocery/convenience,0,0,4,4
+sunset_parkside_2179_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,5,5
+sunset_parkside_2179_16713,Sunset/Parkside,Middle,Grocery/convenience,5,1,5,5
+sunset_parkside_2179_16714,Sunset/Parkside,Middle,Grocery/convenience,5,1,5,5
+sunset_parkside_2179_16715,Sunset/Parkside,Middle,Grocery/convenience,5,1,5,5
+sunset_parkside_2179_16716,Sunset/Parkside,Middle,Grocery/convenience,0,1,7,7
+sunset_parkside_2179_16717,Sunset/Parkside,Middle,Grocery/convenience,0,6,14,14
+sunset_parkside_2179_16718,Sunset/Parkside,Middle,Grocery/convenience,0,7,16,16
+sunset_parkside_2179_16719,Sunset/Parkside,Middle,Grocery/convenience,0,7,11,11
+sunset_parkside_2180_16703,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2180_16704,Sunset/Parkside,Middle,Grocery/convenience,1,0,1,1
+sunset_parkside_2180_16705,Sunset/Parkside,Middle,Grocery/convenience,1,0,1,1
+sunset_parkside_2180_16706,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2180_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2180_16708,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2180_16709,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2180_16710,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2180_16711,Sunset/Parkside,Middle,Grocery/convenience,0,1,6,6
+sunset_parkside_2180_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,6,6
+sunset_parkside_2180_16713,Sunset/Parkside,Middle,Grocery/convenience,5,1,5,5
+sunset_parkside_2180_16714,Sunset/Parkside,Middle,Grocery/convenience,5,1,5,5
+sunset_parkside_2180_16715,Sunset/Parkside,Middle,Grocery/convenience,3,1,6,6
+sunset_parkside_2180_16716,Sunset/Parkside,Middle,Grocery/convenience,0,7,14,14
+sunset_parkside_2180_16717,Sunset/Parkside,Middle,Grocery/convenience,0,8,19,19
+sunset_parkside_2180_16718,Sunset/Parkside,Middle,Grocery/convenience,1,9,16,16
+sunset_parkside_2180_16719,Sunset/Parkside,Middle,Grocery/convenience,1,8,12,12
+sunset_parkside_2181_16704,Sunset/Parkside,Middle,Grocery/convenience,0,1,2,2
+sunset_parkside_2181_16705,Sunset/Parkside,Middle,Grocery/convenience,1,0,1,1
+sunset_parkside_2181_16706,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2181_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,0,0
+sunset_parkside_2181_16708,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2181_16709,Sunset/Parkside,Middle,Grocery/convenience,0,2,3,3
+sunset_parkside_2181_16710,Sunset/Parkside,Middle,Grocery/convenience,0,0,2,2
+sunset_parkside_2181_16711,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2181_16712,Sunset/Parkside,Middle,Grocery/convenience,0,1,6,6
+sunset_parkside_2181_16713,Sunset/Parkside,Middle,Grocery/convenience,1,1,5,5
+sunset_parkside_2181_16714,Sunset/Parkside,Middle,Grocery/convenience,1,1,7,7
+sunset_parkside_2181_16715,Sunset/Parkside,Middle,Grocery/convenience,0,4,10,10
+sunset_parkside_2181_16716,Sunset/Parkside,Middle,Grocery/convenience,0,8,18,18
+sunset_parkside_2181_16717,Sunset/Parkside,Middle,Grocery/convenience,4,9,15,15
+sunset_parkside_2181_16718,Sunset/Parkside,Middle,Grocery/convenience,9,9,15,15
+sunset_parkside_2181_16719,Sunset/Parkside,Middle,Grocery/convenience,6,9,15,15
+sunset_parkside_2182_16704,Sunset/Parkside,Middle,Grocery/convenience,0,2,3,3
+sunset_parkside_2182_16705,Sunset/Parkside,Middle,Grocery/convenience,0,1,2,2
+sunset_parkside_2182_16706,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2182_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2182_16708,Sunset/Parkside,Middle,Grocery/convenience,1,2,3,3
+sunset_parkside_2182_16709,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2182_16710,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2182_16711,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2182_16712,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2182_16713,Sunset/Parkside,Middle,Grocery/convenience,0,1,7,7
+sunset_parkside_2182_16714,Sunset/Parkside,Middle,Grocery/convenience,0,4,11,11
+sunset_parkside_2182_16715,Sunset/Parkside,Middle,Grocery/convenience,0,8,19,19
+sunset_parkside_2182_16716,Sunset/Parkside,Middle,Grocery/convenience,0,9,15,15
+sunset_parkside_2182_16717,Sunset/Parkside,Middle,Grocery/convenience,10,9,15,15
+sunset_parkside_2182_16718,Sunset/Parkside,Middle,Grocery/convenience,11,10,16,16
+sunset_parkside_2182_16719,Sunset/Parkside,Middle,Grocery/convenience,11,9,15,15
+sunset_parkside_2183_16704,Sunset/Parkside,Middle,Grocery/convenience,1,2,3,3
+sunset_parkside_2183_16705,Sunset/Parkside,Middle,Grocery/convenience,0,2,3,3
+sunset_parkside_2183_16706,Sunset/Parkside,Middle,Grocery/convenience,0,1,2,2
+sunset_parkside_2183_16707,Sunset/Parkside,Middle,Grocery/convenience,0,0,1,1
+sunset_parkside_2183_16708,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2183_16709,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2183_16710,Sunset/Parkside,Middle,Grocery/convenience,2,2,4,4
+sunset_parkside_2183_16711,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2183_16712,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2183_16713,Sunset/Parkside,Middle,Grocery/convenience,1,0,2,2
+sunset_parkside_2183_16714,Sunset/Parkside,Middle,Grocery/convenience,0,5,13,13
+sunset_parkside_2183_16715,Sunset/Parkside,Middle,Grocery/convenience,0,9,16,16
+sunset_parkside_2183_16716,Sunset/Parkside,Middle,Grocery/convenience,1,9,16,16
+sunset_parkside_2183_16717,Sunset/Parkside,Middle,Grocery/convenience,11,10,16,16
+sunset_parkside_2183_16718,Sunset/Parkside,Middle,Grocery/convenience,14,11,18,18
+sunset_parkside_2183_16719,Sunset/Parkside,Middle,Grocery/convenience,12,10,17,17
+sunset_parkside_2184_16704,Sunset/Parkside,Middle,Grocery/convenience,1,2,2,2
+sunset_parkside_2184_16705,Sunset/Parkside,Middle,Grocery/convenience,0,2,3,3
+sunset_parkside_2184_16707,Sunset/Parkside,Middle,Grocery/convenience,0,3,6,6
+sunset_parkside_2184_16708,Sunset/Parkside,Middle,Grocery/convenience,1,4,8,8
+sunset_parkside_2184_16709,Sunset/Parkside,Middle,Grocery/convenience,3,4,7,7
+sunset_parkside_2184_16710,Sunset/Parkside,Middle,Grocery/convenience,2,2,4,4
+sunset_parkside_2184_16711,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2184_16712,Sunset/Parkside,Middle,Grocery/convenience,1,2,4,4
+sunset_parkside_2184_16713,Sunset/Parkside,Middle,Grocery/convenience,1,1,2,2
+sunset_parkside_2184_16714,Sunset/Parkside,Middle,Grocery/convenience,0,0,3,3
+sunset_parkside_2184_16715,Sunset/Parkside,Middle,Grocery/convenience,0,5,10,10
+sunset_parkside_2184_16716,Sunset/Parkside,Middle,Grocery/convenience,2,10,15,15
+sunset_parkside_2184_16717,Sunset/Parkside,Middle,Grocery/convenience,4,11,18,18
+sunset_parkside_2184_16718,Sunset/Parkside,Middle,Grocery/convenience,12,12,20,20
+sunset_parkside_2184_16719,Sunset/Parkside,Middle,Grocery/convenience,11,12,19,19
+bayview_hunters_point_2209_16705,Bayview Hunters Point,Lower,Pharmacy/health,2,0,3,3
+bayview_hunters_point_2209_16706,Bayview Hunters Point,Lower,Pharmacy/health,1,0,3,3
+bayview_hunters_point_2209_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2210_16702,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2210_16703,Bayview Hunters Point,Lower,Pharmacy/health,2,0,3,3
+bayview_hunters_point_2210_16704,Bayview Hunters Point,Lower,Pharmacy/health,3,0,3,3
+bayview_hunters_point_2210_16705,Bayview Hunters Point,Lower,Pharmacy/health,1,0,3,3
+bayview_hunters_point_2210_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2210_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2210_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2210_16711,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2210_16713,Bayview Hunters Point,Lower,Pharmacy/health,0,0,2,2
+bayview_hunters_point_2211_16695,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2211_16696,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2211_16699,Bayview Hunters Point,Lower,Pharmacy/health,1,0,5,5
+bayview_hunters_point_2211_16700,Bayview Hunters Point,Lower,Pharmacy/health,1,0,6,6
+bayview_hunters_point_2211_16701,Bayview Hunters Point,Lower,Pharmacy/health,0,0,6,6
+bayview_hunters_point_2211_16702,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2211_16703,Bayview Hunters Point,Lower,Pharmacy/health,1,0,3,3
+bayview_hunters_point_2211_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,6,6
+bayview_hunters_point_2211_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2211_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2211_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2211_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2211_16711,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2211_16713,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2212_16695,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2212_16696,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2212_16697,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2212_16698,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2212_16699,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2212_16700,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2212_16702,Bayview Hunters Point,Lower,Pharmacy/health,0,0,2,2
+bayview_hunters_point_2212_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2212_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,6,6
+bayview_hunters_point_2212_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,5,5
+bayview_hunters_point_2212_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2212_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2212_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2212_16713,Bayview Hunters Point,Lower,Pharmacy/health,1,0,2,2
+bayview_hunters_point_2213_16698,Bayview Hunters Point,Lower,Pharmacy/health,1,0,2,2
+bayview_hunters_point_2213_16699,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2213_16700,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2213_16701,Bayview Hunters Point,Lower,Pharmacy/health,3,0,4,4
+bayview_hunters_point_2213_16702,Bayview Hunters Point,Lower,Pharmacy/health,3,0,4,4
+bayview_hunters_point_2213_16703,Bayview Hunters Point,Lower,Pharmacy/health,3,0,4,4
+bayview_hunters_point_2213_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2213_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2213_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2213_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2214_16698,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2214_16699,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2214_16700,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2214_16702,Bayview Hunters Point,Lower,Pharmacy/health,3,0,4,4
+bayview_hunters_point_2214_16703,Bayview Hunters Point,Lower,Pharmacy/health,3,0,5,5
+bayview_hunters_point_2214_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2214_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2214_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2214_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2214_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2214_16713,Bayview Hunters Point,Lower,Pharmacy/health,0,0,2,2
+bayview_hunters_point_2214_16714,Bayview Hunters Point,Lower,Pharmacy/health,0,0,2,2
+bayview_hunters_point_2215_16697,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2215_16698,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2215_16699,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2215_16700,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2215_16702,Bayview Hunters Point,Lower,Pharmacy/health,3,0,5,5
+bayview_hunters_point_2215_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2215_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2215_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2215_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2215_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2215_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2215_16709,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2216_16698,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2216_16702,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2216_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,4,4
+bayview_hunters_point_2216_16704,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2216_16705,Bayview Hunters Point,Lower,Pharmacy/health,1,0,4,4
+bayview_hunters_point_2216_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2216_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2216_16708,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2217_16702,Bayview Hunters Point,Lower,Pharmacy/health,0,0,3,3
+bayview_hunters_point_2217_16703,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2217_16704,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2217_16705,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2217_16706,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2217_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2218_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2218_16704,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2218_16705,Bayview Hunters Point,Lower,Pharmacy/health,1,0,1,1
+bayview_hunters_point_2218_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2218_16707,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2219_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2219_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2219_16705,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2220_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2220_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+bayview_hunters_point_2220_16706,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2221_16702,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2221_16703,Bayview Hunters Point,Lower,Pharmacy/health,0,0,0,0
+bayview_hunters_point_2221_16704,Bayview Hunters Point,Lower,Pharmacy/health,0,0,1,1
+haight_ashbury_2192_16719,Haight Ashbury,Higher,Pharmacy/health,2,2,11,11
+haight_ashbury_2192_16720,Haight Ashbury,Higher,Pharmacy/health,4,4,8,8
+haight_ashbury_2192_16721,Haight Ashbury,Higher,Pharmacy/health,3,4,8,8
+haight_ashbury_2192_16722,Haight Ashbury,Higher,Pharmacy/health,4,3,7,7
+haight_ashbury_2193_16718,Haight Ashbury,Higher,Pharmacy/health,2,2,5,5
+haight_ashbury_2193_16719,Haight Ashbury,Higher,Pharmacy/health,2,3,7,7
+haight_ashbury_2193_16720,Haight Ashbury,Higher,Pharmacy/health,3,4,8,8
+haight_ashbury_2193_16721,Haight Ashbury,Higher,Pharmacy/health,2,3,7,7
+haight_ashbury_2193_16722,Haight Ashbury,Higher,Pharmacy/health,5,3,7,7
+haight_ashbury_2194_16718,Haight Ashbury,Higher,Pharmacy/health,1,1,4,4
+haight_ashbury_2194_16719,Haight Ashbury,Higher,Pharmacy/health,2,4,8,8
+haight_ashbury_2194_16720,Haight Ashbury,Higher,Pharmacy/health,2,3,7,7
+haight_ashbury_2194_16721,Haight Ashbury,Higher,Pharmacy/health,2,3,7,7
+haight_ashbury_2194_16722,Haight Ashbury,Higher,Pharmacy/health,3,3,7,7
+haight_ashbury_2195_16718,Haight Ashbury,Higher,Pharmacy/health,0,2,4,4
+haight_ashbury_2195_16719,Haight Ashbury,Higher,Pharmacy/health,0,2,5,5
+haight_ashbury_2195_16720,Haight Ashbury,Higher,Pharmacy/health,2,4,10,10
+haight_ashbury_2195_16721,Haight Ashbury,Higher,Pharmacy/health,2,4,10,10
+haight_ashbury_2195_16722,Haight Ashbury,Higher,Pharmacy/health,2,3,8,8
+haight_ashbury_2196_16719,Haight Ashbury,Higher,Pharmacy/health,0,6,16,17
+haight_ashbury_2196_16720,Haight Ashbury,Higher,Pharmacy/health,1,3,10,10
+haight_ashbury_2196_16721,Haight Ashbury,Higher,Pharmacy/health,2,4,9,9
+haight_ashbury_2196_16722,Haight Ashbury,Higher,Pharmacy/health,2,3,10,10
+haight_ashbury_2197_16721,Haight Ashbury,Higher,Pharmacy/health,3,6,19,20
+haight_ashbury_2197_16722,Haight Ashbury,Higher,Pharmacy/health,2,4,12,13
+haight_ashbury_2198_16721,Haight Ashbury,Higher,Pharmacy/health,4,8,30,31
+haight_ashbury_2198_16722,Haight Ashbury,Higher,Pharmacy/health,2,5,18,19
+haight_ashbury_2198_16723,Haight Ashbury,Higher,Pharmacy/health,3,4,15,16
+haight_ashbury_2199_16721,Haight Ashbury,Higher,Pharmacy/health,6,8,27,28
+haight_ashbury_2199_16722,Haight Ashbury,Higher,Pharmacy/health,6,5,22,25
+haight_ashbury_2199_16723,Haight Ashbury,Higher,Pharmacy/health,3,7,21,24
+haight_ashbury_2200_16721,Haight Ashbury,Higher,Pharmacy/health,6,7,24,25
+haight_ashbury_2200_16722,Haight Ashbury,Higher,Pharmacy/health,4,7,25,28
+japantown_2196_16727,Japantown,Lower,Pharmacy/health,20,7,32,33
+japantown_2196_16728,Japantown,Lower,Pharmacy/health,21,7,35,36
+japantown_2197_16727,Japantown,Lower,Pharmacy/health,21,8,35,36
+japantown_2197_16728,Japantown,Lower,Pharmacy/health,21,8,34,35
+japantown_2198_16728,Japantown,Lower,Pharmacy/health,23,9,35,36
+japantown_2199_16728,Japantown,Lower,Pharmacy/health,8,10,40,41
+japantown_2200_16728,Japantown,Lower,Pharmacy/health,9,9,42,43
+japantown_2200_16729,Japantown,Lower,Pharmacy/health,9,10,47,48
+japantown_2201_16728,Japantown,Lower,Pharmacy/health,6,13,53,54
+japantown_2201_16729,Japantown,Lower,Pharmacy/health,5,10,42,43
+japantown_2202_16728,Japantown,Lower,Pharmacy/health,7,12,39,39
+japantown_2202_16729,Japantown,Lower,Pharmacy/health,11,12,39,39
+mission_2202_16712,Mission,Middle,Pharmacy/health,9,10,53,54
+mission_2202_16713,Mission,Middle,Pharmacy/health,6,14,63,64
+mission_2202_16714,Mission,Middle,Pharmacy/health,3,14,57,58
+mission_2202_16715,Mission,Middle,Pharmacy/health,5,11,41,42
+mission_2202_16716,Mission,Middle,Pharmacy/health,6,11,39,39
+mission_2202_16717,Mission,Middle,Pharmacy/health,2,12,38,38
+mission_2202_16718,Mission,Middle,Pharmacy/health,2,10,36,37
+mission_2202_16719,Mission,Middle,Pharmacy/health,2,9,35,36
+mission_2202_16720,Mission,Middle,Pharmacy/health,3,7,32,35
+mission_2202_16721,Mission,Middle,Pharmacy/health,3,11,39,42
+mission_2202_16722,Mission,Middle,Pharmacy/health,8,11,40,44
+mission_2203_16712,Mission,Middle,Pharmacy/health,10,11,54,55
+mission_2203_16713,Mission,Middle,Pharmacy/health,7,15,58,59
+mission_2203_16714,Mission,Middle,Pharmacy/health,14,12,53,54
+mission_2203_16715,Mission,Middle,Pharmacy/health,14,11,40,41
+mission_2203_16716,Mission,Middle,Pharmacy/health,11,12,35,36
+mission_2203_16717,Mission,Middle,Pharmacy/health,11,11,33,33
+mission_2203_16718,Mission,Middle,Pharmacy/health,6,10,35,35
+mission_2203_16719,Mission,Middle,Pharmacy/health,4,9,36,39
+mission_2203_16720,Mission,Middle,Pharmacy/health,6,6,34,37
+mission_2203_16721,Mission,Middle,Pharmacy/health,9,12,44,48
+mission_2203_16722,Mission,Middle,Pharmacy/health,13,10,37,40
+mission_2203_16723,Mission,Middle,Pharmacy/health,13,12,36,39
+mission_2204_16712,Mission,Middle,Pharmacy/health,11,12,51,52
+mission_2204_16713,Mission,Middle,Pharmacy/health,11,13,56,57
+mission_2204_16714,Mission,Middle,Pharmacy/health,16,12,44,45
+mission_2204_16715,Mission,Middle,Pharmacy/health,18,11,40,41
+mission_2204_16716,Mission,Middle,Pharmacy/health,15,11,33,34
+mission_2204_16717,Mission,Middle,Pharmacy/health,11,9,35,36
+mission_2204_16718,Mission,Middle,Pharmacy/health,6,8,33,33
+mission_2204_16719,Mission,Middle,Pharmacy/health,5,9,36,38
+mission_2204_16720,Mission,Middle,Pharmacy/health,6,7,34,37
+mission_2204_16721,Mission,Middle,Pharmacy/health,8,9,35,38
+mission_2204_16722,Mission,Middle,Pharmacy/health,13,8,28,31
+mission_2204_16723,Mission,Middle,Pharmacy/health,17,11,35,38
+mission_2205_16712,Mission,Middle,Pharmacy/health,6,10,40,41
+mission_2205_16713,Mission,Middle,Pharmacy/health,10,11,42,43
+mission_2205_16714,Mission,Middle,Pharmacy/health,13,10,36,37
+mission_2205_16715,Mission,Middle,Pharmacy/health,15,12,34,35
+mission_2205_16716,Mission,Middle,Pharmacy/health,9,8,31,32
+mission_2205_16717,Mission,Middle,Pharmacy/health,6,8,32,33
+mission_2205_16718,Mission,Middle,Pharmacy/health,5,6,27,27
+mission_2205_16719,Mission,Middle,Pharmacy/health,3,5,23,24
+mission_2205_16720,Mission,Middle,Pharmacy/health,5,1,23,26
+mission_2205_16721,Mission,Middle,Pharmacy/health,4,4,27,30
+mission_2205_16722,Mission,Middle,Pharmacy/health,9,9,31,34
+mission_2205_16723,Mission,Middle,Pharmacy/health,10,12,35,38
+mission_2206_16712,Mission,Middle,Pharmacy/health,0,6,27,28
+mission_2206_16713,Mission,Middle,Pharmacy/health,3,8,28,29
+mission_2206_16714,Mission,Middle,Pharmacy/health,4,10,29,30
+mission_2206_16715,Mission,Middle,Pharmacy/health,4,11,32,33
+mission_2206_16716,Mission,Middle,Pharmacy/health,3,8,29,30
+mission_2206_16717,Mission,Middle,Pharmacy/health,1,7,28,28
+mission_2206_16718,Mission,Middle,Pharmacy/health,1,4,16,16
+mission_2206_16719,Mission,Middle,Pharmacy/health,1,3,20,21
+mission_2206_16721,Mission,Middle,Pharmacy/health,2,4,24,27
+mission_2206_16722,Mission,Middle,Pharmacy/health,2,3,22,25
+mission_2207_16712,Mission,Middle,Pharmacy/health,0,3,18,19
+mission_2207_16713,Mission,Middle,Pharmacy/health,1,5,17,18
+mission_2207_16714,Mission,Middle,Pharmacy/health,4,8,21,22
+mission_2207_16715,Mission,Middle,Pharmacy/health,2,6,25,26
+mission_2207_16716,Mission,Middle,Pharmacy/health,2,7,25,25
+mission_2207_16717,Mission,Middle,Pharmacy/health,1,5,15,15
+mission_2207_16718,Mission,Middle,Pharmacy/health,0,5,16,16
+mission_2207_16719,Mission,Middle,Pharmacy/health,0,2,12,13
+mission_2208_16712,Mission,Middle,Pharmacy/health,0,0,4,4
+mission_2208_16713,Mission,Middle,Pharmacy/health,1,4,10,11
+mission_2208_16714,Mission,Middle,Pharmacy/health,1,2,15,16
+mission_2208_16715,Mission,Middle,Pharmacy/health,2,3,16,16
+mission_2208_16716,Mission,Middle,Pharmacy/health,1,3,11,11
+mission_2208_16717,Mission,Middle,Pharmacy/health,1,2,11,11
+mission_2208_16718,Mission,Middle,Pharmacy/health,1,3,10,10
+mission_2208_16719,Mission,Middle,Pharmacy/health,1,3,9,9
+mission_2208_16720,Mission,Middle,Pharmacy/health,1,2,8,9
+mission_2209_16712,Mission,Middle,Pharmacy/health,0,1,4,4
+mission_2209_16713,Mission,Middle,Pharmacy/health,1,1,5,5
+mission_2209_16714,Mission,Middle,Pharmacy/health,2,1,8,8
+mission_2209_16715,Mission,Middle,Pharmacy/health,2,2,13,13
+mission_2209_16716,Mission,Middle,Pharmacy/health,1,1,6,6
+mission_2209_16718,Mission,Middle,Pharmacy/health,2,3,6,6
+mission_2209_16719,Mission,Middle,Pharmacy/health,3,3,9,9
+mission_2210_16713,Mission,Middle,Pharmacy/health,1,1,4,4
+mission_2210_16714,Mission,Middle,Pharmacy/health,1,1,5,5
+mission_bay_2210_16719,Mission Bay,Higher,Pharmacy/health,3,3,12,12
+mission_bay_2210_16720,Mission Bay,Higher,Pharmacy/health,3,3,11,11
+mission_bay_2210_16721,Mission Bay,Higher,Pharmacy/health,2,2,10,10
+mission_bay_2210_16722,Mission Bay,Higher,Pharmacy/health,0,5,15,15
+mission_bay_2211_16719,Mission Bay,Higher,Pharmacy/health,4,4,13,13
+mission_bay_2211_16720,Mission Bay,Higher,Pharmacy/health,2,4,13,13
+mission_bay_2211_16722,Mission Bay,Higher,Pharmacy/health,0,5,12,12
+mission_bay_2211_16723,Mission Bay,Higher,Pharmacy/health,0,4,15,15
+mission_bay_2211_16724,Mission Bay,Higher,Pharmacy/health,0,4,15,15
+mission_bay_2212_16720,Mission Bay,Higher,Pharmacy/health,4,6,16,16
+mission_bay_2212_16722,Mission Bay,Higher,Pharmacy/health,2,6,15,15
+mission_bay_2212_16723,Mission Bay,Higher,Pharmacy/health,1,4,13,13
+mission_bay_2213_16719,Mission Bay,Higher,Pharmacy/health,7,6,16,16
+mission_bay_2213_16722,Mission Bay,Higher,Pharmacy/health,6,8,17,17
+mission_bay_2213_16723,Mission Bay,Higher,Pharmacy/health,5,4,9,9
+mission_bay_2213_16724,Mission Bay,Higher,Pharmacy/health,4,6,14,14
+mission_bay_2213_16725,Mission Bay,Higher,Pharmacy/health,7,6,15,15
+mission_bay_2214_16721,Mission Bay,Higher,Pharmacy/health,5,7,17,17
+mission_bay_2214_16722,Mission Bay,Higher,Pharmacy/health,3,7,18,18
+mission_bay_2214_16723,Mission Bay,Higher,Pharmacy/health,4,7,16,16
+mission_bay_2214_16724,Mission Bay,Higher,Pharmacy/health,6,5,15,15
+mission_bay_2214_16725,Mission Bay,Higher,Pharmacy/health,7,6,14,14
+mission_bay_2214_16726,Mission Bay,Higher,Pharmacy/health,4,5,13,13
+mission_bay_2215_16722,Mission Bay,Higher,Pharmacy/health,3,7,18,18
+mission_bay_2215_16723,Mission Bay,Higher,Pharmacy/health,3,7,15,15
+mission_bay_2215_16724,Mission Bay,Higher,Pharmacy/health,5,6,12,12
+mission_bay_2215_16726,Mission Bay,Higher,Pharmacy/health,2,3,9,9
+sunset_parkside_2172_16717,Sunset/Parkside,Middle,Pharmacy/health,1,0,1,1
+sunset_parkside_2172_16718,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2173_16708,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2173_16709,Sunset/Parkside,Middle,Pharmacy/health,0,1,3,3
+sunset_parkside_2173_16710,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2173_16711,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2173_16712,Sunset/Parkside,Middle,Pharmacy/health,0,0,2,2
+sunset_parkside_2173_16713,Sunset/Parkside,Middle,Pharmacy/health,1,0,1,1
+sunset_parkside_2173_16714,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2173_16715,Sunset/Parkside,Middle,Pharmacy/health,0,0,2,2
+sunset_parkside_2173_16716,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2173_16717,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2173_16718,Sunset/Parkside,Middle,Pharmacy/health,1,0,1,1
+sunset_parkside_2174_16706,Sunset/Parkside,Middle,Pharmacy/health,0,0,2,2
+sunset_parkside_2174_16707,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2174_16708,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2174_16709,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2174_16710,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2174_16711,Sunset/Parkside,Middle,Pharmacy/health,0,1,4,4
+sunset_parkside_2174_16712,Sunset/Parkside,Middle,Pharmacy/health,1,0,3,3
+sunset_parkside_2174_16713,Sunset/Parkside,Middle,Pharmacy/health,1,0,3,3
+sunset_parkside_2174_16714,Sunset/Parkside,Middle,Pharmacy/health,1,0,3,3
+sunset_parkside_2174_16715,Sunset/Parkside,Middle,Pharmacy/health,1,0,3,3
+sunset_parkside_2174_16716,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2174_16717,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2174_16718,Sunset/Parkside,Middle,Pharmacy/health,1,0,2,2
+sunset_parkside_2174_16719,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2175_16706,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2175_16707,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2175_16708,Sunset/Parkside,Middle,Pharmacy/health,3,1,3,3
+sunset_parkside_2175_16709,Sunset/Parkside,Middle,Pharmacy/health,2,1,5,5
+sunset_parkside_2175_16710,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2175_16711,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2175_16712,Sunset/Parkside,Middle,Pharmacy/health,1,1,4,4
+sunset_parkside_2175_16713,Sunset/Parkside,Middle,Pharmacy/health,2,0,2,2
+sunset_parkside_2175_16714,Sunset/Parkside,Middle,Pharmacy/health,1,0,3,3
+sunset_parkside_2175_16715,Sunset/Parkside,Middle,Pharmacy/health,0,0,3,3
+sunset_parkside_2175_16716,Sunset/Parkside,Middle,Pharmacy/health,0,0,3,3
+sunset_parkside_2175_16717,Sunset/Parkside,Middle,Pharmacy/health,1,0,6,6
+sunset_parkside_2175_16718,Sunset/Parkside,Middle,Pharmacy/health,1,0,1,1
+sunset_parkside_2175_16719,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2176_16705,Sunset/Parkside,Middle,Pharmacy/health,0,1,3,3
+sunset_parkside_2176_16706,Sunset/Parkside,Middle,Pharmacy/health,1,1,3,3
+sunset_parkside_2176_16707,Sunset/Parkside,Middle,Pharmacy/health,2,1,4,4
+sunset_parkside_2176_16708,Sunset/Parkside,Middle,Pharmacy/health,3,1,5,5
+sunset_parkside_2176_16709,Sunset/Parkside,Middle,Pharmacy/health,2,1,5,5
+sunset_parkside_2176_16710,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2176_16711,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2176_16712,Sunset/Parkside,Middle,Pharmacy/health,1,1,4,4
+sunset_parkside_2176_16713,Sunset/Parkside,Middle,Pharmacy/health,1,0,6,6
+sunset_parkside_2176_16714,Sunset/Parkside,Middle,Pharmacy/health,0,0,6,6
+sunset_parkside_2176_16715,Sunset/Parkside,Middle,Pharmacy/health,0,0,5,5
+sunset_parkside_2176_16716,Sunset/Parkside,Middle,Pharmacy/health,0,0,6,6
+sunset_parkside_2176_16717,Sunset/Parkside,Middle,Pharmacy/health,0,0,7,7
+sunset_parkside_2176_16718,Sunset/Parkside,Middle,Pharmacy/health,0,0,5,5
+sunset_parkside_2176_16719,Sunset/Parkside,Middle,Pharmacy/health,0,0,3,3
+sunset_parkside_2177_16703,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2177_16704,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2177_16705,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2177_16706,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2177_16707,Sunset/Parkside,Middle,Pharmacy/health,1,1,4,4
+sunset_parkside_2177_16708,Sunset/Parkside,Middle,Pharmacy/health,1,1,6,6
+sunset_parkside_2177_16709,Sunset/Parkside,Middle,Pharmacy/health,1,2,11,11
+sunset_parkside_2177_16710,Sunset/Parkside,Middle,Pharmacy/health,1,1,5,5
+sunset_parkside_2177_16711,Sunset/Parkside,Middle,Pharmacy/health,0,1,4,4
+sunset_parkside_2177_16713,Sunset/Parkside,Middle,Pharmacy/health,1,0,6,6
+sunset_parkside_2177_16714,Sunset/Parkside,Middle,Pharmacy/health,0,0,10,10
+sunset_parkside_2177_16715,Sunset/Parkside,Middle,Pharmacy/health,0,0,9,9
+sunset_parkside_2177_16716,Sunset/Parkside,Middle,Pharmacy/health,0,0,11,11
+sunset_parkside_2177_16717,Sunset/Parkside,Middle,Pharmacy/health,0,0,8,8
+sunset_parkside_2177_16718,Sunset/Parkside,Middle,Pharmacy/health,0,0,7,7
+sunset_parkside_2177_16719,Sunset/Parkside,Middle,Pharmacy/health,0,0,4,4
+sunset_parkside_2178_16703,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2178_16704,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2178_16705,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2178_16706,Sunset/Parkside,Middle,Pharmacy/health,0,1,3,3
+sunset_parkside_2178_16707,Sunset/Parkside,Middle,Pharmacy/health,0,1,3,3
+sunset_parkside_2178_16708,Sunset/Parkside,Middle,Pharmacy/health,1,2,10,10
+sunset_parkside_2178_16709,Sunset/Parkside,Middle,Pharmacy/health,1,2,10,10
+sunset_parkside_2178_16710,Sunset/Parkside,Middle,Pharmacy/health,1,2,10,10
+sunset_parkside_2178_16711,Sunset/Parkside,Middle,Pharmacy/health,0,1,10,10
+sunset_parkside_2178_16712,Sunset/Parkside,Middle,Pharmacy/health,0,0,7,7
+sunset_parkside_2178_16713,Sunset/Parkside,Middle,Pharmacy/health,2,0,10,10
+sunset_parkside_2178_16714,Sunset/Parkside,Middle,Pharmacy/health,4,1,17,17
+sunset_parkside_2178_16715,Sunset/Parkside,Middle,Pharmacy/health,0,0,14,14
+sunset_parkside_2178_16716,Sunset/Parkside,Middle,Pharmacy/health,1,0,11,11
+sunset_parkside_2178_16717,Sunset/Parkside,Middle,Pharmacy/health,3,0,15,15
+sunset_parkside_2178_16718,Sunset/Parkside,Middle,Pharmacy/health,2,0,7,7
+sunset_parkside_2178_16719,Sunset/Parkside,Middle,Pharmacy/health,0,0,7,7
+sunset_parkside_2179_16703,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2179_16704,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2179_16705,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2179_16706,Sunset/Parkside,Middle,Pharmacy/health,0,0,1,1
+sunset_parkside_2179_16707,Sunset/Parkside,Middle,Pharmacy/health,0,1,8,8
+sunset_parkside_2179_16708,Sunset/Parkside,Middle,Pharmacy/health,1,2,9,9
+sunset_parkside_2179_16709,Sunset/Parkside,Middle,Pharmacy/health,1,2,10,10
+sunset_parkside_2179_16710,Sunset/Parkside,Middle,Pharmacy/health,1,2,13,13
+sunset_parkside_2179_16711,Sunset/Parkside,Middle,Pharmacy/health,0,1,12,12
+sunset_parkside_2179_16712,Sunset/Parkside,Middle,Pharmacy/health,0,2,15,15
+sunset_parkside_2179_16713,Sunset/Parkside,Middle,Pharmacy/health,4,1,16,16
+sunset_parkside_2179_16714,Sunset/Parkside,Middle,Pharmacy/health,4,1,26,26
+sunset_parkside_2179_16715,Sunset/Parkside,Middle,Pharmacy/health,4,1,20,20
+sunset_parkside_2179_16716,Sunset/Parkside,Middle,Pharmacy/health,4,0,16,16
+sunset_parkside_2179_16717,Sunset/Parkside,Middle,Pharmacy/health,6,1,16,16
+sunset_parkside_2179_16718,Sunset/Parkside,Middle,Pharmacy/health,6,2,18,18
+sunset_parkside_2179_16719,Sunset/Parkside,Middle,Pharmacy/health,2,1,14,14
+sunset_parkside_2180_16703,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2180_16704,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2180_16705,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2180_16706,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2180_16707,Sunset/Parkside,Middle,Pharmacy/health,0,1,7,7
+sunset_parkside_2180_16708,Sunset/Parkside,Middle,Pharmacy/health,6,2,10,10
+sunset_parkside_2180_16709,Sunset/Parkside,Middle,Pharmacy/health,7,2,12,12
+sunset_parkside_2180_16710,Sunset/Parkside,Middle,Pharmacy/health,6,1,15,15
+sunset_parkside_2180_16711,Sunset/Parkside,Middle,Pharmacy/health,0,2,18,18
+sunset_parkside_2180_16712,Sunset/Parkside,Middle,Pharmacy/health,0,2,22,22
+sunset_parkside_2180_16713,Sunset/Parkside,Middle,Pharmacy/health,6,1,25,25
+sunset_parkside_2180_16714,Sunset/Parkside,Middle,Pharmacy/health,8,1,29,29
+sunset_parkside_2180_16715,Sunset/Parkside,Middle,Pharmacy/health,6,1,30,30
+sunset_parkside_2180_16716,Sunset/Parkside,Middle,Pharmacy/health,5,2,25,25
+sunset_parkside_2180_16717,Sunset/Parkside,Middle,Pharmacy/health,7,2,25,25
+sunset_parkside_2180_16718,Sunset/Parkside,Middle,Pharmacy/health,9,2,19,19
+sunset_parkside_2180_16719,Sunset/Parkside,Middle,Pharmacy/health,3,2,17,17
+sunset_parkside_2181_16704,Sunset/Parkside,Middle,Pharmacy/health,0,0,4,4
+sunset_parkside_2181_16705,Sunset/Parkside,Middle,Pharmacy/health,0,0,4,4
+sunset_parkside_2181_16706,Sunset/Parkside,Middle,Pharmacy/health,0,0,0,0
+sunset_parkside_2181_16707,Sunset/Parkside,Middle,Pharmacy/health,0,1,7,7
+sunset_parkside_2181_16708,Sunset/Parkside,Middle,Pharmacy/health,6,1,11,11
+sunset_parkside_2181_16709,Sunset/Parkside,Middle,Pharmacy/health,6,1,15,15
+sunset_parkside_2181_16710,Sunset/Parkside,Middle,Pharmacy/health,6,1,15,16
+sunset_parkside_2181_16711,Sunset/Parkside,Middle,Pharmacy/health,1,2,24,25
+sunset_parkside_2181_16712,Sunset/Parkside,Middle,Pharmacy/health,1,2,27,28
+sunset_parkside_2181_16713,Sunset/Parkside,Middle,Pharmacy/health,9,1,24,24
+sunset_parkside_2181_16714,Sunset/Parkside,Middle,Pharmacy/health,11,1,26,26
+sunset_parkside_2181_16715,Sunset/Parkside,Middle,Pharmacy/health,9,1,32,32
+sunset_parkside_2181_16716,Sunset/Parkside,Middle,Pharmacy/health,3,2,35,35
+sunset_parkside_2181_16717,Sunset/Parkside,Middle,Pharmacy/health,7,3,30,30
+sunset_parkside_2181_16718,Sunset/Parkside,Middle,Pharmacy/health,10,3,25,26
+sunset_parkside_2181_16719,Sunset/Parkside,Middle,Pharmacy/health,5,2,19,19
+sunset_parkside_2182_16704,Sunset/Parkside,Middle,Pharmacy/health,0,2,12,12
+sunset_parkside_2182_16705,Sunset/Parkside,Middle,Pharmacy/health,0,2,10,10
+sunset_parkside_2182_16706,Sunset/Parkside,Middle,Pharmacy/health,0,1,9,9
+sunset_parkside_2182_16707,Sunset/Parkside,Middle,Pharmacy/health,0,1,10,10
+sunset_parkside_2182_16708,Sunset/Parkside,Middle,Pharmacy/health,5,1,15,15
+sunset_parkside_2182_16709,Sunset/Parkside,Middle,Pharmacy/health,7,1,19,20
+sunset_parkside_2182_16710,Sunset/Parkside,Middle,Pharmacy/health,6,2,21,22
+sunset_parkside_2182_16711,Sunset/Parkside,Middle,Pharmacy/health,1,2,28,29
+sunset_parkside_2182_16712,Sunset/Parkside,Middle,Pharmacy/health,1,2,30,31
+sunset_parkside_2182_16713,Sunset/Parkside,Middle,Pharmacy/health,16,1,23,24
+sunset_parkside_2182_16714,Sunset/Parkside,Middle,Pharmacy/health,16,1,27,27
+sunset_parkside_2182_16715,Sunset/Parkside,Middle,Pharmacy/health,13,2,33,33
+sunset_parkside_2182_16716,Sunset/Parkside,Middle,Pharmacy/health,0,3,38,38
+sunset_parkside_2182_16717,Sunset/Parkside,Middle,Pharmacy/health,8,4,38,39
+sunset_parkside_2182_16718,Sunset/Parkside,Middle,Pharmacy/health,11,4,30,31
+sunset_parkside_2182_16719,Sunset/Parkside,Middle,Pharmacy/health,9,3,21,22
+sunset_parkside_2183_16704,Sunset/Parkside,Middle,Pharmacy/health,1,2,12,12
+sunset_parkside_2183_16705,Sunset/Parkside,Middle,Pharmacy/health,0,2,15,15
+sunset_parkside_2183_16706,Sunset/Parkside,Middle,Pharmacy/health,0,1,14,14
+sunset_parkside_2183_16707,Sunset/Parkside,Middle,Pharmacy/health,0,2,22,22
+sunset_parkside_2183_16708,Sunset/Parkside,Middle,Pharmacy/health,2,1,17,18
+sunset_parkside_2183_16709,Sunset/Parkside,Middle,Pharmacy/health,4,1,19,20
+sunset_parkside_2183_16710,Sunset/Parkside,Middle,Pharmacy/health,5,1,26,27
+sunset_parkside_2183_16711,Sunset/Parkside,Middle,Pharmacy/health,3,2,30,31
+sunset_parkside_2183_16712,Sunset/Parkside,Middle,Pharmacy/health,2,1,25,26
+sunset_parkside_2183_16713,Sunset/Parkside,Middle,Pharmacy/health,11,1,24,25
+sunset_parkside_2183_16714,Sunset/Parkside,Middle,Pharmacy/health,14,2,25,26
+sunset_parkside_2183_16715,Sunset/Parkside,Middle,Pharmacy/health,13,3,33,34
+sunset_parkside_2183_16716,Sunset/Parkside,Middle,Pharmacy/health,0,4,34,35
+sunset_parkside_2183_16717,Sunset/Parkside,Middle,Pharmacy/health,7,4,37,38
+sunset_parkside_2183_16718,Sunset/Parkside,Middle,Pharmacy/health,11,4,35,36
+sunset_parkside_2183_16719,Sunset/Parkside,Middle,Pharmacy/health,9,3,18,19
+sunset_parkside_2184_16704,Sunset/Parkside,Middle,Pharmacy/health,10,2,15,15
+sunset_parkside_2184_16705,Sunset/Parkside,Middle,Pharmacy/health,9,3,21,21
+sunset_parkside_2184_16707,Sunset/Parkside,Middle,Pharmacy/health,0,2,35,36
+sunset_parkside_2184_16708,Sunset/Parkside,Middle,Pharmacy/health,5,3,41,42
+sunset_parkside_2184_16709,Sunset/Parkside,Middle,Pharmacy/health,7,1,22,23
+sunset_parkside_2184_16710,Sunset/Parkside,Middle,Pharmacy/health,8,1,23,24
+sunset_parkside_2184_16711,Sunset/Parkside,Middle,Pharmacy/health,2,0,23,24
+sunset_parkside_2184_16712,Sunset/Parkside,Middle,Pharmacy/health,1,1,24,25
+sunset_parkside_2184_16713,Sunset/Parkside,Middle,Pharmacy/health,8,1,24,25
+sunset_parkside_2184_16714,Sunset/Parkside,Middle,Pharmacy/health,9,2,22,23
+sunset_parkside_2184_16715,Sunset/Parkside,Middle,Pharmacy/health,8,3,25,26
+sunset_parkside_2184_16716,Sunset/Parkside,Middle,Pharmacy/health,0,4,30,31
+sunset_parkside_2184_16717,Sunset/Parkside,Middle,Pharmacy/health,4,3,35,37
+sunset_parkside_2184_16718,Sunset/Parkside,Middle,Pharmacy/health,12,5,35,37
+sunset_parkside_2184_16719,Sunset/Parkside,Middle,Pharmacy/health,11,6,23,24
+bayview_hunters_point_2209_16705,Bayview Hunters Point,Lower,Food/drink,11,3,30,30
+bayview_hunters_point_2209_16706,Bayview Hunters Point,Lower,Food/drink,1,3,29,29
+bayview_hunters_point_2209_16707,Bayview Hunters Point,Lower,Food/drink,0,6,10,14
+bayview_hunters_point_2210_16702,Bayview Hunters Point,Lower,Food/drink,22,4,37,37
+bayview_hunters_point_2210_16703,Bayview Hunters Point,Lower,Food/drink,27,7,39,39
+bayview_hunters_point_2210_16704,Bayview Hunters Point,Lower,Food/drink,25,6,41,41
+bayview_hunters_point_2210_16705,Bayview Hunters Point,Lower,Food/drink,7,6,40,40
+bayview_hunters_point_2210_16706,Bayview Hunters Point,Lower,Food/drink,0,3,28,28
+bayview_hunters_point_2210_16707,Bayview Hunters Point,Lower,Food/drink,1,6,9,10
+bayview_hunters_point_2210_16708,Bayview Hunters Point,Lower,Food/drink,2,6,9,10
+bayview_hunters_point_2210_16711,Bayview Hunters Point,Lower,Food/drink,2,5,8,9
+bayview_hunters_point_2210_16713,Bayview Hunters Point,Lower,Food/drink,0,1,7,9
+bayview_hunters_point_2211_16695,Bayview Hunters Point,Lower,Food/drink,1,1,2,2
+bayview_hunters_point_2211_16696,Bayview Hunters Point,Lower,Food/drink,1,1,3,3
+bayview_hunters_point_2211_16699,Bayview Hunters Point,Lower,Food/drink,2,4,21,21
+bayview_hunters_point_2211_16700,Bayview Hunters Point,Lower,Food/drink,2,4,29,29
+bayview_hunters_point_2211_16701,Bayview Hunters Point,Lower,Food/drink,2,6,37,37
+bayview_hunters_point_2211_16702,Bayview Hunters Point,Lower,Food/drink,4,8,36,36
+bayview_hunters_point_2211_16703,Bayview Hunters Point,Lower,Food/drink,22,9,43,43
+bayview_hunters_point_2211_16704,Bayview Hunters Point,Lower,Food/drink,0,9,46,46
+bayview_hunters_point_2211_16705,Bayview Hunters Point,Lower,Food/drink,0,6,42,42
+bayview_hunters_point_2211_16706,Bayview Hunters Point,Lower,Food/drink,0,6,39,40
+bayview_hunters_point_2211_16707,Bayview Hunters Point,Lower,Food/drink,0,6,21,22
+bayview_hunters_point_2211_16708,Bayview Hunters Point,Lower,Food/drink,1,6,12,13
+bayview_hunters_point_2211_16711,Bayview Hunters Point,Lower,Food/drink,2,5,8,9
+bayview_hunters_point_2211_16713,Bayview Hunters Point,Lower,Food/drink,0,0,1,1
+bayview_hunters_point_2212_16695,Bayview Hunters Point,Lower,Food/drink,1,1,2,2
+bayview_hunters_point_2212_16696,Bayview Hunters Point,Lower,Food/drink,1,1,2,2
+bayview_hunters_point_2212_16697,Bayview Hunters Point,Lower,Food/drink,1,1,4,4
+bayview_hunters_point_2212_16698,Bayview Hunters Point,Lower,Food/drink,0,1,4,4
+bayview_hunters_point_2212_16699,Bayview Hunters Point,Lower,Food/drink,2,3,11,11
+bayview_hunters_point_2212_16700,Bayview Hunters Point,Lower,Food/drink,2,4,22,22
+bayview_hunters_point_2212_16702,Bayview Hunters Point,Lower,Food/drink,3,7,37,37
+bayview_hunters_point_2212_16703,Bayview Hunters Point,Lower,Food/drink,4,8,38,38
+bayview_hunters_point_2212_16704,Bayview Hunters Point,Lower,Food/drink,1,9,49,49
+bayview_hunters_point_2212_16705,Bayview Hunters Point,Lower,Food/drink,0,9,43,43
+bayview_hunters_point_2212_16706,Bayview Hunters Point,Lower,Food/drink,0,4,20,20
+bayview_hunters_point_2212_16707,Bayview Hunters Point,Lower,Food/drink,0,8,28,29
+bayview_hunters_point_2212_16708,Bayview Hunters Point,Lower,Food/drink,0,7,20,21
+bayview_hunters_point_2212_16713,Bayview Hunters Point,Lower,Food/drink,1,4,11,13
+bayview_hunters_point_2213_16698,Bayview Hunters Point,Lower,Food/drink,1,1,4,4
+bayview_hunters_point_2213_16699,Bayview Hunters Point,Lower,Food/drink,2,3,9,9
+bayview_hunters_point_2213_16700,Bayview Hunters Point,Lower,Food/drink,3,6,19,19
+bayview_hunters_point_2213_16701,Bayview Hunters Point,Lower,Food/drink,4,6,20,20
+bayview_hunters_point_2213_16702,Bayview Hunters Point,Lower,Food/drink,8,6,23,23
+bayview_hunters_point_2213_16703,Bayview Hunters Point,Lower,Food/drink,10,6,29,29
+bayview_hunters_point_2213_16704,Bayview Hunters Point,Lower,Food/drink,13,7,33,33
+bayview_hunters_point_2213_16705,Bayview Hunters Point,Lower,Food/drink,10,7,29,29
+bayview_hunters_point_2213_16706,Bayview Hunters Point,Lower,Food/drink,6,5,30,31
+bayview_hunters_point_2213_16707,Bayview Hunters Point,Lower,Food/drink,6,4,29,30
+bayview_hunters_point_2214_16698,Bayview Hunters Point,Lower,Food/drink,0,1,3,3
+bayview_hunters_point_2214_16699,Bayview Hunters Point,Lower,Food/drink,0,1,4,4
+bayview_hunters_point_2214_16700,Bayview Hunters Point,Lower,Food/drink,0,4,11,11
+bayview_hunters_point_2214_16702,Bayview Hunters Point,Lower,Food/drink,8,6,24,24
+bayview_hunters_point_2214_16703,Bayview Hunters Point,Lower,Food/drink,11,6,25,25
+bayview_hunters_point_2214_16704,Bayview Hunters Point,Lower,Food/drink,15,7,26,26
+bayview_hunters_point_2214_16705,Bayview Hunters Point,Lower,Food/drink,16,7,33,33
+bayview_hunters_point_2214_16706,Bayview Hunters Point,Lower,Food/drink,11,6,32,32
+bayview_hunters_point_2214_16707,Bayview Hunters Point,Lower,Food/drink,8,4,28,28
+bayview_hunters_point_2214_16708,Bayview Hunters Point,Lower,Food/drink,9,4,26,26
+bayview_hunters_point_2214_16713,Bayview Hunters Point,Lower,Food/drink,1,6,16,20
+bayview_hunters_point_2214_16714,Bayview Hunters Point,Lower,Food/drink,1,11,22,26
+bayview_hunters_point_2215_16697,Bayview Hunters Point,Lower,Food/drink,0,0,2,2
+bayview_hunters_point_2215_16698,Bayview Hunters Point,Lower,Food/drink,0,0,2,2
+bayview_hunters_point_2215_16699,Bayview Hunters Point,Lower,Food/drink,0,1,4,4
+bayview_hunters_point_2215_16700,Bayview Hunters Point,Lower,Food/drink,0,3,8,8
+bayview_hunters_point_2215_16702,Bayview Hunters Point,Lower,Food/drink,3,6,22,22
+bayview_hunters_point_2215_16703,Bayview Hunters Point,Lower,Food/drink,7,6,23,23
+bayview_hunters_point_2215_16704,Bayview Hunters Point,Lower,Food/drink,9,7,24,24
+bayview_hunters_point_2215_16705,Bayview Hunters Point,Lower,Food/drink,13,7,31,31
+bayview_hunters_point_2215_16706,Bayview Hunters Point,Lower,Food/drink,9,5,32,32
+bayview_hunters_point_2215_16707,Bayview Hunters Point,Lower,Food/drink,9,5,30,30
+bayview_hunters_point_2215_16708,Bayview Hunters Point,Lower,Food/drink,12,4,27,27
+bayview_hunters_point_2215_16709,Bayview Hunters Point,Lower,Food/drink,11,2,25,25
+bayview_hunters_point_2216_16698,Bayview Hunters Point,Lower,Food/drink,0,0,2,2
+bayview_hunters_point_2216_16702,Bayview Hunters Point,Lower,Food/drink,1,6,18,18
+bayview_hunters_point_2216_16703,Bayview Hunters Point,Lower,Food/drink,1,6,22,22
+bayview_hunters_point_2216_16704,Bayview Hunters Point,Lower,Food/drink,0,6,23,23
+bayview_hunters_point_2216_16705,Bayview Hunters Point,Lower,Food/drink,0,6,26,26
+bayview_hunters_point_2216_16706,Bayview Hunters Point,Lower,Food/drink,0,4,28,28
+bayview_hunters_point_2216_16707,Bayview Hunters Point,Lower,Food/drink,2,4,28,28
+bayview_hunters_point_2216_16708,Bayview Hunters Point,Lower,Food/drink,11,2,24,24
+bayview_hunters_point_2217_16702,Bayview Hunters Point,Lower,Food/drink,1,4,12,12
+bayview_hunters_point_2217_16703,Bayview Hunters Point,Lower,Food/drink,0,4,14,14
+bayview_hunters_point_2217_16704,Bayview Hunters Point,Lower,Food/drink,0,3,16,17
+bayview_hunters_point_2217_16705,Bayview Hunters Point,Lower,Food/drink,0,2,19,20
+bayview_hunters_point_2217_16706,Bayview Hunters Point,Lower,Food/drink,1,2,19,20
+bayview_hunters_point_2217_16707,Bayview Hunters Point,Lower,Food/drink,1,2,18,19
+bayview_hunters_point_2218_16703,Bayview Hunters Point,Lower,Food/drink,0,0,1,1
+bayview_hunters_point_2218_16704,Bayview Hunters Point,Lower,Food/drink,2,1,5,6
+bayview_hunters_point_2218_16705,Bayview Hunters Point,Lower,Food/drink,0,1,2,3
+bayview_hunters_point_2218_16706,Bayview Hunters Point,Lower,Food/drink,1,1,7,8
+bayview_hunters_point_2218_16707,Bayview Hunters Point,Lower,Food/drink,1,3,15,16
+bayview_hunters_point_2219_16703,Bayview Hunters Point,Lower,Food/drink,2,1,1,2
+bayview_hunters_point_2219_16704,Bayview Hunters Point,Lower,Food/drink,2,1,2,3
+bayview_hunters_point_2219_16705,Bayview Hunters Point,Lower,Food/drink,2,1,2,3
+bayview_hunters_point_2220_16703,Bayview Hunters Point,Lower,Food/drink,0,1,2,3
+bayview_hunters_point_2220_16704,Bayview Hunters Point,Lower,Food/drink,2,1,3,4
+bayview_hunters_point_2220_16706,Bayview Hunters Point,Lower,Food/drink,2,1,2,3
+bayview_hunters_point_2221_16702,Bayview Hunters Point,Lower,Food/drink,0,1,2,3
+bayview_hunters_point_2221_16703,Bayview Hunters Point,Lower,Food/drink,0,1,2,3
+bayview_hunters_point_2221_16704,Bayview Hunters Point,Lower,Food/drink,1,1,1,2
+haight_ashbury_2192_16719,Haight Ashbury,Higher,Food/drink,23,64,86,95
+haight_ashbury_2192_16720,Haight Ashbury,Higher,Food/drink,45,57,78,85
+haight_ashbury_2192_16721,Haight Ashbury,Higher,Food/drink,31,57,78,85
+haight_ashbury_2192_16722,Haight Ashbury,Higher,Food/drink,29,56,80,91
+haight_ashbury_2193_16718,Haight Ashbury,Higher,Food/drink,16,38,56,61
+haight_ashbury_2193_16719,Haight Ashbury,Higher,Food/drink,23,58,81,88
+haight_ashbury_2193_16720,Haight Ashbury,Higher,Food/drink,53,56,78,84
+haight_ashbury_2193_16721,Haight Ashbury,Higher,Food/drink,46,55,77,87
+haight_ashbury_2193_16722,Haight Ashbury,Higher,Food/drink,40,57,83,94
+haight_ashbury_2194_16718,Haight Ashbury,Higher,Food/drink,10,45,62,68
+haight_ashbury_2194_16719,Haight Ashbury,Higher,Food/drink,18,53,75,81
+haight_ashbury_2194_16720,Haight Ashbury,Higher,Food/drink,51,53,75,84
+haight_ashbury_2194_16721,Haight Ashbury,Higher,Food/drink,52,60,87,98
+haight_ashbury_2194_16722,Haight Ashbury,Higher,Food/drink,41,70,108,122
+haight_ashbury_2195_16718,Haight Ashbury,Higher,Food/drink,1,32,42,47
+haight_ashbury_2195_16719,Haight Ashbury,Higher,Food/drink,2,49,68,74
+haight_ashbury_2195_16720,Haight Ashbury,Higher,Food/drink,21,62,94,107
+haight_ashbury_2195_16721,Haight Ashbury,Higher,Food/drink,27,68,108,123
+haight_ashbury_2195_16722,Haight Ashbury,Higher,Food/drink,29,73,117,132
+haight_ashbury_2196_16719,Haight Ashbury,Higher,Food/drink,1,61,115,128
+haight_ashbury_2196_16720,Haight Ashbury,Higher,Food/drink,1,59,102,113
+haight_ashbury_2196_16721,Haight Ashbury,Higher,Food/drink,18,79,127,145
+haight_ashbury_2196_16722,Haight Ashbury,Higher,Food/drink,18,76,140,161
+haight_ashbury_2197_16721,Haight Ashbury,Higher,Food/drink,15,78,169,195
+haight_ashbury_2197_16722,Haight Ashbury,Higher,Food/drink,32,64,131,151
+haight_ashbury_2198_16721,Haight Ashbury,Higher,Food/drink,18,78,199,230
+haight_ashbury_2198_16722,Haight Ashbury,Higher,Food/drink,38,74,162,189
+haight_ashbury_2198_16723,Haight Ashbury,Higher,Food/drink,47,64,127,151
+haight_ashbury_2199_16721,Haight Ashbury,Higher,Food/drink,41,67,178,207
+haight_ashbury_2199_16722,Haight Ashbury,Higher,Food/drink,51,68,158,189
+haight_ashbury_2199_16723,Haight Ashbury,Higher,Food/drink,65,73,155,194
+haight_ashbury_2200_16721,Haight Ashbury,Higher,Food/drink,53,65,157,192
+haight_ashbury_2200_16722,Haight Ashbury,Higher,Food/drink,42,70,160,197
+japantown_2196_16727,Japantown,Lower,Food/drink,14,39,89,101
+japantown_2196_16728,Japantown,Lower,Food/drink,21,53,123,135
+japantown_2197_16727,Japantown,Lower,Food/drink,14,65,152,171
+japantown_2197_16728,Japantown,Lower,Food/drink,20,51,127,145
+japantown_2198_16728,Japantown,Lower,Food/drink,38,58,143,161
+japantown_2199_16728,Japantown,Lower,Food/drink,94,62,141,160
+japantown_2200_16728,Japantown,Lower,Food/drink,95,72,165,189
+japantown_2200_16729,Japantown,Lower,Food/drink,88,83,184,213
+japantown_2201_16728,Japantown,Lower,Food/drink,70,109,241,282
+japantown_2201_16729,Japantown,Lower,Food/drink,58,102,233,269
+japantown_2202_16728,Japantown,Lower,Food/drink,43,132,310,358
+japantown_2202_16729,Japantown,Lower,Food/drink,41,124,300,348
+mission_2202_16712,Mission,Middle,Food/drink,18,81,195,225
+mission_2202_16713,Mission,Middle,Food/drink,24,89,215,247
+mission_2202_16714,Mission,Middle,Food/drink,28,96,207,243
+mission_2202_16715,Mission,Middle,Food/drink,27,93,198,240
+mission_2202_16716,Mission,Middle,Food/drink,27,105,252,301
+mission_2202_16717,Mission,Middle,Food/drink,40,116,280,333
+mission_2202_16718,Mission,Middle,Food/drink,75,102,252,303
+mission_2202_16719,Mission,Middle,Food/drink,76,100,238,291
+mission_2202_16720,Mission,Middle,Food/drink,61,103,226,282
+mission_2202_16721,Mission,Middle,Food/drink,26,119,250,316
+mission_2202_16722,Mission,Middle,Food/drink,24,109,242,310
+mission_2203_16712,Mission,Middle,Food/drink,31,85,216,252
+mission_2203_16713,Mission,Middle,Food/drink,54,100,237,273
+mission_2203_16714,Mission,Middle,Food/drink,66,110,251,293
+mission_2203_16715,Mission,Middle,Food/drink,66,125,256,307
+mission_2203_16716,Mission,Middle,Food/drink,89,125,252,304
+mission_2203_16717,Mission,Middle,Food/drink,94,120,260,315
+mission_2203_16718,Mission,Middle,Food/drink,135,106,246,298
+mission_2203_16719,Mission,Middle,Food/drink,95,109,240,298
+mission_2203_16720,Mission,Middle,Food/drink,84,103,227,285
+mission_2203_16721,Mission,Middle,Food/drink,26,131,273,348
+mission_2203_16722,Mission,Middle,Food/drink,28,112,248,314
+mission_2203_16723,Mission,Middle,Food/drink,38,111,243,309
+mission_2204_16712,Mission,Middle,Food/drink,60,85,213,248
+mission_2204_16713,Mission,Middle,Food/drink,78,103,254,295
+mission_2204_16714,Mission,Middle,Food/drink,102,120,267,316
+mission_2204_16715,Mission,Middle,Food/drink,96,135,279,328
+mission_2204_16716,Mission,Middle,Food/drink,101,130,271,327
+mission_2204_16717,Mission,Middle,Food/drink,102,130,272,330
+mission_2204_16718,Mission,Middle,Food/drink,134,112,252,307
+mission_2204_16719,Mission,Middle,Food/drink,102,117,252,306
+mission_2204_16720,Mission,Middle,Food/drink,68,100,228,286
+mission_2204_16721,Mission,Middle,Food/drink,24,120,267,330
+mission_2204_16722,Mission,Middle,Food/drink,29,79,176,220
+mission_2204_16723,Mission,Middle,Food/drink,54,119,262,324
+mission_2205_16712,Mission,Middle,Food/drink,44,84,196,226
+mission_2205_16713,Mission,Middle,Food/drink,85,94,229,268
+mission_2205_16714,Mission,Middle,Food/drink,87,109,242,290
+mission_2205_16715,Mission,Middle,Food/drink,77,124,266,315
+mission_2205_16716,Mission,Middle,Food/drink,64,131,280,330
+mission_2205_16717,Mission,Middle,Food/drink,73,122,281,337
+mission_2205_16718,Mission,Middle,Food/drink,66,106,241,289
+mission_2205_16719,Mission,Middle,Food/drink,48,104,235,286
+mission_2205_16720,Mission,Middle,Food/drink,30,97,214,259
+mission_2205_16721,Mission,Middle,Food/drink,19,104,220,271
+mission_2205_16722,Mission,Middle,Food/drink,30,88,182,228
+mission_2205_16723,Mission,Middle,Food/drink,44,102,215,266
+mission_2206_16712,Mission,Middle,Food/drink,18,68,150,178
+mission_2206_16713,Mission,Middle,Food/drink,57,82,182,218
+mission_2206_16714,Mission,Middle,Food/drink,46,93,207,247
+mission_2206_16715,Mission,Middle,Food/drink,44,110,234,280
+mission_2206_16716,Mission,Middle,Food/drink,30,102,234,277
+mission_2206_16717,Mission,Middle,Food/drink,45,109,252,294
+mission_2206_16718,Mission,Middle,Food/drink,31,94,220,261
+mission_2206_16719,Mission,Middle,Food/drink,26,90,211,256
+mission_2206_16721,Mission,Middle,Food/drink,27,80,161,193
+mission_2206_16722,Mission,Middle,Food/drink,32,74,149,182
+mission_2207_16712,Mission,Middle,Food/drink,6,60,126,151
+mission_2207_16713,Mission,Middle,Food/drink,45,67,134,161
+mission_2207_16714,Mission,Middle,Food/drink,50,76,165,196
+mission_2207_16715,Mission,Middle,Food/drink,46,79,184,221
+mission_2207_16716,Mission,Middle,Food/drink,29,76,189,224
+mission_2207_16717,Mission,Middle,Food/drink,31,73,177,210
+mission_2207_16718,Mission,Middle,Food/drink,30,87,198,235
+mission_2207_16719,Mission,Middle,Food/drink,25,77,186,219
+mission_2208_16712,Mission,Middle,Food/drink,2,40,88,102
+mission_2208_16713,Mission,Middle,Food/drink,31,55,108,128
+mission_2208_16714,Mission,Middle,Food/drink,37,54,116,140
+mission_2208_16715,Mission,Middle,Food/drink,36,43,124,144
+mission_2208_16716,Mission,Middle,Food/drink,23,41,115,134
+mission_2208_16717,Mission,Middle,Food/drink,27,50,116,135
+mission_2208_16718,Mission,Middle,Food/drink,20,57,124,145
+mission_2208_16719,Mission,Middle,Food/drink,16,50,112,125
+mission_2208_16720,Mission,Middle,Food/drink,11,45,98,111
+mission_2209_16712,Mission,Middle,Food/drink,2,26,66,77
+mission_2209_16713,Mission,Middle,Food/drink,19,24,63,73
+mission_2209_16714,Mission,Middle,Food/drink,25,27,69,81
+mission_2209_16715,Mission,Middle,Food/drink,32,33,90,108
+mission_2209_16716,Mission,Middle,Food/drink,4,23,55,68
+mission_2209_16718,Mission,Middle,Food/drink,10,50,106,118
+mission_2209_16719,Mission,Middle,Food/drink,17,52,106,115
+mission_2210_16713,Mission,Middle,Food/drink,6,16,46,56
+mission_2210_16714,Mission,Middle,Food/drink,10,21,55,65
+mission_bay_2210_16719,Mission Bay,Higher,Food/drink,19,43,86,90
+mission_bay_2210_16720,Mission Bay,Higher,Food/drink,22,50,97,100
+mission_bay_2210_16721,Mission Bay,Higher,Food/drink,22,53,94,103
+mission_bay_2210_16722,Mission Bay,Higher,Food/drink,19,49,88,92
+mission_bay_2211_16719,Mission Bay,Higher,Food/drink,30,45,84,87
+mission_bay_2211_16720,Mission Bay,Higher,Food/drink,23,51,97,101
+mission_bay_2211_16722,Mission Bay,Higher,Food/drink,6,32,68,72
+mission_bay_2211_16723,Mission Bay,Higher,Food/drink,7,56,107,120
+mission_bay_2211_16724,Mission Bay,Higher,Food/drink,7,58,108,122
+mission_bay_2212_16720,Mission Bay,Higher,Food/drink,19,53,106,108
+mission_bay_2212_16722,Mission Bay,Higher,Food/drink,1,48,94,100
+mission_bay_2212_16723,Mission Bay,Higher,Food/drink,3,35,76,85
+mission_bay_2213_16719,Mission Bay,Higher,Food/drink,22,53,107,110
+mission_bay_2213_16722,Mission Bay,Higher,Food/drink,27,40,86,90
+mission_bay_2213_16723,Mission Bay,Higher,Food/drink,11,37,77,86
+mission_bay_2213_16724,Mission Bay,Higher,Food/drink,30,46,93,104
+mission_bay_2213_16725,Mission Bay,Higher,Food/drink,44,52,110,122
+mission_bay_2214_16721,Mission Bay,Higher,Food/drink,36,37,80,83
+mission_bay_2214_16722,Mission Bay,Higher,Food/drink,28,41,89,98
+mission_bay_2214_16723,Mission Bay,Higher,Food/drink,30,41,87,96
+mission_bay_2214_16724,Mission Bay,Higher,Food/drink,21,50,98,109
+mission_bay_2214_16725,Mission Bay,Higher,Food/drink,44,51,109,121
+mission_bay_2214_16726,Mission Bay,Higher,Food/drink,44,49,100,113
+mission_bay_2215_16722,Mission Bay,Higher,Food/drink,32,34,75,81
+mission_bay_2215_16723,Mission Bay,Higher,Food/drink,29,36,83,90
+mission_bay_2215_16724,Mission Bay,Higher,Food/drink,22,50,101,112
+mission_bay_2215_16726,Mission Bay,Higher,Food/drink,21,37,82,93
+sunset_parkside_2172_16717,Sunset/Parkside,Middle,Food/drink,12,7,22,26
+sunset_parkside_2172_16718,Sunset/Parkside,Middle,Food/drink,7,5,21,22
+sunset_parkside_2173_16708,Sunset/Parkside,Middle,Food/drink,7,6,16,20
+sunset_parkside_2173_16709,Sunset/Parkside,Middle,Food/drink,7,6,14,18
+sunset_parkside_2173_16710,Sunset/Parkside,Middle,Food/drink,7,6,9,12
+sunset_parkside_2173_16711,Sunset/Parkside,Middle,Food/drink,0,4,4,7
+sunset_parkside_2173_16712,Sunset/Parkside,Middle,Food/drink,0,9,18,21
+sunset_parkside_2173_16713,Sunset/Parkside,Middle,Food/drink,14,8,19,20
+sunset_parkside_2173_16714,Sunset/Parkside,Middle,Food/drink,14,10,27,29
+sunset_parkside_2173_16715,Sunset/Parkside,Middle,Food/drink,2,10,31,32
+sunset_parkside_2173_16716,Sunset/Parkside,Middle,Food/drink,11,12,34,38
+sunset_parkside_2173_16717,Sunset/Parkside,Middle,Food/drink,15,12,34,38
+sunset_parkside_2173_16718,Sunset/Parkside,Middle,Food/drink,14,7,22,26
+sunset_parkside_2174_16706,Sunset/Parkside,Middle,Food/drink,5,5,12,16
+sunset_parkside_2174_16707,Sunset/Parkside,Middle,Food/drink,8,6,18,22
+sunset_parkside_2174_16708,Sunset/Parkside,Middle,Food/drink,7,6,16,20
+sunset_parkside_2174_16709,Sunset/Parkside,Middle,Food/drink,7,7,15,19
+sunset_parkside_2174_16710,Sunset/Parkside,Middle,Food/drink,7,11,28,32
+sunset_parkside_2174_16711,Sunset/Parkside,Middle,Food/drink,0,10,25,28
+sunset_parkside_2174_16712,Sunset/Parkside,Middle,Food/drink,10,11,21,26
+sunset_parkside_2174_16713,Sunset/Parkside,Middle,Food/drink,14,12,31,35
+sunset_parkside_2174_16714,Sunset/Parkside,Middle,Food/drink,16,11,31,33
+sunset_parkside_2174_16715,Sunset/Parkside,Middle,Food/drink,16,13,35,40
+sunset_parkside_2174_16716,Sunset/Parkside,Middle,Food/drink,14,12,34,39
+sunset_parkside_2174_16717,Sunset/Parkside,Middle,Food/drink,15,12,34,38
+sunset_parkside_2174_16718,Sunset/Parkside,Middle,Food/drink,15,9,32,36
+sunset_parkside_2174_16719,Sunset/Parkside,Middle,Food/drink,6,7,22,26
+sunset_parkside_2175_16706,Sunset/Parkside,Middle,Food/drink,9,6,18,22
+sunset_parkside_2175_16707,Sunset/Parkside,Middle,Food/drink,4,6,16,20
+sunset_parkside_2175_16708,Sunset/Parkside,Middle,Food/drink,16,6,14,18
+sunset_parkside_2175_16709,Sunset/Parkside,Middle,Food/drink,14,6,16,20
+sunset_parkside_2175_16710,Sunset/Parkside,Middle,Food/drink,5,8,23,26
+sunset_parkside_2175_16711,Sunset/Parkside,Middle,Food/drink,0,13,30,35
+sunset_parkside_2175_16712,Sunset/Parkside,Middle,Food/drink,0,12,28,33
+sunset_parkside_2175_16713,Sunset/Parkside,Middle,Food/drink,14,7,20,22
+sunset_parkside_2175_16714,Sunset/Parkside,Middle,Food/drink,18,11,33,38
+sunset_parkside_2175_16715,Sunset/Parkside,Middle,Food/drink,2,13,34,39
+sunset_parkside_2175_16716,Sunset/Parkside,Middle,Food/drink,9,13,35,40
+sunset_parkside_2175_16717,Sunset/Parkside,Middle,Food/drink,16,12,36,42
+sunset_parkside_2175_16718,Sunset/Parkside,Middle,Food/drink,12,7,20,24
+sunset_parkside_2175_16719,Sunset/Parkside,Middle,Food/drink,3,7,20,24
+sunset_parkside_2176_16705,Sunset/Parkside,Middle,Food/drink,5,3,17,18
+sunset_parkside_2176_16706,Sunset/Parkside,Middle,Food/drink,6,3,15,16
+sunset_parkside_2176_16707,Sunset/Parkside,Middle,Food/drink,2,6,14,18
+sunset_parkside_2176_16708,Sunset/Parkside,Middle,Food/drink,9,6,17,21
+sunset_parkside_2176_16709,Sunset/Parkside,Middle,Food/drink,7,6,19,24
+sunset_parkside_2176_16710,Sunset/Parkside,Middle,Food/drink,7,6,16,20
+sunset_parkside_2176_16711,Sunset/Parkside,Middle,Food/drink,0,12,28,32
+sunset_parkside_2176_16712,Sunset/Parkside,Middle,Food/drink,0,8,24,26
+sunset_parkside_2176_16713,Sunset/Parkside,Middle,Food/drink,3,10,27,31
+sunset_parkside_2176_16714,Sunset/Parkside,Middle,Food/drink,3,10,28,33
+sunset_parkside_2176_16715,Sunset/Parkside,Middle,Food/drink,5,11,34,39
+sunset_parkside_2176_16716,Sunset/Parkside,Middle,Food/drink,5,14,36,42
+sunset_parkside_2176_16717,Sunset/Parkside,Middle,Food/drink,6,9,26,32
+sunset_parkside_2176_16718,Sunset/Parkside,Middle,Food/drink,6,9,25,31
+sunset_parkside_2176_16719,Sunset/Parkside,Middle,Food/drink,6,4,18,22
+sunset_parkside_2177_16703,Sunset/Parkside,Middle,Food/drink,0,1,5,5
+sunset_parkside_2177_16704,Sunset/Parkside,Middle,Food/drink,1,1,6,7
+sunset_parkside_2177_16705,Sunset/Parkside,Middle,Food/drink,1,2,8,9
+sunset_parkside_2177_16706,Sunset/Parkside,Middle,Food/drink,0,1,3,4
+sunset_parkside_2177_16707,Sunset/Parkside,Middle,Food/drink,1,7,20,23
+sunset_parkside_2177_16708,Sunset/Parkside,Middle,Food/drink,7,6,19,24
+sunset_parkside_2177_16709,Sunset/Parkside,Middle,Food/drink,7,9,25,29
+sunset_parkside_2177_16710,Sunset/Parkside,Middle,Food/drink,7,6,18,22
+sunset_parkside_2177_16711,Sunset/Parkside,Middle,Food/drink,0,5,14,17
+sunset_parkside_2177_16713,Sunset/Parkside,Middle,Food/drink,3,8,22,24
+sunset_parkside_2177_16714,Sunset/Parkside,Middle,Food/drink,3,9,23,27
+sunset_parkside_2177_16715,Sunset/Parkside,Middle,Food/drink,3,10,26,31
+sunset_parkside_2177_16716,Sunset/Parkside,Middle,Food/drink,3,7,26,32
+sunset_parkside_2177_16717,Sunset/Parkside,Middle,Food/drink,4,9,25,31
+sunset_parkside_2177_16718,Sunset/Parkside,Middle,Food/drink,5,6,21,26
+sunset_parkside_2177_16719,Sunset/Parkside,Middle,Food/drink,2,4,13,17
+sunset_parkside_2178_16703,Sunset/Parkside,Middle,Food/drink,0,1,5,5
+sunset_parkside_2178_16704,Sunset/Parkside,Middle,Food/drink,4,1,5,5
+sunset_parkside_2178_16705,Sunset/Parkside,Middle,Food/drink,5,1,6,7
+sunset_parkside_2178_16706,Sunset/Parkside,Middle,Food/drink,1,2,14,15
+sunset_parkside_2178_16707,Sunset/Parkside,Middle,Food/drink,0,3,20,22
+sunset_parkside_2178_16708,Sunset/Parkside,Middle,Food/drink,2,7,26,28
+sunset_parkside_2178_16709,Sunset/Parkside,Middle,Food/drink,2,12,32,37
+sunset_parkside_2178_16710,Sunset/Parkside,Middle,Food/drink,2,4,20,21
+sunset_parkside_2178_16711,Sunset/Parkside,Middle,Food/drink,0,3,19,21
+sunset_parkside_2178_16712,Sunset/Parkside,Middle,Food/drink,0,2,10,11
+sunset_parkside_2178_16713,Sunset/Parkside,Middle,Food/drink,4,4,9,10
+sunset_parkside_2178_16714,Sunset/Parkside,Middle,Food/drink,8,10,28,30
+sunset_parkside_2178_16715,Sunset/Parkside,Middle,Food/drink,4,4,12,16
+sunset_parkside_2178_16716,Sunset/Parkside,Middle,Food/drink,1,6,16,21
+sunset_parkside_2178_16717,Sunset/Parkside,Middle,Food/drink,4,6,27,31
+sunset_parkside_2178_16718,Sunset/Parkside,Middle,Food/drink,3,3,11,15
+sunset_parkside_2178_16719,Sunset/Parkside,Middle,Food/drink,0,3,8,12
+sunset_parkside_2179_16703,Sunset/Parkside,Middle,Food/drink,2,1,5,5
+sunset_parkside_2179_16704,Sunset/Parkside,Middle,Food/drink,5,1,5,5
+sunset_parkside_2179_16705,Sunset/Parkside,Middle,Food/drink,5,1,6,7
+sunset_parkside_2179_16706,Sunset/Parkside,Middle,Food/drink,5,2,8,8
+sunset_parkside_2179_16707,Sunset/Parkside,Middle,Food/drink,0,5,20,21
+sunset_parkside_2179_16708,Sunset/Parkside,Middle,Food/drink,4,9,30,32
+sunset_parkside_2179_16709,Sunset/Parkside,Middle,Food/drink,6,8,37,39
+sunset_parkside_2179_16710,Sunset/Parkside,Middle,Food/drink,5,9,32,34
+sunset_parkside_2179_16711,Sunset/Parkside,Middle,Food/drink,0,4,18,19
+sunset_parkside_2179_16712,Sunset/Parkside,Middle,Food/drink,0,6,17,19
+sunset_parkside_2179_16713,Sunset/Parkside,Middle,Food/drink,5,5,18,19
+sunset_parkside_2179_16714,Sunset/Parkside,Middle,Food/drink,5,7,27,30
+sunset_parkside_2179_16715,Sunset/Parkside,Middle,Food/drink,5,5,17,19
+sunset_parkside_2179_16716,Sunset/Parkside,Middle,Food/drink,5,4,13,16
+sunset_parkside_2179_16717,Sunset/Parkside,Middle,Food/drink,6,16,39,43
+sunset_parkside_2179_16718,Sunset/Parkside,Middle,Food/drink,5,29,58,64
+sunset_parkside_2179_16719,Sunset/Parkside,Middle,Food/drink,1,18,39,43
+sunset_parkside_2180_16703,Sunset/Parkside,Middle,Food/drink,2,4,11,11
+sunset_parkside_2180_16704,Sunset/Parkside,Middle,Food/drink,5,2,7,7
+sunset_parkside_2180_16705,Sunset/Parkside,Middle,Food/drink,5,1,5,5
+sunset_parkside_2180_16706,Sunset/Parkside,Middle,Food/drink,5,1,6,6
+sunset_parkside_2180_16707,Sunset/Parkside,Middle,Food/drink,0,8,27,29
+sunset_parkside_2180_16708,Sunset/Parkside,Middle,Food/drink,12,8,37,39
+sunset_parkside_2180_16709,Sunset/Parkside,Middle,Food/drink,14,9,49,51
+sunset_parkside_2180_16710,Sunset/Parkside,Middle,Food/drink,12,8,34,36
+sunset_parkside_2180_16711,Sunset/Parkside,Middle,Food/drink,0,10,27,29
+sunset_parkside_2180_16712,Sunset/Parkside,Middle,Food/drink,0,7,26,27
+sunset_parkside_2180_16713,Sunset/Parkside,Middle,Food/drink,5,7,27,31
+sunset_parkside_2180_16714,Sunset/Parkside,Middle,Food/drink,5,7,34,38
+sunset_parkside_2180_16715,Sunset/Parkside,Middle,Food/drink,5,7,32,35
+sunset_parkside_2180_16716,Sunset/Parkside,Middle,Food/drink,5,16,42,44
+sunset_parkside_2180_16717,Sunset/Parkside,Middle,Food/drink,6,29,57,62
+sunset_parkside_2180_16718,Sunset/Parkside,Middle,Food/drink,8,30,57,64
+sunset_parkside_2180_16719,Sunset/Parkside,Middle,Food/drink,0,27,53,58
+sunset_parkside_2181_16704,Sunset/Parkside,Middle,Food/drink,0,3,12,12
+sunset_parkside_2181_16705,Sunset/Parkside,Middle,Food/drink,3,2,11,11
+sunset_parkside_2181_16706,Sunset/Parkside,Middle,Food/drink,1,1,7,7
+sunset_parkside_2181_16707,Sunset/Parkside,Middle,Food/drink,0,3,15,16
+sunset_parkside_2181_16708,Sunset/Parkside,Middle,Food/drink,16,8,40,42
+sunset_parkside_2181_16709,Sunset/Parkside,Middle,Food/drink,20,8,44,46
+sunset_parkside_2181_16710,Sunset/Parkside,Middle,Food/drink,18,8,44,46
+sunset_parkside_2181_16711,Sunset/Parkside,Middle,Food/drink,0,10,40,42
+sunset_parkside_2181_16712,Sunset/Parkside,Middle,Food/drink,0,12,40,43
+sunset_parkside_2181_16713,Sunset/Parkside,Middle,Food/drink,3,5,28,30
+sunset_parkside_2181_16714,Sunset/Parkside,Middle,Food/drink,5,6,31,33
+sunset_parkside_2181_16715,Sunset/Parkside,Middle,Food/drink,4,12,48,51
+sunset_parkside_2181_16716,Sunset/Parkside,Middle,Food/drink,1,26,65,69
+sunset_parkside_2181_16717,Sunset/Parkside,Middle,Food/drink,12,31,63,68
+sunset_parkside_2181_16718,Sunset/Parkside,Middle,Food/drink,30,31,64,69
+sunset_parkside_2181_16719,Sunset/Parkside,Middle,Food/drink,21,30,60,65
+sunset_parkside_2182_16704,Sunset/Parkside,Middle,Food/drink,0,12,45,45
+sunset_parkside_2182_16705,Sunset/Parkside,Middle,Food/drink,0,10,33,33
+sunset_parkside_2182_16706,Sunset/Parkside,Middle,Food/drink,0,3,17,17
+sunset_parkside_2182_16707,Sunset/Parkside,Middle,Food/drink,2,8,38,40
+sunset_parkside_2182_16708,Sunset/Parkside,Middle,Food/drink,18,8,44,46
+sunset_parkside_2182_16709,Sunset/Parkside,Middle,Food/drink,23,8,45,47
+sunset_parkside_2182_16710,Sunset/Parkside,Middle,Food/drink,22,10,49,51
+sunset_parkside_2182_16711,Sunset/Parkside,Middle,Food/drink,0,10,53,55
+sunset_parkside_2182_16712,Sunset/Parkside,Middle,Food/drink,0,12,54,57
+sunset_parkside_2182_16713,Sunset/Parkside,Middle,Food/drink,11,9,40,43
+sunset_parkside_2182_16714,Sunset/Parkside,Middle,Food/drink,17,11,43,45
+sunset_parkside_2182_16715,Sunset/Parkside,Middle,Food/drink,8,25,65,69
+sunset_parkside_2182_16716,Sunset/Parkside,Middle,Food/drink,0,33,78,85
+sunset_parkside_2182_16717,Sunset/Parkside,Middle,Food/drink,34,35,85,92
+sunset_parkside_2182_16718,Sunset/Parkside,Middle,Food/drink,46,33,70,75
+sunset_parkside_2182_16719,Sunset/Parkside,Middle,Food/drink,45,31,63,68
+sunset_parkside_2183_16704,Sunset/Parkside,Middle,Food/drink,4,12,45,45
+sunset_parkside_2183_16705,Sunset/Parkside,Middle,Food/drink,0,14,53,53
+sunset_parkside_2183_16706,Sunset/Parkside,Middle,Food/drink,0,14,52,52
+sunset_parkside_2183_16707,Sunset/Parkside,Middle,Food/drink,2,8,47,48
+sunset_parkside_2183_16708,Sunset/Parkside,Middle,Food/drink,23,8,43,45
+sunset_parkside_2183_16709,Sunset/Parkside,Middle,Food/drink,30,8,46,48
+sunset_parkside_2183_16710,Sunset/Parkside,Middle,Food/drink,26,10,55,58
+sunset_parkside_2183_16711,Sunset/Parkside,Middle,Food/drink,0,12,63,67
+sunset_parkside_2183_16712,Sunset/Parkside,Middle,Food/drink,0,9,53,56
+sunset_parkside_2183_16713,Sunset/Parkside,Middle,Food/drink,24,7,38,40
+sunset_parkside_2183_16714,Sunset/Parkside,Middle,Food/drink,24,16,43,46
+sunset_parkside_2183_16715,Sunset/Parkside,Middle,Food/drink,23,32,73,79
+sunset_parkside_2183_16716,Sunset/Parkside,Middle,Food/drink,0,34,82,88
+sunset_parkside_2183_16717,Sunset/Parkside,Middle,Food/drink,42,36,87,94
+sunset_parkside_2183_16718,Sunset/Parkside,Middle,Food/drink,55,41,93,102
+sunset_parkside_2183_16719,Sunset/Parkside,Middle,Food/drink,53,36,70,75
+sunset_parkside_2184_16704,Sunset/Parkside,Middle,Food/drink,38,13,48,48
+sunset_parkside_2184_16705,Sunset/Parkside,Middle,Food/drink,9,15,60,62
+sunset_parkside_2184_16707,Sunset/Parkside,Middle,Food/drink,2,16,74,78
+sunset_parkside_2184_16708,Sunset/Parkside,Middle,Food/drink,23,19,84,88
+sunset_parkside_2184_16709,Sunset/Parkside,Middle,Food/drink,23,15,64,66
+sunset_parkside_2184_16710,Sunset/Parkside,Middle,Food/drink,22,10,57,61
+sunset_parkside_2184_16711,Sunset/Parkside,Middle,Food/drink,0,8,56,59
+sunset_parkside_2184_16712,Sunset/Parkside,Middle,Food/drink,0,7,48,50
+sunset_parkside_2184_16713,Sunset/Parkside,Middle,Food/drink,19,5,40,42
+sunset_parkside_2184_16714,Sunset/Parkside,Middle,Food/drink,21,7,28,31
+sunset_parkside_2184_16715,Sunset/Parkside,Middle,Food/drink,20,27,55,61
+sunset_parkside_2184_16716,Sunset/Parkside,Middle,Food/drink,0,35,82,88
+sunset_parkside_2184_16717,Sunset/Parkside,Middle,Food/drink,21,45,102,110
+sunset_parkside_2184_16718,Sunset/Parkside,Middle,Food/drink,50,65,128,142
+sunset_parkside_2184_16719,Sunset/Parkside,Middle,Food/drink,48,56,96,108
+bayview_hunters_point_2209_16705,Bayview Hunters Point,Lower,General retail,7,0,10,10
+bayview_hunters_point_2209_16706,Bayview Hunters Point,Lower,General retail,1,0,8,8
+bayview_hunters_point_2209_16707,Bayview Hunters Point,Lower,General retail,4,2,12,12
+bayview_hunters_point_2210_16702,Bayview Hunters Point,Lower,General retail,3,0,9,9
+bayview_hunters_point_2210_16703,Bayview Hunters Point,Lower,General retail,8,0,9,9
+bayview_hunters_point_2210_16704,Bayview Hunters Point,Lower,General retail,8,1,11,11
+bayview_hunters_point_2210_16705,Bayview Hunters Point,Lower,General retail,4,2,11,11
+bayview_hunters_point_2210_16706,Bayview Hunters Point,Lower,General retail,2,1,9,9
+bayview_hunters_point_2210_16707,Bayview Hunters Point,Lower,General retail,3,2,12,12
+bayview_hunters_point_2210_16708,Bayview Hunters Point,Lower,General retail,1,2,14,14
+bayview_hunters_point_2210_16711,Bayview Hunters Point,Lower,General retail,5,3,14,14
+bayview_hunters_point_2210_16713,Bayview Hunters Point,Lower,General retail,2,2,4,4
+bayview_hunters_point_2211_16695,Bayview Hunters Point,Lower,General retail,1,1,3,3
+bayview_hunters_point_2211_16696,Bayview Hunters Point,Lower,General retail,0,1,2,2
+bayview_hunters_point_2211_16699,Bayview Hunters Point,Lower,General retail,0,0,2,2
+bayview_hunters_point_2211_16700,Bayview Hunters Point,Lower,General retail,1,0,6,6
+bayview_hunters_point_2211_16701,Bayview Hunters Point,Lower,General retail,1,0,9,9
+bayview_hunters_point_2211_16702,Bayview Hunters Point,Lower,General retail,1,1,5,5
+bayview_hunters_point_2211_16703,Bayview Hunters Point,Lower,General retail,4,1,11,11
+bayview_hunters_point_2211_16704,Bayview Hunters Point,Lower,General retail,0,1,12,12
+bayview_hunters_point_2211_16705,Bayview Hunters Point,Lower,General retail,0,2,12,12
+bayview_hunters_point_2211_16706,Bayview Hunters Point,Lower,General retail,0,2,14,14
+bayview_hunters_point_2211_16707,Bayview Hunters Point,Lower,General retail,1,2,19,19
+bayview_hunters_point_2211_16708,Bayview Hunters Point,Lower,General retail,1,2,16,16
+bayview_hunters_point_2211_16711,Bayview Hunters Point,Lower,General retail,3,2,10,10
+bayview_hunters_point_2211_16713,Bayview Hunters Point,Lower,General retail,2,2,2,2
+bayview_hunters_point_2212_16695,Bayview Hunters Point,Lower,General retail,0,1,2,2
+bayview_hunters_point_2212_16696,Bayview Hunters Point,Lower,General retail,0,1,2,2
+bayview_hunters_point_2212_16697,Bayview Hunters Point,Lower,General retail,0,0,1,1
+bayview_hunters_point_2212_16698,Bayview Hunters Point,Lower,General retail,0,0,1,1
+bayview_hunters_point_2212_16699,Bayview Hunters Point,Lower,General retail,0,0,2,2
+bayview_hunters_point_2212_16700,Bayview Hunters Point,Lower,General retail,0,0,3,3
+bayview_hunters_point_2212_16702,Bayview Hunters Point,Lower,General retail,0,0,9,9
+bayview_hunters_point_2212_16703,Bayview Hunters Point,Lower,General retail,0,1,4,4
+bayview_hunters_point_2212_16704,Bayview Hunters Point,Lower,General retail,0,1,12,12
+bayview_hunters_point_2212_16705,Bayview Hunters Point,Lower,General retail,0,2,12,12
+bayview_hunters_point_2212_16706,Bayview Hunters Point,Lower,General retail,0,1,8,8
+bayview_hunters_point_2212_16707,Bayview Hunters Point,Lower,General retail,0,2,13,13
+bayview_hunters_point_2212_16708,Bayview Hunters Point,Lower,General retail,1,2,21,21
+bayview_hunters_point_2212_16713,Bayview Hunters Point,Lower,General retail,2,4,5,5
+bayview_hunters_point_2213_16698,Bayview Hunters Point,Lower,General retail,0,0,2,2
+bayview_hunters_point_2213_16699,Bayview Hunters Point,Lower,General retail,0,0,2,2
+bayview_hunters_point_2213_16700,Bayview Hunters Point,Lower,General retail,0,0,2,2
+bayview_hunters_point_2213_16701,Bayview Hunters Point,Lower,General retail,0,1,4,4
+bayview_hunters_point_2213_16702,Bayview Hunters Point,Lower,General retail,0,1,7,7
+bayview_hunters_point_2213_16703,Bayview Hunters Point,Lower,General retail,1,1,9,9
+bayview_hunters_point_2213_16704,Bayview Hunters Point,Lower,General retail,2,1,9,9
+bayview_hunters_point_2213_16705,Bayview Hunters Point,Lower,General retail,5,1,9,9
+bayview_hunters_point_2213_16706,Bayview Hunters Point,Lower,General retail,5,2,10,10
+bayview_hunters_point_2213_16707,Bayview Hunters Point,Lower,General retail,3,2,11,11
+bayview_hunters_point_2214_16698,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2214_16699,Bayview Hunters Point,Lower,General retail,0,0,1,1
+bayview_hunters_point_2214_16700,Bayview Hunters Point,Lower,General retail,1,0,1,1
+bayview_hunters_point_2214_16702,Bayview Hunters Point,Lower,General retail,0,1,7,7
+bayview_hunters_point_2214_16703,Bayview Hunters Point,Lower,General retail,1,1,8,8
+bayview_hunters_point_2214_16704,Bayview Hunters Point,Lower,General retail,3,1,8,8
+bayview_hunters_point_2214_16705,Bayview Hunters Point,Lower,General retail,6,1,9,9
+bayview_hunters_point_2214_16706,Bayview Hunters Point,Lower,General retail,6,1,9,9
+bayview_hunters_point_2214_16707,Bayview Hunters Point,Lower,General retail,5,1,9,9
+bayview_hunters_point_2214_16708,Bayview Hunters Point,Lower,General retail,3,2,10,10
+bayview_hunters_point_2214_16713,Bayview Hunters Point,Lower,General retail,1,6,10,11
+bayview_hunters_point_2214_16714,Bayview Hunters Point,Lower,General retail,1,8,12,13
+bayview_hunters_point_2215_16697,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2215_16698,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2215_16699,Bayview Hunters Point,Lower,General retail,0,0,1,1
+bayview_hunters_point_2215_16700,Bayview Hunters Point,Lower,General retail,1,0,1,1
+bayview_hunters_point_2215_16702,Bayview Hunters Point,Lower,General retail,0,1,6,6
+bayview_hunters_point_2215_16703,Bayview Hunters Point,Lower,General retail,0,1,8,8
+bayview_hunters_point_2215_16704,Bayview Hunters Point,Lower,General retail,3,1,8,8
+bayview_hunters_point_2215_16705,Bayview Hunters Point,Lower,General retail,6,1,9,9
+bayview_hunters_point_2215_16706,Bayview Hunters Point,Lower,General retail,5,1,9,9
+bayview_hunters_point_2215_16707,Bayview Hunters Point,Lower,General retail,4,1,9,9
+bayview_hunters_point_2215_16708,Bayview Hunters Point,Lower,General retail,3,2,10,10
+bayview_hunters_point_2215_16709,Bayview Hunters Point,Lower,General retail,2,2,10,10
+bayview_hunters_point_2216_16698,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2216_16702,Bayview Hunters Point,Lower,General retail,0,1,6,6
+bayview_hunters_point_2216_16703,Bayview Hunters Point,Lower,General retail,0,1,7,7
+bayview_hunters_point_2216_16704,Bayview Hunters Point,Lower,General retail,0,1,8,8
+bayview_hunters_point_2216_16705,Bayview Hunters Point,Lower,General retail,0,1,8,8
+bayview_hunters_point_2216_16706,Bayview Hunters Point,Lower,General retail,0,2,10,10
+bayview_hunters_point_2216_16707,Bayview Hunters Point,Lower,General retail,1,2,10,10
+bayview_hunters_point_2216_16708,Bayview Hunters Point,Lower,General retail,2,2,10,10
+bayview_hunters_point_2217_16702,Bayview Hunters Point,Lower,General retail,0,1,2,2
+bayview_hunters_point_2217_16703,Bayview Hunters Point,Lower,General retail,0,1,5,5
+bayview_hunters_point_2217_16704,Bayview Hunters Point,Lower,General retail,0,1,7,7
+bayview_hunters_point_2217_16705,Bayview Hunters Point,Lower,General retail,0,2,8,8
+bayview_hunters_point_2217_16706,Bayview Hunters Point,Lower,General retail,0,2,9,9
+bayview_hunters_point_2217_16707,Bayview Hunters Point,Lower,General retail,0,2,6,6
+bayview_hunters_point_2218_16703,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2218_16704,Bayview Hunters Point,Lower,General retail,0,1,3,3
+bayview_hunters_point_2218_16705,Bayview Hunters Point,Lower,General retail,0,2,2,2
+bayview_hunters_point_2218_16706,Bayview Hunters Point,Lower,General retail,1,2,3,3
+bayview_hunters_point_2218_16707,Bayview Hunters Point,Lower,General retail,1,2,3,3
+bayview_hunters_point_2219_16703,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2219_16704,Bayview Hunters Point,Lower,General retail,0,1,1,1
+bayview_hunters_point_2219_16705,Bayview Hunters Point,Lower,General retail,0,2,2,2
+bayview_hunters_point_2220_16703,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2220_16704,Bayview Hunters Point,Lower,General retail,0,1,1,1
+bayview_hunters_point_2220_16706,Bayview Hunters Point,Lower,General retail,0,2,2,2
+bayview_hunters_point_2221_16702,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2221_16703,Bayview Hunters Point,Lower,General retail,0,0,0,0
+bayview_hunters_point_2221_16704,Bayview Hunters Point,Lower,General retail,0,0,0,0
+haight_ashbury_2192_16719,Haight Ashbury,Higher,General retail,11,47,87,90
+haight_ashbury_2192_16720,Haight Ashbury,Higher,General retail,33,49,87,90
+haight_ashbury_2192_16721,Haight Ashbury,Higher,General retail,40,50,88,91
+haight_ashbury_2192_16722,Haight Ashbury,Higher,General retail,28,49,87,90
+haight_ashbury_2193_16718,Haight Ashbury,Higher,General retail,5,36,59,61
+haight_ashbury_2193_16719,Haight Ashbury,Higher,General retail,10,47,84,87
+haight_ashbury_2193_16720,Haight Ashbury,Higher,General retail,56,49,87,90
+haight_ashbury_2193_16721,Haight Ashbury,Higher,General retail,65,48,86,89
+haight_ashbury_2193_16722,Haight Ashbury,Higher,General retail,59,49,87,90
+haight_ashbury_2194_16718,Haight Ashbury,Higher,General retail,3,43,78,81
+haight_ashbury_2194_16719,Haight Ashbury,Higher,General retail,5,49,86,89
+haight_ashbury_2194_16720,Haight Ashbury,Higher,General retail,72,48,85,88
+haight_ashbury_2194_16721,Haight Ashbury,Higher,General retail,78,48,85,88
+haight_ashbury_2194_16722,Haight Ashbury,Higher,General retail,73,50,98,101
+haight_ashbury_2195_16718,Haight Ashbury,Higher,General retail,0,30,58,60
+haight_ashbury_2195_16719,Haight Ashbury,Higher,General retail,2,47,84,87
+haight_ashbury_2195_16720,Haight Ashbury,Higher,General retail,36,50,92,95
+haight_ashbury_2195_16721,Haight Ashbury,Higher,General retail,53,50,97,100
+haight_ashbury_2195_16722,Haight Ashbury,Higher,General retail,49,49,100,103
+haight_ashbury_2196_16719,Haight Ashbury,Higher,General retail,0,50,106,109
+haight_ashbury_2196_16720,Haight Ashbury,Higher,General retail,0,50,93,96
+haight_ashbury_2196_16721,Haight Ashbury,Higher,General retail,30,50,106,110
+haight_ashbury_2196_16722,Haight Ashbury,Higher,General retail,14,43,101,105
+haight_ashbury_2197_16721,Haight Ashbury,Higher,General retail,6,47,124,128
+haight_ashbury_2197_16722,Haight Ashbury,Higher,General retail,10,44,106,110
+haight_ashbury_2198_16721,Haight Ashbury,Higher,General retail,6,37,114,117
+haight_ashbury_2198_16722,Haight Ashbury,Higher,General retail,12,39,112,115
+haight_ashbury_2198_16723,Haight Ashbury,Higher,General retail,21,24,72,73
+haight_ashbury_2199_16721,Haight Ashbury,Higher,General retail,13,31,88,89
+haight_ashbury_2199_16722,Haight Ashbury,Higher,General retail,19,32,92,94
+haight_ashbury_2199_16723,Haight Ashbury,Higher,General retail,21,34,94,96
+haight_ashbury_2200_16721,Haight Ashbury,Higher,General retail,16,29,76,79
+haight_ashbury_2200_16722,Haight Ashbury,Higher,General retail,14,37,95,97
+japantown_2196_16727,Japantown,Lower,General retail,5,12,46,50
+japantown_2196_16728,Japantown,Lower,General retail,5,26,71,76
+japantown_2197_16727,Japantown,Lower,General retail,5,29,79,84
+japantown_2197_16728,Japantown,Lower,General retail,5,31,77,82
+japantown_2198_16728,Japantown,Lower,General retail,18,34,85,90
+japantown_2199_16728,Japantown,Lower,General retail,59,35,91,96
+japantown_2200_16728,Japantown,Lower,General retail,58,37,108,113
+japantown_2200_16729,Japantown,Lower,General retail,56,39,113,118
+japantown_2201_16728,Japantown,Lower,General retail,40,51,142,147
+japantown_2201_16729,Japantown,Lower,General retail,37,48,132,137
+japantown_2202_16728,Japantown,Lower,General retail,13,52,128,134
+japantown_2202_16729,Japantown,Lower,General retail,14,54,151,157
+mission_2202_16712,Mission,Middle,General retail,7,44,110,114
+mission_2202_16713,Mission,Middle,General retail,12,54,130,136
+mission_2202_16714,Mission,Middle,General retail,15,65,140,145
+mission_2202_16715,Mission,Middle,General retail,16,69,134,140
+mission_2202_16716,Mission,Middle,General retail,19,65,133,138
+mission_2202_16717,Mission,Middle,General retail,20,67,148,153
+mission_2202_16718,Mission,Middle,General retail,18,59,130,133
+mission_2202_16719,Mission,Middle,General retail,19,63,140,144
+mission_2202_16720,Mission,Middle,General retail,21,49,120,125
+mission_2202_16721,Mission,Middle,General retail,18,61,144,149
+mission_2202_16722,Mission,Middle,General retail,15,56,139,142
+mission_2203_16712,Mission,Middle,General retail,10,52,120,125
+mission_2203_16713,Mission,Middle,General retail,34,63,144,150
+mission_2203_16714,Mission,Middle,General retail,50,70,151,158
+mission_2203_16715,Mission,Middle,General retail,46,72,142,148
+mission_2203_16716,Mission,Middle,General retail,53,73,147,153
+mission_2203_16717,Mission,Middle,General retail,55,78,149,155
+mission_2203_16718,Mission,Middle,General retail,50,68,138,142
+mission_2203_16719,Mission,Middle,General retail,38,68,152,156
+mission_2203_16720,Mission,Middle,General retail,34,58,127,131
+mission_2203_16721,Mission,Middle,General retail,21,69,154,158
+mission_2203_16722,Mission,Middle,General retail,19,59,141,145
+mission_2203_16723,Mission,Middle,General retail,16,56,140,143
+mission_2204_16712,Mission,Middle,General retail,19,53,119,124
+mission_2204_16713,Mission,Middle,General retail,54,66,143,148
+mission_2204_16714,Mission,Middle,General retail,71,68,147,154
+mission_2204_16715,Mission,Middle,General retail,67,70,153,160
+mission_2204_16716,Mission,Middle,General retail,63,79,158,164
+mission_2204_16717,Mission,Middle,General retail,57,79,162,168
+mission_2204_16718,Mission,Middle,General retail,57,76,157,161
+mission_2204_16719,Mission,Middle,General retail,41,71,157,161
+mission_2204_16720,Mission,Middle,General retail,35,51,120,123
+mission_2204_16721,Mission,Middle,General retail,27,69,162,165
+mission_2204_16722,Mission,Middle,General retail,22,44,111,113
+mission_2204_16723,Mission,Middle,General retail,22,54,134,137
+mission_2205_16712,Mission,Middle,General retail,18,42,101,106
+mission_2205_16713,Mission,Middle,General retail,52,52,120,125
+mission_2205_16714,Mission,Middle,General retail,66,60,130,135
+mission_2205_16715,Mission,Middle,General retail,57,72,149,156
+mission_2205_16716,Mission,Middle,General retail,25,74,159,165
+mission_2205_16717,Mission,Middle,General retail,26,75,171,175
+mission_2205_16718,Mission,Middle,General retail,32,63,144,147
+mission_2205_16719,Mission,Middle,General retail,26,57,125,128
+mission_2205_16720,Mission,Middle,General retail,22,50,122,125
+mission_2205_16721,Mission,Middle,General retail,18,55,124,126
+mission_2205_16722,Mission,Middle,General retail,17,51,124,126
+mission_2205_16723,Mission,Middle,General retail,12,58,135,137
+mission_2206_16712,Mission,Middle,General retail,2,30,75,79
+mission_2206_16713,Mission,Middle,General retail,31,35,87,92
+mission_2206_16714,Mission,Middle,General retail,22,47,110,115
+mission_2206_16715,Mission,Middle,General retail,17,63,134,139
+mission_2206_16716,Mission,Middle,General retail,1,64,140,143
+mission_2206_16717,Mission,Middle,General retail,10,63,154,157
+mission_2206_16718,Mission,Middle,General retail,11,48,106,108
+mission_2206_16719,Mission,Middle,General retail,14,50,117,119
+mission_2206_16721,Mission,Middle,General retail,12,61,141,143
+mission_2206_16722,Mission,Middle,General retail,17,56,130,132
+mission_2207_16712,Mission,Middle,General retail,3,24,58,61
+mission_2207_16713,Mission,Middle,General retail,16,28,71,75
+mission_2207_16714,Mission,Middle,General retail,15,35,84,89
+mission_2207_16715,Mission,Middle,General retail,11,48,106,109
+mission_2207_16716,Mission,Middle,General retail,2,47,116,117
+mission_2207_16717,Mission,Middle,General retail,10,42,90,91
+mission_2207_16718,Mission,Middle,General retail,10,47,104,106
+mission_2207_16719,Mission,Middle,General retail,21,43,103,104
+mission_2208_16712,Mission,Middle,General retail,4,9,39,40
+mission_2208_16713,Mission,Middle,General retail,8,20,51,54
+mission_2208_16714,Mission,Middle,General retail,11,25,65,66
+mission_2208_16715,Mission,Middle,General retail,2,18,63,64
+mission_2208_16716,Mission,Middle,General retail,1,11,42,43
+mission_2208_16717,Mission,Middle,General retail,6,21,54,54
+mission_2208_16718,Mission,Middle,General retail,12,29,59,59
+mission_2208_16719,Mission,Middle,General retail,15,42,87,87
+mission_2208_16720,Mission,Middle,General retail,18,47,92,92
+mission_2209_16712,Mission,Middle,General retail,5,4,23,24
+mission_2209_16713,Mission,Middle,General retail,3,6,28,29
+mission_2209_16714,Mission,Middle,General retail,3,5,27,28
+mission_2209_16715,Mission,Middle,General retail,3,13,45,46
+mission_2209_16716,Mission,Middle,General retail,0,5,13,13
+mission_2209_16718,Mission,Middle,General retail,6,36,69,69
+mission_2209_16719,Mission,Middle,General retail,14,48,88,88
+mission_2210_16713,Mission,Middle,General retail,2,5,17,18
+mission_2210_16714,Mission,Middle,General retail,2,7,27,28
+mission_bay_2210_16719,Mission Bay,Higher,General retail,15,41,75,75
+mission_bay_2210_16720,Mission Bay,Higher,General retail,32,44,82,82
+mission_bay_2210_16721,Mission Bay,Higher,General retail,40,51,100,100
+mission_bay_2210_16722,Mission Bay,Higher,General retail,38,51,91,91
+mission_bay_2211_16719,Mission Bay,Higher,General retail,9,34,66,66
+mission_bay_2211_16720,Mission Bay,Higher,General retail,25,41,75,75
+mission_bay_2211_16722,Mission Bay,Higher,General retail,12,22,41,41
+mission_bay_2211_16723,Mission Bay,Higher,General retail,16,43,84,84
+mission_bay_2211_16724,Mission Bay,Higher,General retail,17,42,83,83
+mission_bay_2212_16720,Mission Bay,Higher,General retail,6,33,61,61
+mission_bay_2212_16722,Mission Bay,Higher,General retail,1,26,48,48
+mission_bay_2212_16723,Mission Bay,Higher,General retail,0,11,19,19
+mission_bay_2213_16719,Mission Bay,Higher,General retail,8,26,39,39
+mission_bay_2213_16722,Mission Bay,Higher,General retail,2,21,36,36
+mission_bay_2213_16723,Mission Bay,Higher,General retail,2,9,13,13
+mission_bay_2213_16724,Mission Bay,Higher,General retail,6,17,26,26
+mission_bay_2213_16725,Mission Bay,Higher,General retail,7,20,32,32
+mission_bay_2214_16721,Mission Bay,Higher,General retail,2,8,11,11
+mission_bay_2214_16722,Mission Bay,Higher,General retail,3,7,12,12
+mission_bay_2214_16723,Mission Bay,Higher,General retail,2,8,13,13
+mission_bay_2214_16724,Mission Bay,Higher,General retail,5,9,14,14
+mission_bay_2214_16725,Mission Bay,Higher,General retail,7,13,19,19
+mission_bay_2214_16726,Mission Bay,Higher,General retail,8,10,16,16
+mission_bay_2215_16722,Mission Bay,Higher,General retail,3,6,9,9
+mission_bay_2215_16723,Mission Bay,Higher,General retail,2,6,9,9
+mission_bay_2215_16724,Mission Bay,Higher,General retail,4,9,14,14
+mission_bay_2215_16726,Mission Bay,Higher,General retail,5,10,15,15
+sunset_parkside_2172_16717,Sunset/Parkside,Middle,General retail,5,1,10,11
+sunset_parkside_2172_16718,Sunset/Parkside,Middle,General retail,3,1,9,10
+sunset_parkside_2173_16708,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2173_16709,Sunset/Parkside,Middle,General retail,1,2,4,4
+sunset_parkside_2173_16710,Sunset/Parkside,Middle,General retail,1,1,1,1
+sunset_parkside_2173_16711,Sunset/Parkside,Middle,General retail,0,1,1,1
+sunset_parkside_2173_16712,Sunset/Parkside,Middle,General retail,0,1,1,1
+sunset_parkside_2173_16713,Sunset/Parkside,Middle,General retail,0,0,0,0
+sunset_parkside_2173_16714,Sunset/Parkside,Middle,General retail,0,1,4,4
+sunset_parkside_2173_16715,Sunset/Parkside,Middle,General retail,0,1,8,8
+sunset_parkside_2173_16716,Sunset/Parkside,Middle,General retail,2,1,10,11
+sunset_parkside_2173_16717,Sunset/Parkside,Middle,General retail,7,1,10,11
+sunset_parkside_2173_16718,Sunset/Parkside,Middle,General retail,5,1,10,11
+sunset_parkside_2174_16706,Sunset/Parkside,Middle,General retail,2,2,4,4
+sunset_parkside_2174_16707,Sunset/Parkside,Middle,General retail,2,2,6,6
+sunset_parkside_2174_16708,Sunset/Parkside,Middle,General retail,1,2,5,5
+sunset_parkside_2174_16709,Sunset/Parkside,Middle,General retail,1,2,5,5
+sunset_parkside_2174_16710,Sunset/Parkside,Middle,General retail,1,2,4,4
+sunset_parkside_2174_16711,Sunset/Parkside,Middle,General retail,0,1,4,4
+sunset_parkside_2174_16712,Sunset/Parkside,Middle,General retail,0,2,4,4
+sunset_parkside_2174_16713,Sunset/Parkside,Middle,General retail,0,2,6,6
+sunset_parkside_2174_16714,Sunset/Parkside,Middle,General retail,0,2,10,10
+sunset_parkside_2174_16715,Sunset/Parkside,Middle,General retail,1,2,11,12
+sunset_parkside_2174_16716,Sunset/Parkside,Middle,General retail,5,1,10,11
+sunset_parkside_2174_16717,Sunset/Parkside,Middle,General retail,9,1,11,12
+sunset_parkside_2174_16718,Sunset/Parkside,Middle,General retail,9,1,11,12
+sunset_parkside_2174_16719,Sunset/Parkside,Middle,General retail,5,1,11,12
+sunset_parkside_2175_16706,Sunset/Parkside,Middle,General retail,2,3,8,8
+sunset_parkside_2175_16707,Sunset/Parkside,Middle,General retail,2,2,7,7
+sunset_parkside_2175_16708,Sunset/Parkside,Middle,General retail,3,2,5,5
+sunset_parkside_2175_16709,Sunset/Parkside,Middle,General retail,3,2,5,5
+sunset_parkside_2175_16710,Sunset/Parkside,Middle,General retail,0,1,5,5
+sunset_parkside_2175_16711,Sunset/Parkside,Middle,General retail,0,2,6,6
+sunset_parkside_2175_16712,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2175_16713,Sunset/Parkside,Middle,General retail,1,1,5,5
+sunset_parkside_2175_16714,Sunset/Parkside,Middle,General retail,1,2,9,10
+sunset_parkside_2175_16715,Sunset/Parkside,Middle,General retail,1,2,12,13
+sunset_parkside_2175_16716,Sunset/Parkside,Middle,General retail,3,2,13,14
+sunset_parkside_2175_16717,Sunset/Parkside,Middle,General retail,7,1,13,14
+sunset_parkside_2175_16718,Sunset/Parkside,Middle,General retail,5,1,12,13
+sunset_parkside_2175_16719,Sunset/Parkside,Middle,General retail,2,1,11,12
+sunset_parkside_2176_16705,Sunset/Parkside,Middle,General retail,0,4,12,12
+sunset_parkside_2176_16706,Sunset/Parkside,Middle,General retail,2,3,8,8
+sunset_parkside_2176_16707,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2176_16708,Sunset/Parkside,Middle,General retail,3,2,7,7
+sunset_parkside_2176_16709,Sunset/Parkside,Middle,General retail,2,2,7,7
+sunset_parkside_2176_16710,Sunset/Parkside,Middle,General retail,2,1,6,6
+sunset_parkside_2176_16711,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2176_16712,Sunset/Parkside,Middle,General retail,1,1,5,5
+sunset_parkside_2176_16713,Sunset/Parkside,Middle,General retail,2,2,4,4
+sunset_parkside_2176_16714,Sunset/Parkside,Middle,General retail,2,2,7,8
+sunset_parkside_2176_16715,Sunset/Parkside,Middle,General retail,2,2,11,12
+sunset_parkside_2176_16716,Sunset/Parkside,Middle,General retail,2,2,15,16
+sunset_parkside_2176_16717,Sunset/Parkside,Middle,General retail,5,2,15,16
+sunset_parkside_2176_16718,Sunset/Parkside,Middle,General retail,3,2,14,15
+sunset_parkside_2176_16719,Sunset/Parkside,Middle,General retail,3,1,12,13
+sunset_parkside_2177_16703,Sunset/Parkside,Middle,General retail,0,3,6,6
+sunset_parkside_2177_16704,Sunset/Parkside,Middle,General retail,0,3,7,7
+sunset_parkside_2177_16705,Sunset/Parkside,Middle,General retail,0,4,9,9
+sunset_parkside_2177_16706,Sunset/Parkside,Middle,General retail,1,2,4,4
+sunset_parkside_2177_16707,Sunset/Parkside,Middle,General retail,1,4,11,11
+sunset_parkside_2177_16708,Sunset/Parkside,Middle,General retail,3,4,9,9
+sunset_parkside_2177_16709,Sunset/Parkside,Middle,General retail,2,4,11,11
+sunset_parkside_2177_16710,Sunset/Parkside,Middle,General retail,2,1,7,7
+sunset_parkside_2177_16711,Sunset/Parkside,Middle,General retail,0,1,6,6
+sunset_parkside_2177_16713,Sunset/Parkside,Middle,General retail,2,2,5,5
+sunset_parkside_2177_16714,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2177_16715,Sunset/Parkside,Middle,General retail,1,2,10,11
+sunset_parkside_2177_16716,Sunset/Parkside,Middle,General retail,1,2,14,15
+sunset_parkside_2177_16717,Sunset/Parkside,Middle,General retail,2,2,16,17
+sunset_parkside_2177_16718,Sunset/Parkside,Middle,General retail,3,1,15,16
+sunset_parkside_2177_16719,Sunset/Parkside,Middle,General retail,2,1,10,11
+sunset_parkside_2178_16703,Sunset/Parkside,Middle,General retail,1,3,7,7
+sunset_parkside_2178_16704,Sunset/Parkside,Middle,General retail,6,3,7,7
+sunset_parkside_2178_16705,Sunset/Parkside,Middle,General retail,6,3,8,8
+sunset_parkside_2178_16706,Sunset/Parkside,Middle,General retail,2,4,12,12
+sunset_parkside_2178_16707,Sunset/Parkside,Middle,General retail,2,5,13,13
+sunset_parkside_2178_16708,Sunset/Parkside,Middle,General retail,1,5,14,15
+sunset_parkside_2178_16709,Sunset/Parkside,Middle,General retail,1,4,14,15
+sunset_parkside_2178_16710,Sunset/Parkside,Middle,General retail,0,3,9,10
+sunset_parkside_2178_16711,Sunset/Parkside,Middle,General retail,0,3,7,7
+sunset_parkside_2178_16712,Sunset/Parkside,Middle,General retail,0,2,4,4
+sunset_parkside_2178_16713,Sunset/Parkside,Middle,General retail,1,2,3,3
+sunset_parkside_2178_16714,Sunset/Parkside,Middle,General retail,2,2,10,10
+sunset_parkside_2178_16715,Sunset/Parkside,Middle,General retail,1,2,10,10
+sunset_parkside_2178_16716,Sunset/Parkside,Middle,General retail,1,3,12,13
+sunset_parkside_2178_16717,Sunset/Parkside,Middle,General retail,4,3,17,18
+sunset_parkside_2178_16718,Sunset/Parkside,Middle,General retail,3,1,11,12
+sunset_parkside_2178_16719,Sunset/Parkside,Middle,General retail,1,0,7,8
+sunset_parkside_2179_16703,Sunset/Parkside,Middle,General retail,3,3,7,7
+sunset_parkside_2179_16704,Sunset/Parkside,Middle,General retail,6,3,7,7
+sunset_parkside_2179_16705,Sunset/Parkside,Middle,General retail,6,3,8,8
+sunset_parkside_2179_16706,Sunset/Parkside,Middle,General retail,7,3,8,8
+sunset_parkside_2179_16707,Sunset/Parkside,Middle,General retail,1,6,14,14
+sunset_parkside_2179_16708,Sunset/Parkside,Middle,General retail,2,3,13,14
+sunset_parkside_2179_16709,Sunset/Parkside,Middle,General retail,1,3,14,15
+sunset_parkside_2179_16710,Sunset/Parkside,Middle,General retail,1,4,12,13
+sunset_parkside_2179_16711,Sunset/Parkside,Middle,General retail,0,4,7,7
+sunset_parkside_2179_16712,Sunset/Parkside,Middle,General retail,0,4,7,7
+sunset_parkside_2179_16713,Sunset/Parkside,Middle,General retail,1,2,6,6
+sunset_parkside_2179_16714,Sunset/Parkside,Middle,General retail,1,2,10,10
+sunset_parkside_2179_16715,Sunset/Parkside,Middle,General retail,1,2,12,12
+sunset_parkside_2179_16716,Sunset/Parkside,Middle,General retail,2,3,11,11
+sunset_parkside_2179_16717,Sunset/Parkside,Middle,General retail,3,4,20,21
+sunset_parkside_2179_16718,Sunset/Parkside,Middle,General retail,4,4,24,24
+sunset_parkside_2179_16719,Sunset/Parkside,Middle,General retail,0,3,16,17
+sunset_parkside_2180_16703,Sunset/Parkside,Middle,General retail,1,4,8,8
+sunset_parkside_2180_16704,Sunset/Parkside,Middle,General retail,5,3,8,8
+sunset_parkside_2180_16705,Sunset/Parkside,Middle,General retail,6,3,7,7
+sunset_parkside_2180_16706,Sunset/Parkside,Middle,General retail,5,3,7,7
+sunset_parkside_2180_16707,Sunset/Parkside,Middle,General retail,1,6,17,18
+sunset_parkside_2180_16708,Sunset/Parkside,Middle,General retail,6,3,14,15
+sunset_parkside_2180_16709,Sunset/Parkside,Middle,General retail,6,3,15,16
+sunset_parkside_2180_16710,Sunset/Parkside,Middle,General retail,4,3,11,12
+sunset_parkside_2180_16711,Sunset/Parkside,Middle,General retail,0,4,11,12
+sunset_parkside_2180_16712,Sunset/Parkside,Middle,General retail,0,4,10,11
+sunset_parkside_2180_16713,Sunset/Parkside,Middle,General retail,1,3,8,8
+sunset_parkside_2180_16714,Sunset/Parkside,Middle,General retail,1,2,11,11
+sunset_parkside_2180_16715,Sunset/Parkside,Middle,General retail,2,3,14,14
+sunset_parkside_2180_16716,Sunset/Parkside,Middle,General retail,5,4,19,19
+sunset_parkside_2180_16717,Sunset/Parkside,Middle,General retail,5,4,23,23
+sunset_parkside_2180_16718,Sunset/Parkside,Middle,General retail,7,4,25,25
+sunset_parkside_2180_16719,Sunset/Parkside,Middle,General retail,2,3,22,22
+sunset_parkside_2181_16704,Sunset/Parkside,Middle,General retail,0,4,9,9
+sunset_parkside_2181_16705,Sunset/Parkside,Middle,General retail,2,3,8,8
+sunset_parkside_2181_16706,Sunset/Parkside,Middle,General retail,0,3,7,7
+sunset_parkside_2181_16707,Sunset/Parkside,Middle,General retail,0,4,8,8
+sunset_parkside_2181_16708,Sunset/Parkside,Middle,General retail,9,3,13,14
+sunset_parkside_2181_16709,Sunset/Parkside,Middle,General retail,10,3,14,15
+sunset_parkside_2181_16710,Sunset/Parkside,Middle,General retail,9,3,12,13
+sunset_parkside_2181_16711,Sunset/Parkside,Middle,General retail,0,3,13,14
+sunset_parkside_2181_16712,Sunset/Parkside,Middle,General retail,0,4,14,15
+sunset_parkside_2181_16713,Sunset/Parkside,Middle,General retail,1,1,8,8
+sunset_parkside_2181_16714,Sunset/Parkside,Middle,General retail,2,3,10,10
+sunset_parkside_2181_16715,Sunset/Parkside,Middle,General retail,3,4,19,19
+sunset_parkside_2181_16716,Sunset/Parkside,Middle,General retail,3,4,23,23
+sunset_parkside_2181_16717,Sunset/Parkside,Middle,General retail,10,4,26,26
+sunset_parkside_2181_16718,Sunset/Parkside,Middle,General retail,11,4,24,24
+sunset_parkside_2181_16719,Sunset/Parkside,Middle,General retail,9,4,24,24
+sunset_parkside_2182_16704,Sunset/Parkside,Middle,General retail,0,5,22,22
+sunset_parkside_2182_16705,Sunset/Parkside,Middle,General retail,0,5,14,14
+sunset_parkside_2182_16706,Sunset/Parkside,Middle,General retail,0,4,11,11
+sunset_parkside_2182_16707,Sunset/Parkside,Middle,General retail,0,3,12,13
+sunset_parkside_2182_16708,Sunset/Parkside,Middle,General retail,9,3,14,15
+sunset_parkside_2182_16709,Sunset/Parkside,Middle,General retail,10,3,15,16
+sunset_parkside_2182_16710,Sunset/Parkside,Middle,General retail,9,3,16,17
+sunset_parkside_2182_16711,Sunset/Parkside,Middle,General retail,0,3,15,16
+sunset_parkside_2182_16712,Sunset/Parkside,Middle,General retail,0,3,15,16
+sunset_parkside_2182_16713,Sunset/Parkside,Middle,General retail,2,1,11,12
+sunset_parkside_2182_16714,Sunset/Parkside,Middle,General retail,2,2,14,14
+sunset_parkside_2182_16715,Sunset/Parkside,Middle,General retail,4,4,21,21
+sunset_parkside_2182_16716,Sunset/Parkside,Middle,General retail,2,4,26,26
+sunset_parkside_2182_16717,Sunset/Parkside,Middle,General retail,12,4,27,27
+sunset_parkside_2182_16718,Sunset/Parkside,Middle,General retail,16,5,28,28
+sunset_parkside_2182_16719,Sunset/Parkside,Middle,General retail,15,4,23,23
+sunset_parkside_2183_16704,Sunset/Parkside,Middle,General retail,11,4,21,21
+sunset_parkside_2183_16705,Sunset/Parkside,Middle,General retail,0,5,26,26
+sunset_parkside_2183_16706,Sunset/Parkside,Middle,General retail,0,5,20,20
+sunset_parkside_2183_16707,Sunset/Parkside,Middle,General retail,0,3,13,14
+sunset_parkside_2183_16708,Sunset/Parkside,Middle,General retail,5,3,14,15
+sunset_parkside_2183_16709,Sunset/Parkside,Middle,General retail,7,3,16,17
+sunset_parkside_2183_16710,Sunset/Parkside,Middle,General retail,6,3,17,18
+sunset_parkside_2183_16711,Sunset/Parkside,Middle,General retail,1,3,17,18
+sunset_parkside_2183_16712,Sunset/Parkside,Middle,General retail,1,1,13,14
+sunset_parkside_2183_16713,Sunset/Parkside,Middle,General retail,3,0,7,7
+sunset_parkside_2183_16714,Sunset/Parkside,Middle,General retail,3,2,9,9
+sunset_parkside_2183_16715,Sunset/Parkside,Middle,General retail,3,3,23,23
+sunset_parkside_2183_16716,Sunset/Parkside,Middle,General retail,1,4,25,25
+sunset_parkside_2183_16717,Sunset/Parkside,Middle,General retail,8,6,29,29
+sunset_parkside_2183_16718,Sunset/Parkside,Middle,General retail,16,7,33,33
+sunset_parkside_2183_16719,Sunset/Parkside,Middle,General retail,14,7,26,26
+sunset_parkside_2184_16704,Sunset/Parkside,Middle,General retail,19,2,21,21
+sunset_parkside_2184_16705,Sunset/Parkside,Middle,General retail,3,5,28,28
+sunset_parkside_2184_16707,Sunset/Parkside,Middle,General retail,0,4,31,32
+sunset_parkside_2184_16708,Sunset/Parkside,Middle,General retail,3,6,36,37
+sunset_parkside_2184_16709,Sunset/Parkside,Middle,General retail,4,6,20,21
+sunset_parkside_2184_16710,Sunset/Parkside,Middle,General retail,3,3,16,17
+sunset_parkside_2184_16711,Sunset/Parkside,Middle,General retail,1,2,16,17
+sunset_parkside_2184_16712,Sunset/Parkside,Middle,General retail,1,0,10,10
+sunset_parkside_2184_16713,Sunset/Parkside,Middle,General retail,2,0,6,6
+sunset_parkside_2184_16714,Sunset/Parkside,Middle,General retail,2,0,8,8
+sunset_parkside_2184_16715,Sunset/Parkside,Middle,General retail,1,2,15,15
+sunset_parkside_2184_16716,Sunset/Parkside,Middle,General retail,0,3,23,23
+sunset_parkside_2184_16717,Sunset/Parkside,Middle,General retail,7,7,30,30
+sunset_parkside_2184_16718,Sunset/Parkside,Middle,General retail,10,10,36,37
+sunset_parkside_2184_16719,Sunset/Parkside,Middle,General retail,10,12,33,33
