@@ -3,6 +3,22 @@
 Team Members: Bushra Noor, Ash Gupta, Tara Chou, Prabhav Pagadala
 CYPLAN 101 Track B project.
 
+## [View the project website](https://tarachou.github.io/cyplan-101-project/)
+
+The website presents the question, methods, results, and all three interactive maps.
+
+| Where to look | What is there |
+|---|---|
+| [`analysis.ipynb`](analysis.ipynb) | Data cleaning and the full analysis, in order |
+| [`src/`](src/) | Script and map template for the walking-access explorer |
+| [`data/raw/`](data/raw/) | Saved source snapshots |
+| [`data/processed/`](data/processed/) | Cleaned data and routing results |
+| [`outputs/figures/`](outputs/figures/) | Charts and static maps |
+| [`outputs/maps/`](outputs/maps/) | Interactive HTML maps |
+| [`outputs/tables/`](outputs/tables/) | Summary tables and cleaning logs |
+| [`index.html`](index.html) | The website |
+| [`requirements.txt`](requirements.txt) | Python packages |
+
 This project compares walking access to destinations and their recorded opening hours across six San Francisco neighborhoods: two from each of three relative income groups.
 
 The notebook contains the original midterm analysis followed by the final walking-accessibility analysis. The final analysis uses residential origins, an OpenStreetMap pedestrian network, and recorded opening schedules to estimate reachable destinations throughout the day.
@@ -256,7 +272,7 @@ The source snapshots have different dates, and the evaluated schedules are not o
 
 ## Presentation walking-access explorer
 
-Run `python walking_access_report.py` from the project with the existing
+Run `python src/walking_access_report.py` from the project with the existing
 dependencies installed. Open
 [`outputs/maps/walking_access_explorer.html`](outputs/maps/walking_access_explorer.html)
 in a browser. The map runs locally without map tiles or a network connection.

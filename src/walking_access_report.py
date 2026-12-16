@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 from matplotlib import pyplot as plt
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data/processed/presentation_walking"
 OUTPUT = ROOT / "outputs"
 NEARBY_METERS = 400
@@ -185,7 +185,7 @@ def make_map(data, origins, summary, nearby, path):
         "slots": slots[["analysis_day", "time_label"]].values.tolist(),
         "categories": CATEGORIES, "labels": [*LABELS, f"Mapped within {NEARBY_METERS} m"],
     }
-    template = (ROOT / "walking_access_map.html").read_text()
+    template = (ROOT / "src/walking_access_map.html").read_text()
     embedded = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", "\\u003c")
     path.write_text(template.replace("{{map_data}}", embedded))
 
