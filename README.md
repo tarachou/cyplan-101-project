@@ -1,7 +1,9 @@
 # San Francisco Walking Accessibility by Neighborhood Income
 
 Team Members: Bushra Noor, Ash Gupta, Tara Chou, Prabhav Pagadala
-CYPLAN 101 Track B project.
+CYPLAN 101 · Group 6 · Track B
+
+Project title: **Walking Access, Neighborhood Income, and the Time of Day**
 
 ## [View the project website](https://tarachou.github.io/cyplan-101-project/)
 
@@ -9,7 +11,7 @@ The website presents the question, methods, results, and all three interactive m
 
 | Where to look | What is there |
 |---|---|
-| [`analysis.ipynb`](analysis.ipynb) | Data cleaning and the full analysis, in order |
+| [`main.ipynb`](main.ipynb) | Data cleaning and the full analysis, in order |
 | [`src/`](src/) | Script and map template for the walking-access explorer |
 | [`data/raw/`](data/raw/) | Saved source snapshots |
 | [`data/processed/`](data/processed/) | Cleaned data and routing results |
@@ -44,7 +46,7 @@ If the environment already exists, activate it:
 source .venv-final/bin/activate
 ```
 
-Open `analysis.ipynb` in VS Code and select `.venv-final/bin/python` as the notebook kernel. Terminal activation and notebook kernel selection are separate steps.
+Open `main.ipynb` in VS Code and select `.venv-final/bin/python` as the notebook kernel. Terminal activation and notebook kernel selection are separate steps.
 
 Run the notebook with the project folder as the working directory. Paths are relative to that folder. Cells depend on earlier cells and should be run in order.
 
