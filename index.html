@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walking Access, Neighborhood Income, and the Time of Day</title>
+<meta name="description" content="Walking access to everyday destinations across six San Francisco neighborhoods. CYPLAN 101, Group 6.">
+<style>
+:root { color-scheme: light; --ink:#172a33; --muted:#46616a; --accent:#006a67; --line:#d5e0e2; --wash:#f4f7f7 }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin:0; font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:#fff }
+header { background:var(--wash); border-bottom:1px solid var(--line); padding:56px 22px 40px }
+.wrap, main section { max-width:980px; margin:0 auto }
+main { padding:0 22px }
+h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.1; letter-spacing:-.03em; margin:0 0 12px }
+h2 { font-size:1.75rem; line-height:1.2; margin:0 0 14px; letter-spacing:-.02em }
+h3 { font-size:1.2rem; margin:30px 0 6px }
+section { padding:48px 0 8px; scroll-margin-top:52px }
+.sub { font-size:1.2rem; color:var(--muted); margin:0 0 14px }
+.byline { color:var(--muted); font-size:.95rem; margin:0 }
+nav { position:sticky; top:0; z-index:2000; background:#fff; border-bottom:1px solid var(--line); overflow-x:auto; white-space:nowrap }
+nav div { max-width:980px; margin:0 auto; padding:10px 22px }
+nav a { margin-right:20px; font-size:.95rem; text-decoration:none }
+a { color:var(--accent) }
+.takeaway { border-left:4px solid var(--accent); background:var(--wash); padding:14px 20px; margin:22px 0 }
+figure { margin:22px 0 34px }
+figure img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:8px }
+figure img.map { max-width:700px; margin:0 auto }
+figcaption { font-size:.9rem; color:var(--muted); margin-top:8px }
+iframe { width:100%; height:640px; border:1px solid var(--line); border-radius:8px; background:var(--wash) }
+.table { overflow-x:auto }
+table { border-collapse:collapse; width:100%; font-size:.93rem; margin:14px 0 }
+th, td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:right; vertical-align:top }
+th:first-child, td:first-child { text-align:left }
+table.text td, table.text th { text-align:left }
+code { background:var(--wash); padding:1px 5px; border-radius:4px; font-size:.9em }
+pre { background:var(--wash); padding:14px; border-radius:8px; overflow-x:auto }
+footer { border-top:1px solid var(--line); margin-top:56px; padding:28px 22px 48px; color:var(--muted); font-size:.9rem }
+@media (max-width:640px) { body { font-size:16px } iframe { height:520px } }
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<h1>Walking Access, Neighborhood Income, and the Time of Day</h1>
+<p class="sub">Measuring everyday accessibility across six San Francisco neighborhoods</p>
+<p class="byline">CYPLAN 101 · Track B Final Project · Group 6: Ash Gupta, Bushra Noor, Prabhav Pagadala, Tara Chou</p>
+<p class="byline"><a href="https://github.com/tarachou/cyplan-101-project">Code and data on GitHub</a></p>
+</div></header>
+
+<nav aria-label="Sections"><div>
+<a href="#question">Question</a><a href="#maps">Interactive maps</a><a href="#data">Data</a><a href="#methods">Methods</a><a href="#results">Results</a><a href="#limits">Limitations</a><a href="#reproduce">Reproduce</a>
+</div></nav>
+
+<main>
+
+<section id="question">
+<h2>Does living near businesses mean having access to them?</h2>
+<p>Grocery stores, pharmacies, restaurants, and shops provide services that residents depend on. But the presence of businesses in a neighborhood does not necessarily mean residents can conveniently reach them. Street connectivity, where homes are, and business opening hours all shape practical access.</p>
+<p><strong>Research question:</strong> How does access to everyday destinations within a 15-minute walk vary across neighborhoods representing different income levels, and how does that access change throughout the day?</p>
+<div class="takeaway">
+<p><strong>What we found.</strong> Access depends not only on where businesses exist, but on whether residents can reach them on foot and whether those businesses are recorded as open. In our six cases, income group did not predict access: at Wednesday noon the typical starting point in lower-income Japantown and in higher-income Haight Ashbury could each reach 119 destinations recorded open, while the other lower-income case, Bayview Hunters Point, could reach 6.</p>
+</div>
+<p>We study two neighborhoods from each of three relative income groups, and four destination categories: grocery/convenience, pharmacy/health, food/drink, and general retail. Our intended audience is urban planners, transportation policymakers, and community organizations interested in equitable access to everyday services.</p>
+<figure>
+<img class="map" src="outputs/figures/selected_neighborhoods_income_groups.png" alt="Map of San Francisco highlighting the six study neighborhoods: Bayview Hunters Point and Japantown (lower income), Mission and Sunset/Parkside (middle), Haight Ashbury and Mission Bay (higher)." loading="lazy">
+<figcaption>The six study neighborhoods. Source: ACS 2020–2024, U.S. Census TIGER/Line, SF Analysis Neighborhoods.</figcaption>
+</figure>
+</section>
+
+<section id="maps">
+<h2>Explore the interactive maps</h2>
+
+<h3>Walking access through time (animated)</h3>
+<p>Choose a day, then press play or drag the time slider to watch recorded-open access change at each residential starting point. <a href="outputs/maps/final_walking_access_through_time.html" target="_blank" rel="noopener">Open full screen</a></p>
+<iframe src="outputs/maps/final_walking_access_through_time.html" title="Animated map of walking access through time" loading="lazy"></iframe>
+
+<h3>Neighborhood comparison at noon</h3>
+<p>Switch between Wednesday and Saturday and click a neighborhood for details. <a href="outputs/maps/final_walking_neighborhood_noon.html" target="_blank" rel="noopener">Open full screen</a></p>
+<iframe src="outputs/maps/final_walking_neighborhood_noon.html" title="Interactive map comparing neighborhoods at noon" loading="lazy"></iframe>
+
+<h3>Walking access explorer</h3>
+<p>Filter by day, departure time, destination category, and opening-hours assumption. <a href="outputs/maps/walking_access_explorer.html" target="_blank" rel="noopener">Open full screen</a></p>
+<iframe src="outputs/maps/walking_access_explorer.html" title="Walking access explorer" loading="lazy" style="height:820px"></iframe>
+</section>
+
+<section id="data">
+<h2>Data and cleaning</h2>
+<p>We combine four primary sources, plus San Francisco's 41 Analysis Neighborhood boundaries.</p>
+<div class="table"><table class="text">
+<tr><th>Source</th><th>What we use</th></tr>
+<tr><td><a href="https://api.census.gov/data/2024/acs/acs5">American Community Survey, 2020–2024</a></td><td>Census tract household and median-income estimates, with margins of error</td></tr>
+<tr><td><a href="https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_06_tract.zip">U.S. Census TIGER/Line</a></td><td>2024 census tract boundaries</td></tr>
+<tr><td><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (via OSMnx)</td><td>Business locations, categories, opening hours, pedestrian network</td></tr>
+<tr><td><a href="https://data.sf.gov/resource/c5ge-t6pj.json">San Francisco Planning</a></td><td>Residential land-use records and locations</td></tr>
+</table></div>
+
+<h3>Destinations</h3>
+<p>We began with 8,574 candidate records and documented every exclusion.</p>
+<div class="table"><table>
+<tr><th>Cleaning step</th><th>Records</th></tr>
+<tr><td>Excluded as vacant, disused, or restricted access</td><td>145</td></tr>
+<tr><td>Held for unresolved status</td><td>16</td></tr>
+<tr><td>Excluded as outside our categories or shopping-center aggregates</td><td>1,478</td></tr>
+<tr><td>Held for unresolved category decisions</td><td>166</td></tr>
+<tr><td>Held for unresolved duplicate relationships</td><td>31</td></tr>
+<tr><td>Redundant representations merged</td><td>10</td></tr>
+<tr><td><strong>Retained destinations</strong></td><td><strong>6,728</strong></td></tr>
+</table></div>
+<p>Potential duplicates were reviewed using normalized names and a 25-meter threshold, keeping original identifiers. Of the retained destinations, 2,830 had schedules we could evaluate, 3,853 had no hours listed, and 45 had comments needing further review. Seven schedules received documented syntax corrections. Businesses with missing or ambiguous hours were kept, so that "unreachable" and "availability unknown" stay distinct.</p>
+
+<h3>Residential starting points</h3>
+<p>Of 153,765 source records, 139,533 had positive residential-use counts and usable coordinates, and 37,405 of those fell within our six neighborhoods. A 250-meter grid reduced these to 446 representative starting points. 443 could be connected to the pedestrian network, and 6,677 destinations entered routing (51 unresolved). Unresolved points are reported separately, not treated as zero access.</p>
+
+<h3>Dark data: what we cannot see</h3>
+<ul>
+<li><strong>Known missing data:</strong> 3,853 destinations lack opening hours, potentially understating actual access.</li>
+<li><strong>Unknown missing data:</strong> businesses and paths absent from OpenStreetMap go undetected.</li>
+<li><strong>Selection effects:</strong> the six neighborhoods are purposively chosen cases, not a representative sample.</li>
+<li><strong>Self-selection:</strong> OpenStreetMap relies on volunteers, so completeness may vary by area.</li>
+<li><strong>Missing relevant information:</strong> affordability, service quality, sidewalk accessibility, safety, and individual mobility needs are not captured.</li>
+</ul>
+<p>Our estimates therefore describe access to <em>mapped</em> destinations, not every service residents can actually use.</p>
+</section>
+
+<section id="methods">
+<h2>Methods</h2>
+<p>All analysis was done in Python (pandas, GeoPandas, OSMnx, NetworkX, NumPy, SciPy, Matplotlib, Folium). Distances and areas use EPSG:26910 (NAD83 / UTM Zone 10N), which is measured in meters.</p>
+<ol>
+<li><strong>Income groups.</strong> We joined ACS estimates to tracts by GEOID and overlaid tracts on neighborhoods (630 intersections), renormalizing household allocations over the neighborhood-covered part of each tract. A household-weighted average of tract median incomes classifies all 41 neighborhoods into thirds. We picked two near each group's median with at least 1,000 estimated households. This is a relative indicator, not an official neighborhood median.</li>
+<li><strong>Starting points.</strong> One reported residential location represents each occupied 250-meter grid cell, so origins are spread across a neighborhood instead of placed at its center.</li>
+<li><strong>Pedestrian network.</strong> An OpenStreetMap walking network with 54,508 nodes and 160,350 directed edges. Homes and businesses attach to nearby edges, with modeled approach links where needed.</li>
+<li><strong>Reachability.</strong> NetworkX single-source Dijkstra shortest paths. The baseline walking speed is 4.8 km/h, so 15 minutes equals 1,200 meters of network distance.</li>
+<li><strong>Time of day.</strong> Recorded schedules were evaluated every 30 minutes from 6:00 a.m. to midnight (37 times per day, 74 in total) for Wednesday, October 21, and Saturday, October 24, 2026. This is recorded availability at the reference time, not at arrival time.</li>
+<li><strong>Validation and sensitivity.</strong> We checked routing outputs, compared 10 sample journeys with Google Maps walking directions, varied walking time (10, 15, 20 minutes) and speed (3.6, 4.8, 6.0 km/h), and tested a scenario where unknown hours count as open.</li>
+</ol>
+<figure>
+<img class="map" src="outputs/figures/walking_network_and_origins.png" alt="Map of the pedestrian network with residential starting points in the six neighborhoods and three unresolved points in Bayview." loading="lazy">
+<figcaption>Pedestrian network and residential starting points. Source: OpenStreetMap, SF Planning.</figcaption>
+</figure>
+<p>Results could differ with census tracts, block groups, individual blocks, or different neighborhood boundaries. This sensitivity to scale and boundary choice is the Modifiable Areal Unit Problem (MAUP).</p>
+</section>
+
+<section id="results">
+<h2>Results</h2>
+<p>All values are medians across routed starting points within a 15-minute walk unless noted.</p>
+
+<h3>1. Reachable is not the same as recorded open</h3>
+<figure>
+<img src="outputs/figures/walking_access_hours_comparison.png" alt="Grouped bar chart of median reachable destinations at Wednesday noon. Recorded open: Mission 174, Haight Ashbury 119, Japantown 119, Mission Bay 72, Sunset/Parkside 12, Bayview Hunters Point 6." loading="lazy">
+<figcaption>Wednesday noon under three definitions of availability. Missing hours do not mean a business is closed. Source: OpenStreetMap, SF Planning.</figcaption>
+</figure>
+
+<h3>2. Access changes through the day</h3>
+<div class="table"><table>
+<tr><th>Recorded open, Wednesday</th><th>8 a.m.</th><th>Noon</th><th>6 p.m.</th><th>10 p.m.</th></tr>
+<tr><td>Mission (middle)</td><td>54</td><td>174</td><td>159</td><td>32</td></tr>
+<tr><td>Japantown (lower)</td><td>34</td><td>119</td><td>104.5</td><td>19.5</td></tr>
+<tr><td>Haight Ashbury (higher)</td><td>35</td><td>119</td><td>92</td><td>12</td></tr>
+<tr><td>Mission Bay (higher)</td><td>28</td><td>72</td><td>47</td><td>7</td></tr>
+<tr><td>Sunset/Parkside (middle)</td><td>3</td><td>12</td><td>11</td><td>3</td></tr>
+<tr><td>Bayview Hunters Point (lower)</td><td>5</td><td>6</td><td>3</td><td>0</td></tr>
+</table></div>
+<figure>
+<img src="outputs/figures/final_walking_availability_by_time.png" alt="Six line charts of recorded-open destinations from 6 a.m. to midnight on Wednesday and Saturday." loading="lazy">
+<figcaption>A single midday measurement misses large differences in the morning and late evening.</figcaption>
+</figure>
+
+<h3>3. Differences by destination type</h3>
+<figure>
+<img src="outputs/figures/final_walking_access_by_category.png" alt="Dot plots of recorded-open access by category. Bayview Hunters Point has a median of zero recorded-open pharmacy or health destinations at noon." loading="lazy">
+<figcaption>At noon, the typical Bayview Hunters Point starting point reaches 1 grocery or convenience store recorded open and no recorded-open pharmacy or health destination. Panels use different scales.</figcaption>
+</figure>
+
+<h3>4. Nearby businesses versus network access</h3>
+<p>We compared mapped businesses within 400 meters in a straight line with those reachable within 15 minutes on the network, regardless of hours. The strength of the relationship varies widely, with rank correlations from 0.10 in Haight Ashbury to 0.77 in the Mission.</p>
+<figure>
+<img src="outputs/figures/walking_access_nearby_supply.png" alt="Six scatter plots comparing businesses within 400 meters with destinations reachable within a 15-minute walk." loading="lazy">
+<figcaption>A large number of businesses nearby does not necessarily mean proportionally more reachable destinations.</figcaption>
+</figure>
+
+<h3>5. How much do missing hours matter?</h3>
+<figure>
+<img src="outputs/figures/final_walking_missing_hours_sensitivity.png" alt="Dumbbell chart comparing recorded-open counts with counts assuming unknown hours are open, for Wednesday and Saturday noon." loading="lazy">
+<figcaption>The gap is uncertainty in the records. It is not a confidence interval or a count of businesses verified as open.</figcaption>
+</figure>
+
+<h3>6. Walking time and speed assumptions</h3>
+<p>Counts change a lot with the walking budget and speed, and some rankings among the higher-access neighborhoods change. Bayview Hunters Point and Sunset/Parkside remain the two lowest in every combination tested.</p>
+<figure>
+<img src="outputs/figures/final_walking_time_speed_sensitivity.png" alt="Heatmaps of recorded-open access for 10, 15 and 20 minute walks at 3.6, 4.8 and 6.0 km/h." loading="lazy">
+<figcaption>Wednesday noon. The outlined cell is the baseline.</figcaption>
+</figure>
+</section>
+
+<section id="limits">
+<h2>Limitations and future work</h2>
+<ul>
+<li>These are descriptive comparisons, not evidence that income causes differences in access.</li>
+<li>The income indicator rests on tract-level ACS estimates and approximate household allocation. Different boundaries or allocation assumptions could change the groups.</li>
+<li>Starting points are grid locations, not households. Medians are unweighted and are not population-weighted estimates. Japantown has only 12 starting points.</li>
+<li>OpenStreetMap coverage and hours completeness vary by area. The model does not fully account for sidewalk conditions, slope, crossing delays, temporary closures, affordability, or mobility differences.</li>
+<li>We analyze walking only, so results should not be generalized to transit or driving.</li>
+</ul>
+<p>Future work could add transit schedules, driving networks, population-weighted origins, better business verification, and more detailed pedestrian infrastructure.</p>
+<h3>Conclusion</h3>
+<p>The number of businesses nearby, the destinations residents can reach on foot, and the businesses recorded as open are distinct measures that together give a fuller picture of everyday access. For planners and policymakers, improving neighborhood access means understanding where services are, how residents reach them, and when they are available.</p>
+</section>
+
+<section id="reproduce">
+<h2>Reproducibility</h2>
+<p>The analysis was run in Python 3.13.5. The <a href="https://github.com/tarachou/cyplan-101-project">repository</a> contains the notebook, saved data snapshots, processed data, routing outputs, figures, maps, and supporting scripts.</p>
+<pre><code>git clone https://github.com/tarachou/cyplan-101-project.git
+cd cyplan-101-project
+python3 -m venv .venv-final
+source .venv-final/bin/activate
+python -m pip install -r requirements.txt</code></pre>
+<p>Open <code>analysis.ipynb</code>, select the project environment as the kernel, and run the cells in order from a fresh kernel. Keep the saved source snapshots, network, metadata, and distance checkpoints to reproduce the analyzed results. Internet access is needed for any missing downloads and for the map libraries.</p>
+<h3>Sources and references</h3>
+<ul>
+<li>U.S. Census Bureau. <a href="https://api.census.gov/data/2024/acs/acs5">American Community Survey 5-year estimates, 2020–2024</a>.</li>
+<li>U.S. Census Bureau. <a href="https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_06_tract.zip">TIGER/Line census tracts, 2024</a>.</li>
+<li>San Francisco Planning, via DataSF. <a href="https://data.sf.gov/resource/c5ge-t6pj.json">Residential land-use records</a>.</li>
+<li>OpenStreetMap contributors. <a href="https://www.openstreetmap.org/copyright">OpenStreetMap data</a>.</li>
+<li>Boeing, G. (2025). Modeling and analyzing urban networks and amenities with OSMnx. <em>Geographical Analysis</em>, 57(4), 567–577. <a href="https://doi.org/10.1111/gean.70009">https://doi.org/10.1111/gean.70009</a></li>
+<li>Google Maps walking directions for 10 sample journeys, inspected November 17, 2026. Details are in <a href="https://github.com/tarachou/cyplan-101-project/blob/main/outputs/tables/walking_manual_route_review.csv">the route review table</a>.</li>
+</ul>
+</section>
+
+</main>
+
+<footer><div class="wrap">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Census data from the U.S. Census Bureau. Residential and neighborhood data from the City and County of San Francisco.</div></footer>
+</body>
+</html>
